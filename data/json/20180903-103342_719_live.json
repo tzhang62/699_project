@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-103342_719_live",
+  "persuadee": "user_1287",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4.8,
+        "conscientious": 3.2,
+        "neurotic": 2.2,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4,
+        "loyalty": 3.666666667,
+        "authority": 4.6,
+        "purity": 4.666666667,
+        "freedom": 1.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much would you be willing to donate to a children's charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Everything I could, if it was the right charity, I believe in helping needy children but don't like donating to charities that keep more of the proceeds than they donate."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The charity I am talking about is \"Save the children.\" Your donation helps with children\\'s right to health, education. This isn\\'t like a guy on your TV next to impoverished children. They really are making a difference."
+        },
+        {
+          "role": "persuadee",
+          "text": "That\\'s good, I\\'ve heard good things about \"Save the Children\". I\\'d donate my whole $2 to them."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow! That's great news! Your proceeds will help children in need all around the world!"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's is pretty cool. I really feel it's every able persons responsibility to help make sure that less fortunate children have the same resources and available opportunities as the more fortunate ones."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I totally agree! Can you state as your last statement how much you are willing to donate so they can make sure they have the correct amount? Have a great day!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure, I am willing to donate the whole $2 to \"Save the Children\"."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " Great! I'm not sure how we finish this conversation. We were pretty fast."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, talking about children's charities is pretty interesting. We keep talking for a bit and eventually they button pops up. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah sounds great! I was actually adopted from Thailand by Holt. I highly recommend them also."
+        },
+        {
+          "role": "persuadee",
+          "text": "Holt? Is that a children's charity? I've never heard of them."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes they are. There were started during the Korean war and the couple were saving orphans from the war. I donate to Holt every year."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, it sounds like a charity my husband and I will have to investigate. We like to donate through our church to various charities and they're always looking for something new."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are great since they help orphans and they also get children adopted. They are in most third world countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Interesting, do they solicit donations or is a word of mouth charity? I ask because if they solicit they usually have a web page and a brochure for people to look over."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are based out of Washington state. I usually get mail from them and you can sponsor particular children and get quarterly updates."
+        },
+        {
+          "role": "persuadee",
+          "text": "Nice, I\\'ll look in to it. Anyway back to the \"Save the Children\" charity I\\'ll definitely donate my $2 to them for sure."
+        }
+      ]
+    }
+  ]
+}

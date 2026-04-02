@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-083027_46_live",
+  "persuadee": "user_532",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4.4,
+        "conscientious": 4.2,
+        "neurotic": 1.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5,
+        "loyalty": 5.666666667,
+        "authority": 5.8,
+        "purity": 5.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 6,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 61,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! Have you ever donated to a charity before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, Yes, I have donated to the ASPCA"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have too! I love dogs. What about Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have never donated to Save the Children, but I would be willing to do so. I love to help children also."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a great organization. Would you be willing to donate some of your earnings from this task toward that charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, I would be willing to donate a portion of my earnings to the charity."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's so generous! It's easy to donate when you feel attached to the situation, but helping someone you don't know takes a really special kind of person."
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, plus your making a difference in other peoples lives or animals. it is gods work."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree! Have you ever volunteered your time for a charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have made donations to the charity, but I have never volunteered for one."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We're all so busy or sometimes it's hard to get out to help so donating is a really good way to be able to help. Based on my understanding of Save the Children, it's an organization that is really important in this present time. In 2018 many children are affected by wars (for example Syria). "
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, I heard they are a good organization and are willing to help as much children as positive. is 0.30 cents a good donation to give?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Anything you could donate would be amazing, from .01 to the full $2. Even a small donation helps multiple children. Do you think you could give a little more?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i was thinking 0.30 as the amount I want to give. but I could up to to 0.50 cents"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great. I think about the amount of money I spend on buying cup of coffee these days, I could definitely go without one in order to help some kids!"
+        },
+        {
+          "role": "persuadee",
+          "text": "yeah same here. every bit is appreciated."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Maybe we can each encourage someone else in our lives to make a donation, and spread the impact. Do you feel like you're willing to donate that .50 cents?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes I will donate 50 cents"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's amazing. Thanks so much for being so kind and open-minded today.  I've enjoyed talking to you and hope you have a great day!"
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you and you too"
+        }
+      ]
+    }
+  ]
+}

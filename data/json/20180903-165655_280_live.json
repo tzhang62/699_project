@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-165655_280_live",
+  "persuadee": "user_675",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 4.4,
+        "conscientious": 3.8,
+        "neurotic": 1.6,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5,
+        "loyalty": 3,
+        "authority": 2.6,
+        "purity": 3.333333333,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello! I am doing well. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am good.  I am asking you to donate a portion of your hit earnings to Save the Children.  Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Can  you tell me more about them?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure!  First it's a reputable organization and trustworthy. Independent charity watchdog groups give them high ratings."
+        },
+        {
+          "role": "persuadee",
+          "text": "In what ways do they help the kids?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They help in many ways, help ensuring children's rights to health, education, safety, etc.  Things we tend to take for granted."
+        },
+        {
+          "role": "persuadee",
+          "text": "How much of the donation will be used for the children?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's where those independent watchdog groups I mentioned have rated them highly.  For example, about 87% of their money goes to their programs.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "What relief do they offer in terms of healthcare?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The healthcare initiatives include maternal, newborn and child health. For example, they target child malnutrition and hunger and prevent HIV transmission, and ensure treatment for those living with HIV before they develop AIDS.  All in all they help to give 86 million children a healthy start in life and help 33.3 million children directly with lifesaving care, medicines and preventive treatments."
+        },
+        {
+          "role": "persuadee",
+          "text": "And what do they offer in terms of food aid?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's not just providing food, though that is a part of it.  They also help to build household and community resilience to food security and economic shocks and stresses. Strengthen socio-economic conditions to improve standards of living and the ability of families to provide for their children. I really like that they provide youth with the skills and linkages they need to earn and manage a decent income."
+        },
+        {
+          "role": "persuadee",
+          "text": "How much can I choose to donate today?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I really thank you for thinking about donating.  This small amount can make a huge difference to children in need.  You can choose any amount from $0 to all your payment ($2).  How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I choose to donate 40 cents from the total."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you very much! I work with at-risk children for a living, so this is something I am passionate about.  I really appreciate it!"
+        },
+        {
+          "role": "persuadee",
+          "text": "This is a good cause you are working for. Thank you!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have a good night and a good week! (we may need to send a few more messages before we can end this hit)"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay sounds good. Thank you for all the information."
+        }
+      ]
+    }
+  ]
+}

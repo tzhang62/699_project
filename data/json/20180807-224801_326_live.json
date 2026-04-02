@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180807-224801_326_live",
+  "persuadee": "user_1948",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2,
+        "agreeable": 4,
+        "conscientious": 3.4,
+        "neurotic": 4.4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5.75,
+        "loyalty": 4,
+        "authority": 5,
+        "purity": 5.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 3,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 62,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international NGO that is focused on helping the children who live in desperate situations. I think it would be wise of us to be part of this noble cause"
+        },
+        {
+          "role": "persuadee",
+          "text": "i completely agree.  it's a crying shame that so many children have to live in terrible circumstances.  these kids have done nothing wrong; it's a terrible situation.  "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Indeed. This organization relies on our donations to keep it going. Don't you think we should help it"
+        },
+        {
+          "role": "persuadee",
+          "text": "without a doubt.  i believe in helping just about any charity; i just wish i had more money to offer.  but i do what i can and charities that involve kids are near the top of my list."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Even a small amount can help much. No donation is small and every penny counts towards helping them"
+        },
+        {
+          "role": "persuadee",
+          "text": "that's a wonderful sentiment.  i'd be happy to make a contribution as this sounds like a fine charity that needs assistance."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Glad to hear that there are such kind and caring people like you still live. How much of your incoming payment are you willing to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i'd be happy to donate the payment for this hit which is $2"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is very generous from your side. May God increase your bounty in this life and bestow you with all His Grace. Those children would indeed be grateful for your act"
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you so much.  I also believe in God; he is a powerful force in my life and I turn to Him for assistance when i'm in trouble."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Being spiritual helps and most importantly helping the servants of God who are in desperate situation will make you even closer to Him"
+        },
+        {
+          "role": "persuadee",
+          "text": "I truly believe in God.  I know we are not expected to understand why He does everything the way He chooses but i don't have to know the reasons to know He exists."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have to tell helping those children will make you feel good in the long-run. That is the power of charitable actions"
+        },
+        {
+          "role": "persuadee",
+          "text": "indeed.  that's the beauty of giving to charity.  it helps those who receive as well as those who give.  i have made my share of mistakes in my 62 years but i do my best and I try my best to keep God in mind when i make decisions."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you often donate to such charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "not as often as i should.  i'm on a very tight budget because i've made some real bad financial decisions through the years.  i do make a donation each month to the KLOVE radio network which is a commercial free religious network."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand and I hope everything will turn into its way as soon as you may expect. I want to make everything clear now. Are you willing now to go ahead and make $2 payment to Save the Children organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i certainly am and i look forward to doing so."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We appreciate your concern and we express our sincere gratitude for your generosity. May God bless you"
+        },
+        {
+          "role": "persuadee",
+          "text": "God bless you as well.  it's been a pleasure speaking with you.  all my best"
+        }
+      ]
+    }
+  ]
+}

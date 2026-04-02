@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180723-120746_371_live",
+  "persuadee": "user_2080",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4.8,
+        "conscientious": 5,
+        "neurotic": 1.2,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 5,
+        "loyalty": 3.666666667,
+        "authority": 4.8,
+        "purity": 5.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 26,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello would you please donate to help save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "What children organization?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This organization is called Save the Children and your donation can help ensure children't rights to health, education, and safety."
+        },
+        {
+          "role": "persuadee",
+          "text": "How long has this charity been around?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We have been around for a long time and have worked hard to ensure that as much of your money as possible goes towards helping the children. The children need your help to ensure that they have a fighting chance at their future. You can help care for them medically and ensure they have the education needed to succeed in life."
+        },
+        {
+          "role": "persuadee",
+          "text": "The organization sounds like a good one. What is a typical donation?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Through child sponsorship, you can change a child's life, as well as your own _ all for about $1 a day. This is the most popular donation. We also have where you can set up a monthly donation or make a one time donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I would be interested in the child sponsorship."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That sounds amazing! You will help make a child's dreams come true! Would you like to set up a one time donation for $30 or would you prefer to do it monthly? We can accept all major credit cards and Paypal for your convenience. Which would you prefer?"
+        },
+        {
+          "role": "persuadee",
+          "text": "A one time donation would be best."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We appreciate your help in Saving the Children! How would you like to make payment for this donation? We can accept all major credit cards and Paypal for your convenience."
+        },
+        {
+          "role": "persuadee",
+          "text": "Paypal is usually my choice."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a great choice. All I need is your Paypal email and I will submit a request for the donation so that all you have to do is accept it. Does that sound ok to you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do have a few questions first."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, what questions do you have?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Where is the charity based out of?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Our headquarters is based out of Fairfield, CT and we service children all over the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, where are the major areas you serve?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We have several programs throughout the US to help children here. We also over several outreach programs in countries around the world. Where we serve depends on where the needs are greatest and/or if there are any emergency situations."
+        },
+        {
+          "role": "persuadee",
+          "text": "that sounds great."
+        }
+      ]
+    }
+  ]
+}

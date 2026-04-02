@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180828-192750_297_live",
+  "persuadee": "user_1603",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.2,
+        "agreeable": 4,
+        "conscientious": 4.2,
+        "neurotic": 3.2,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 5,
+        "loyalty": 3.666666667,
+        "authority": 4.4,
+        "purity": 3,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi there"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how are you today"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm doing ok, a little tired. How are you/"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exhausted. Turking after work is no fun but I need the money lol"
+        },
+        {
+          "role": "persuadee",
+          "text": "I hear that!"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "will you donate any bonus to the charity \"save the children\" today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, thanks. I think I'm going to keep the bonus."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No worries, I'd do the same"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, I was curious how this was going to go. I always feel a little guilty saying no."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Me too, but I just try to think how much my family needs the money and I feel a little better"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, exactly. \"Save the children\" is pretty vague, too, haha."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yep, they gave me all kinds of tactics to use on you that I didn't want to like asking how much you spend on things like candy LOL"
+        },
+        {
+          "role": "persuadee",
+          "text": "Haha! That's interesting. What other tactics did they suggest?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They said to tell you that you are part of the solution and that you have a moral responsibility to help"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, true, but I also have a moral responsibility to my family. I feel worse when cashiers ask me. It seems to happen so frequently now."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I actually work in a grocery store. They only ask you for donations as a tax write-off. I mean, the money does go to charity but there is something in it for everyone"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hah, that's good to know. There's even a South Park episode about this...(of course there is)"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Man I love South Park, excited for it to come back next month"
+        },
+        {
+          "role": "persuadee",
+          "text": "I wasn't into it originally, but my husband wore me down. Now I like it."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good talking with you, have a nice night"
+        },
+        {
+          "role": "persuadee",
+          "text": "Nice talking with you too!"
+        }
+      ]
+    }
+  ]
+}

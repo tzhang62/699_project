@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-151312_220_live",
+  "persuadee": "user_1993",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.2,
+        "agreeable": 3.6,
+        "conscientious": 3.4,
+        "neurotic": 3.8,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.5,
+        "loyalty": 2.666666667,
+        "authority": 4.4,
+        "purity": 4.666666667,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 3,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 35,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello how are you"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello. Fine, thanks. You?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing well thank you! Are you thinking of donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I am"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is great! First, can I ask why you would like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Seems like the right thing to do"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is great! How much would you like to donate to the charity now?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate $2"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is amazing! Thank you so much for your donation!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Glad to help"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you like to hear where your donation is going?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I would"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation will go to help childhood cancer research. It will directly benefit pediatric research."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wonderful. Great use of a donation."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you feel conflicted if animals were involved in the research?"
+        },
+        {
+          "role": "persuadee",
+          "text": "As a cancer survivor, no I would not."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Glad to hear that! Also, glad to hear you were able to fight the good fight!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you. It's an important cause for me."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much for your donation!"
+        },
+        {
+          "role": "persuadee",
+          "text": "No problem. Glad to help."
+        }
+      ]
+    }
+  ]
+}

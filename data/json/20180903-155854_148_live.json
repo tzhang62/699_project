@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-155854_148_live",
+  "persuadee": "user_76",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.2,
+        "agreeable": 3.4,
+        "conscientious": 3.4,
+        "neurotic": 2.6,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 4.75,
+        "loyalty": 3.666666667,
+        "authority": 3.8,
+        "purity": 3,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 5,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi there!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hope you're having a good Labor Day holiday weekend."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am having a relaxing one, I hope you are as well."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, thank you."
+        },
+        {
+          "role": "persuadee",
+          "text": "So are you willing to donate any of your payment?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'll be doing that later in this assignment, I believe. However, would you be willing to donate a portion of your task payment to a worthy charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes of course, I's.m always willing to share with other"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! The charity is for Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "What do they do?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a great charity that I'd be happy to support."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great! Your donation will be directly deducted from your task payment. You can choose any amount from $0 to $2. Any amount would be helpful."
+        },
+        {
+          "role": "persuadee",
+          "text": "How about $1?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow, excellent! Very nice of you to do. The research team will collect all donations and send it to Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "What will the donation help accomplish?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "These small donations will help a lot of children and their families. For more info you can refer to the Save the Children's website if you'd like -   URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they receive my donation right away?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't know for sure. Hopefully, the research team conducting the study direct the funds over to the charity quickly."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds good. I'm happy to confirm my $1 donation. Let's do it. It's a great cause."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180828-162137_37_live",
+  "persuadee": "user_33",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 5,
+        "conscientious": 3.4,
+        "neurotic": 1.2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 6,
+        "loyalty": 5.333333333,
+        "authority": 3.6,
+        "purity": 4,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 1,
+        "power": 1,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 80,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello yourself. How are you today."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm very good! Thanks. Are you interested in donating some of your payment to a children's charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm sure I might be."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, cool. So, it's basically going to an organisation that helps kids in war zones like Syria. They help make payments for things like formula and diapers. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a good organization. I'd probably like to help them."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great! They are a trustworthy organisation that has an international impact from hunger in the United States to medical aid in the middle east. Have you heard about the state of their hospitals? It's really a dire situation."
+        },
+        {
+          "role": "persuadee",
+          "text": "Are you asking me to donate? I could donate half of my bonus, or $1.00."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am! Every penny counts. It could be a great service to children across the world. It would be very generous of you. Have you made one before? Or to an aid cause like Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes certainly I've donated before, from UNICEF to the Red Cross. I'm not really familiar with save the children however, but they seem worthwhile.."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Their goals are pretty parallel with UNICEF, actually. Overall pretty broad as well. They help girls from different countries get the education they wouldn't otherwise receive among other support."
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay then. One dollar it is. I'm glad to help."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome, thanks. I might add some too. It looks pretty reputable "
+        },
+        {
+          "role": "persuadee",
+          "text": "Is that it? If so, nice talking to you."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think we need at least ten messages each. Nice talking to you as well"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ah! I haven't been counting. Do we need to chat some more?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Haha, I think so! "
+        },
+        {
+          "role": "persuadee",
+          "text": "Well then, about myself, I'm a grandfather and I care a lot about seeing that children are cared for. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's wonderful. I'm a college student myself. I actually room with a couple international students from impoverished countries. It's so different from the states. Many times, very sad. It's humbling."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I feel terrible when we send bombs and guns rather than food. The little ones can't do anything but suffer."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I agree. It was wonderful speaking with you, sir. Have a nice evening!"
+        },
+        {
+          "role": "persuadee",
+          "text": "The system wants an explicit donation agreement. It's $1"
+        }
+      ]
+    }
+  ]
+}

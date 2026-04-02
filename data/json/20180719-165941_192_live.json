@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180719-165941_192_live",
+  "persuadee": "user_845",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.2,
+        "agreeable": 3.2,
+        "conscientious": 3.8,
+        "neurotic": 2.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 5.75,
+        "loyalty": 1.333333333,
+        "authority": 2,
+        "purity": 2.666666667,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 3,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": null,
+      "sex": null,
+      "race": null,
+      "edu": null,
+      "marital": null,
+      "employment": null,
+      "income": null,
+      "religion": null,
+      "ideology": null
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yea, hello. Glad you took your time."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'd like to speak to you about Save the Children. Do you have any kids?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I do not have kids. What is Save the Children about?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governemnt organization. Their goal is to promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds really cool. What specific countries do they help out?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They help out many third world countries from all over the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay. I guess I would look them up sometime to find out more."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How do you feel about those who were unluckily born to poor circumstances?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I feel like it's a shame and I wish we could do more. How can I help?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You sound like a really kind person. Would you like to make a donation to Save the Children. Anything will help."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, I would like to make a 50 dollar donation but first. Is there a website for this charity?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you! That will make a difference in many of their lives. Yes. There is.  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "IT looks really good and professional. I am definitely going to donate."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you. It will be appreciated it."
+        },
+        {
+          "role": "persuadee",
+          "text": "Is there any other information you can share with me that I shuld know about?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely. Recently, we will have been involved in the US-Mexico border crisis involved with separating children from their parents at the border."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds awesome. I wish you all luck in that. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you. It will be difficult, but we are focused in reuniting the children with their family. The separation should never have happened."
+        },
+        {
+          "role": "persuadee",
+          "text": "I definitely agree with that. It takes a lot to fix this country already so your effort is definitely astounding."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180830-180642_988_live",
+  "persuadee": "user_585",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 3.2,
+        "conscientious": 3.6,
+        "neurotic": 1.6,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.4,
+        "fairness": 5,
+        "loyalty": 4.333333333,
+        "authority": 4.4,
+        "purity": 4,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi. How are you? I'm chatting to you from Tennessee."
+        },
+        {
+          "role": "persuadee",
+          "text": "Howdy neighbor! I'm here in Alabama."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's a beautiful place. Many of my ancestors came from Alabama. How do you feel about children's charities? There are a lot of suffering children in the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "I feel that they're good. I work at a Children's hospital so I see children suffering everyday."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I used to work at a Children's hospital too! In Chattanooga! Well I'm probably going to donate a portion of my earnings to the Save the Children charity They work globally and have are great reputation."
+        },
+        {
+          "role": "persuadee",
+          "text": "What did you do there? "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "At the children's hospital? I was a respiratory therapist. So the researcher will handle the donation and make sure it gets to the right people. Would you care to donate something as well?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate too. I'm a biomedical equipment technician at my hospital."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's awesome. I'm glad you're donating. Even if it is a small amount. The charity helps feed, educate, clothe and provide healthcare for kids. They are working with those poor babies in Syria that have suffered so much. How much do you feel you want to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm thinking .75 would help."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That sounds great to me. You can choose any amount between 0 to $2.00. Thank you for your compassion."
+        },
+        {
+          "role": "persuadee",
+          "text": "No problem. I agree that the defenseless need help."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I used to drive through Alabama delivering oxygen supplies to nursing homes. I would go to Huntsville, all the way to Gadsten. It's so beautiful. Sad that there are so many poverty stricken areas. Lots of needy kids there too, just like Tennessee. I love the south though."
+        },
+        {
+          "role": "persuadee",
+          "text": "I used to live in Huntsville and my mom's from Gadsden. Now I live in South Alabama between Gulf Shores and Mobile."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh lucky you! You're near the beach. I've been to Florida's beaches and South Carolina but not Alabama. I want to go. Heard it's very nice."
+        },
+        {
+          "role": "persuadee",
+          "text": "They are pretty nice. I love it down here. Moving down here is one of the best decisions I've made."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you really close to the water? We don't get to the ocean too much. It's about a 9 or 10 hour drive from here. How cool, that you have a great job and an awesome place to live!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Where I'm at now I'm about 2 miles from the bay and about 45 mins from the Gulf. I just bought a house just north of here. I'll be an hour from the Gulf there."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It sounds wonderful. I'm sure the beaches are covered with white sand like Florida. I think we're close to being done with our chat. It's been pleasant and thanks again for agreeing to donate."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah they are pretty white. Florida's beaches are slightly better though. It has been great chatting with you!"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have a good night."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-073450_337_live",
+  "persuadee": "user_704",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4.4,
+        "conscientious": 4.4,
+        "neurotic": 3.4,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 5.75,
+        "loyalty": 4,
+        "authority": 4.6,
+        "purity": 4,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 55,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever given to Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have given to the charity Save the Children"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great, then you know how they use the money. Would you give some of your earnings today to them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I give in other ways, so at this point I would rather give by another method"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you reconsider since the money goes to help children in all parts of the world?"
+        },
+        {
+          "role": "persuadee",
+          "text": "At this point I would not reconsider because I contribute in other methods"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm interested...what other ways do you contribute that has the lastly effect that Save the Children has?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am involved in various charities and like to give to them directly not through any other methods"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hummmm that's good that you give to them. Do you think you could, for the sake of argument be willing to give just a small potion of your earnings today to Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Why is it that for the sake of argument I need to give to them today? I would rather give to them directly because I want to know that my contribution is going where I want it to go"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree and you said you have given to them in the past. Is there a reason specifically that you don't want to given to them again besides the fact that you do give to others and you do want to do it directly?"
+        },
+        {
+          "role": "persuadee",
+          "text": "There have been to many instances of scams and charities that don't get their donations.  So I rather give to them directly than through any other method"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So is it that you don't trust this requestor to actually get your donation to STC?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No its not trust about the requestor but I rather have more control over my money than to use electronic versions"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I like that control also. I can't make any assurances to you that would change your mind. I do ask again that you reconsider since you know it is a good charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am sorry but at this point I would rather contribute to them directly.  I love charities that help children and neglected women.  But at this time I would rather contribute to them directly."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you know that the research team will collect all donations and send it to Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I didn't know about any research team collecting donations but I still rather handle my contributions directly.  I hope that the research team get a lot of contributions but I will not be contributing through this system."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So I'll ask one last time before returning this hit. How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am sorry about not donating through this system, and I am hopeful the research team get contributions but at this time I will be contributing to Save the Children directly."
+        }
+      ]
+    }
+  ]
+}

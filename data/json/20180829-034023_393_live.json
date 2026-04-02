@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180829-034023_393_live",
+  "persuadee": "user_1104",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 1,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4.25,
+        "loyalty": 4,
+        "authority": 4.2,
+        "purity": 5.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 2,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 3,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 41,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm good.  How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not too bad, thank you. So how do you feel about charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I like them for the most part.  We have a couple that we like to give to regularly."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "We like charities that benefit children.  I would be interested in learning more about this charity."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donations go towards helping the children who need it most, like the children in war zones, or developing countries. They provide children's rights to health, education, safety and so much more."
+        },
+        {
+          "role": "persuadee",
+          "text": "I prefer charities that I know exactly how the money I donate is used."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "For instance they have emergancy response for shildren who are in a natural disaster or such, or provide refugee families with shelter, and not for more then say what you would spend on a candy bar or your snack of choice of course"
+        },
+        {
+          "role": "persuadee",
+          "text": "It sounds like a charity that I would be interested in looking in to.  I like to research a charity before I commit to donating."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they have a website:  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you.  That will be a big help in learning more about them and what they do."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They help the children locally and globally, they will set educational programs for inner city kids to give them a safe enviroment, or they will feed those poor starving children from low developed countries, they are quite verstile"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would be willing to research them and learn more about them.  It sounds like a good charity."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)"
+        },
+        {
+          "role": "persuadee",
+          "text": "Right now I would donate $0"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, that is your choice but I hope you have a wonderful day anyway"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for the information.  I will take a look at it later.  I hope you have a good day too."
+        }
+      ]
+    }
+  ]
+}

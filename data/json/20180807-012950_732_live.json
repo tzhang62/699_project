@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180807-012950_732_live",
+  "persuadee": "user_1609",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 2.2,
+        "conscientious": 2.4,
+        "neurotic": 1.8,
+        "open": 2.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 1,
+        "fairness": 2.25,
+        "loyalty": 1,
+        "authority": 1,
+        "purity": 1,
+        "freedom": 1
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 1,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Atheist",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good, thanks, how about you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing great, thanks."
+        },
+        {
+          "role": "persuadee",
+          "text": "Let's talk about a children's charity."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, sounds good."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know of any children's charity?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I know a really great children's charity called Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds good. Tell me more please"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds excellent. Do you have their website link?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I do! It's  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Awesome. I would really like to support them and donate to them."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's awesome! You're a good person!"
+        },
+        {
+          "role": "persuadee",
+          "text": "How can I send in a donation?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, I didn't realize it would be deducted from my task payment. Can I get a receipt for tax purposes?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, donations to Save the Children are 100% tax deductible."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's good. I have decided on an amount for my donation. That will be $0."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Is there a reason why you wouldn't like to donate? Maybe I can answer some more questions for you."
+        }
+      ]
+    }
+  ]
+}

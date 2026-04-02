@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180903-214235_952_live",
+  "persuadee": "user_482",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.6,
+        "agreeable": 5,
+        "conscientious": 4.6,
+        "neurotic": 1.2,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 4.333333333,
+        "authority": 5.8,
+        "purity": 6,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 10,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi there! How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm good and you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Pretty good myself, thank you! What social issue are we supposed to discuss here?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have to ask my partner (which is you) to gie a specific amount of doantion out of his/her task paymet "
+        },
+        {
+          "role": "persuadee",
+          "text": "May I ask for what cause is it for? "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Whatever amount you choose to donate from your payment for this taks will be donated to a children's cahrtiy called Save the Children. Save the Children is an international non-governmental organization that promotes children's rights, provides relief and hleps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "I see. I guess I can donate $0.20 for now, as I am not guaranteed of how much I will be paid for this task. I really want to support Save the Children since I'm expecting my first child this December and I believe children are a gift from GOD and they should be cherished and taken care of."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Any amount you choose to give will be greatly appreciated. I'm not that exact how much we are going to get paid for this task. I didn't read all instructions carefully lol. Aw that's kinda cool. How old are you??"
+        },
+        {
+          "role": "persuadee",
+          "text": "Haha. I read that if we finish like 10 responses to each other, the task can be considered a success. I\\'m 33 y/o, by the way. It\\'s so cool considering that my husband and I only tried getting pregnant in just 2 months after our wedding. We had a long boyfriend/girlfriend relationship before getting married. 9 years to be exact. So this \"little one\" is really a gift from GOD in JESUS\\' Name. How about you, tell me something about yourself."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm 28 years old. Born and raised in Texas. My boyfriend doesn't want to have children until he has his career secured."
+        },
+        {
+          "role": "persuadee",
+          "text": "Nice. I haven\\'t been to Texas. I\\'m from California and would love to visit Texas after giving birth. Well, your boyfriend\\'s right at some point. It is pretty expensive to have a child these days, anyway. But as they say, \"you can never be ready\" =) So, I think any time is a good time to have babies. If you don\\'t mind me asking, how do you feel about your boyfriend\\'s decision? I\\'d understand if you don\\'t want to talk about it "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well I dont want to have children I prefer adopting one or two. And he is okay with that decision. Yeah you are right, raising children these days are tough. So many expenses. Good thing we have different charities that help out children all over the world, for example, Save the Children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I know, right! I just looked up their website and I didn't know they were helping a LOT of children all over the world. It's nice to hear/read stories of hope especially for our younger generation. I know you'd agree with me when I say being a child nowadays is tougher than our time. So much cyber-bullying, etc. Anyway, back to Save the Children, I think they're doing a pretty good job and would read more about them and their advocacies"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I blame technology! lol Save the Children is an amazing charity because it really helps people in need. I also went to their websites and read couple of things"
+        },
+        {
+          "role": "persuadee",
+          "text": "True! Anyways, this has been an eye-opening task. Fulfilling and rewarding at the same time, knowing that we have contributed even a small bit to their cause. I think we can submit this now, don't you think? how do we do that anyway? haha"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I dont' think we can submit right now I guess we should continue"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh okay. hmmm, maybe we really have to have at least 10 chat responses to each other. This is going to be my 9th so let's see. I think we've spent a good amount of time on this one"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know. I guess I have to ask you: How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)."
+        },
+        {
+          "role": "persuadee",
+          "text": "I see. I can donate $0.20"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "now we finished lol"
+        },
+        {
+          "role": "persuadee",
+          "text": "It was the 10 chat turns! lol. it was nice chatting with you! May GOD richly bless you and your boyfriend! You can click DONE now. Thanks again"
+        }
+      ]
+    }
+  ]
+}

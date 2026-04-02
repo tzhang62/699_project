@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180719-200311_664_live",
+  "persuadee": "user_1363",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.8,
+        "agreeable": 1,
+        "conscientious": 1.8,
+        "neurotic": 4.2,
+        "open": 1
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 1,
+        "purity": 1,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 1,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 1,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! Still reading the instructions here, but I think I've got a handle on it. How are you today? You're not one of those Skynet agents, are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hey, I'm doing good. Not a Skynet agent but wish I was though. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing pretty well. Almost Friday and the weather's not too hot so it could be a lot worse"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yea. It's actually decent where I am as well. Let's hope it stays that way!"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Haha, yea, I've been reading news stories about people sinking into the pavement in Britain of all places. Luckily no one I know in the South has been swallowed up by a road 'cause it's been pretty hot down there too"
+        },
+        {
+          "role": "persuadee",
+          "text": "How does one get swallowed by pavement? I hope the people in third world countries are doing okay. I can't imagine living in 100+ degree weather without air conditioning."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm right there with you. There've been a lot of calamities from inclement weather these last few years. I mean, I know that it's always been the case that impoverished countries get hit really hard by things like drought, but it's seemed especially bad. Or maybe it's just more close to home"
+        },
+        {
+          "role": "persuadee",
+          "text": "more close to home? everything okay over there?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh, yea, yea, I just meant Puerto Rico is a lot closer than most of these events. So I'm just going to level with you here because this is a good cause: the task I'm given is to persuade you to donate to the children's charity called Save the Children. Are you familiar with them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No. What are they about?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, the short answer is that they're an international organization devoted to providing relief and support for children in developing countries. I've only just skimmed the website, but they seem pretty well established. It's  URL if you wanna check it out"
+        },
+        {
+          "role": "persuadee",
+          "text": "Can they be trusted? Too many organizations nowadays with CEO just taking the money for themselves using a cause as their \"front\"."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I looked them up on charitynavigator.org, and they got a 3 out of 4 stars. Not perfect, but it's pretty good"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not bad. So why are you talking about them out of all people?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, I'm told that you've been given a sum of money, and if you'd like we can give that directly to Save the Children. What do you think?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. I'm listening."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So it's really all up to you. You have to indicate how much you want to donate, and then the researchers monitoring the experiment will send it"
+        },
+        {
+          "role": "persuadee",
+          "text": "How much are my options?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think it's whatever you're willing to give. I don't know how big of a stipend they've given you. There's no information about payment options on my end"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll donate $0.50."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, $0.50 for Save the Children. That'll do. Thanks for talking! Have a good night"
+        }
+      ]
+    }
+  ]
+}

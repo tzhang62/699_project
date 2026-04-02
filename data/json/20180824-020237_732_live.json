@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180824-020237_732_live",
+  "persuadee": "user_1397",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4.8,
+        "conscientious": 3.8,
+        "neurotic": 1,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 5.75,
+        "loyalty": 4,
+        "authority": 5,
+        "purity": 4.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 11,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hey"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "good enough do you donate for save children campaign?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do donate, yes. Probably not as much as I should but I do. Do you donate?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i do..would you like to donate here? you can refer this  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "I am not sure about that. That is something I need to think about. How much do you donate?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "even i am thinking the same"
+        },
+        {
+          "role": "persuadee",
+          "text": "What would you say is a fair amount to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i am not sure... do you think anything about it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think there are a lot of organizations out there and children's charities that need help. How does one know which one you should actually donate to."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes... thats why we have this  URL link which help us whether donate or not?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you think it is safe to donate to this charity?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "actually i mostly donate money whom in need. in this type of organisations have so many people who donate."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, have you actually donated to the Save the Children charity before?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i have donated about $500"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is a good donation. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you think to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I could donate a little but not that much."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how much money ?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can donate $100."
+        }
+      ]
+    }
+  ]
+}

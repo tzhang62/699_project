@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-194952_902_live",
+  "persuadee": "user_477",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 4.8,
+        "conscientious": 3.6,
+        "neurotic": 3,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 5.25,
+        "loyalty": 4.333333333,
+        "authority": 3.8,
+        "purity": 3.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you thought about donating to the Save the Children Charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I have not "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So since we are getting as much as $2 for this hit, I was thinking that if we each donated some of our money we could help out a bit. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. I was not sure how this would go. Now I see. How much were you thinking to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So , I am supposed to also point out that we have to chat for 10 cycles. each of us must type ten things to get the money. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. I understand. How do you feel personally about this charity?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Personally It seems interesting and I am a big fan of helping kids. Anhow if we do this quickly we can get a decent bonus and help out"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. I am also very willing to donate to any charity for children."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It looks like th e charity focuses on relief efforts in places following a natural disaster. places like houston after the hurricane"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is good information and makes me want to donate even more.  It is important that their are resources available following natural disasters."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It says on their site that for about $1 a day they are able to help kids in syria who are fleeing the crazy violence"
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow! I wonder how exactly they help. But either way this is an important cause."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "here is someting i found:We lead Head Start and Early Head Start programs in four states, providing kids with early learning opportunities they might not otherwise have. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is very helpful for children. I like that they are helping kids that may not have opportunities that other kids do."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I was thinking about $1 but aparently you can donate anything up to the $2. What do you think?"
+        },
+        {
+          "role": "persuadee",
+          "text": "At first I was think $1.00 also. But now having hear more about the charity I am willing to donate more."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, how about 1.50?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am not sure. Would you donate the whole $2.00?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If you will I will too."
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, since we both feel like children's Christie's are important, I say let's donate $2.00 and help!"
+        }
+      ]
+    }
+  ]
+}

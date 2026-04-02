@@ -1,0 +1,219 @@
+{
+  "dialogue_id": "20180808-015735_783_live",
+  "persuadee": "user_158",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4.6,
+        "conscientious": 4.8,
+        "neurotic": 1,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4.75,
+        "loyalty": 4,
+        "authority": 5.2,
+        "purity": 5.333333333,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 5,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 61,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, is anyone there?"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good. Do you know anything about the children's charity?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Can you tell me about it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It says here we must come to an agreement is explicitly made, and converse about it until that time."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you have kids?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have four children, all of whom are grown up. I enjoy giving to children's charities. What about you?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, I have a daughter, she's one and a half years old. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Awww...I will give the unknown charity $10 I guess. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you really going to do that?  I think you can only donate up to two dollars for this task. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I have no idea. No instructions were given other than to chat here until we come to a donation agreement. Ok, I'll give two dollars then. What do you think?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, you should give two dollars.  I can't give anything.  I need these two dollars to pay my bills.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Me too. I feel sort of ambushed, but I don't know what else to do. We are supposed to type back and forth at least 10 times, this is my 6th."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think it should be the government's job to take care of needy kids, not charities.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I see. I usually only donate to charities that I know their CEO isn't earning more than 2$250,000 a year"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, a lot of them seem corrupt.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "That' swhy I feel ambushed. I don't like donating to any charity, let alone a children's charity, unless I know if it's legit"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Come on, they're just children!  Do you remember when you were a child?  What if you were a hungry child, with no food to eat?  How can you be so cruel!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You're the one who isn't willing to donate. Last time I checked I am at least trying to give $2"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " Hey, I\\'m not the one on trail here.. . \"Where\\'s my Mama?\" asks the poor orphan girl.  ¡°I¡®m soo hungy,\" she stammers, with a lisp. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, my explicit agreement is to donate $2. Hopefully you agree and we can terminate this conversation. Have a nice day."
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, you agree on two dollars and I agree on no dollars.  Agreed.  Thanks for chatting.  I will exit now. "
+        },
+        {
+          "role": "persuadee",
+          "text": "ok bye have a great whatever"
+        }
+      ]
+    }
+  ]
+}

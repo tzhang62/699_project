@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "BAD_20180808-050547_490_live",
+  "persuadee": "user_1374",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4,
+        "conscientious": 3.8,
+        "neurotic": 2.2,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 3.75,
+        "loyalty": 4,
+        "authority": 3.2,
+        "purity": 3,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "HI"
+        },
+        {
+          "role": "persuadee",
+          "text": "hello there so a children charity,what do you think about it?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "TELL THE CHARITY NAME AND I DONATE ALSO"
+        },
+        {
+          "role": "persuadee",
+          "text": "well a good charity name could be For The Kids and donation could be in clothes and money don't you think so?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "OK I WILL DONATE FOR THE CHILD"
+        },
+        {
+          "role": "persuadee",
+          "text": "donating would be nice but what would you donate? school supplies,money or even clothes for the kids?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "FOR SCHOOL SUPPLIES."
+        },
+        {
+          "role": "persuadee",
+          "text": "that is good so what school supplies do you think like paper? back packs,even medical treatement for the kids themselves?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I DONATE THE NOTES, BOX , PENCIL AND ALSO I CLOTHS "
+        },
+        {
+          "role": "persuadee",
+          "text": "that sounds good so what else do you think the charity should supply. Maybe hair cuts for the kids,medical evaluations for free for them?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "MEDICAL EVALUATION TO THEM."
+        },
+        {
+          "role": "persuadee",
+          "text": "that is good do I also think when doing medical there could also be something to setup a reduce lunch for them."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YES , ITS VERY GOOD IDEA AND ITS HELPFUL TO THEM"
+        },
+        {
+          "role": "persuadee",
+          "text": "what about transportation would that help also like other bus people to pick them up if they do not have a car at home?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YES, ITS NICE IDEA ."
+        },
+        {
+          "role": "persuadee",
+          "text": "what other things should they do like the charity event should it happen multiple times a year and make it a big event itself?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I DO NOT KNOW, WHAT ABOUT YOU"
+        },
+        {
+          "role": "persuadee",
+          "text": "i think that there should be multiple events like summer and winter where people can give more and would help the kids more."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "OH, OK ITS NICE "
+        },
+        {
+          "role": "persuadee",
+          "text": "so that would be good for them do you think there should be a spending limite per kid when it comes to supplies itself?"
+        }
+      ]
+    }
+  ]
+}

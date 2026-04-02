@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180723-103902_895_live",
+  "persuadee": "user_1363",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.8,
+        "agreeable": 1,
+        "conscientious": 1.8,
+        "neurotic": 4.2,
+        "open": 1
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 1,
+        "purity": 1,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 1,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 1,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the children is a good organization. Do you like to donate to charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I do. What does Save the Children do?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "he Save the Children Fund, commonly known as Save the Children, is an international non-governmental organisation that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Can you give me their website, so I can look into them?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure, here is the link.  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you! Why are you talking about this charity instead of the others?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure, here is the link  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Why are you talking about this charity instead of the others?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think it is a charity that is well deserving and underfunded. Children in underdeveloped countries do not have the support that other kids have and I just want to give them a chance to improve their lives. "
+        },
+        {
+          "role": "persuadee",
+          "text": "In what ways do they help children? "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They provide things such as food and medical treatment. Things that are basic needs are given to them. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I\\'m glad they do that but there are many charities that \"claim\" to do the same thing."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, you are correct. However, this organization has been effective in helping others and all donations are matched. I believe their goal is to really help the children. They are known to help in disasters too. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, ok. I'll keep them in mind and do some research into them."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you think you would like to donate in future?"
+        },
+        {
+          "role": "persuadee",
+          "text": "If I can vouch for them, yes."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is great. I hope you consider them and decide they are worthy"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm glad there are people like you out there who are attempting to make a difference in the world. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you. If you had a chance to donate some of your money earned today, how much would you donate to the charity now? Your donation would be directly deducted from your task payment. You can choose any amount from O dollars to all your payment. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I would consider donating $0.50."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow. That is wonderful. You are a really generous and caring person. "
+        }
+      ]
+    }
+  ]
+}

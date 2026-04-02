@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-172009_84_live",
+  "persuadee": "user_2145",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3,
+        "conscientious": 3.4,
+        "neurotic": 3,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.4,
+        "fairness": 3.5,
+        "loyalty": 3.666666667,
+        "authority": 3.6,
+        "purity": 3.333333333,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 3,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey! How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm doing well.  How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing pretty good. I'm not ready for this weekend to be over though. :("
+        },
+        {
+          "role": "persuadee",
+          "text": "I work on the weekend so it doesn't matter to me!"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ahh. I'm sorry. I was on call all weekend, but I never got called in."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well that's good.  Glad you got to enjoy the holiday weekend."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm moved most of the weekend and tried to dodge the rain."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ah, we didn't have any rain...just lots of heat."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There's a tropical storm coming through here so we're about to get a lot of rain."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh no...hope you are in a safe area."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think I'll be ok. It's kind of a part of life here on the Gulf."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah we get storms, but we are never really in the worst path."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah we usually don't but every once in awhile we'll get one. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm just getting ready for back to school here."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Fun Fun. I guess I should get into what this chat is supposed to be about. Have you heard of the charity Save The Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have.  Do you donate to them?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do donate to them and I plan on donating half of my payment today to them."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh great.  Maybe I will consider it.  I guess I'm always just trying to save for my own family."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's understandable. I just bought a house so I'm having to save every bit I can. Any bit helps either way."
+        },
+        {
+          "role": "persuadee",
+          "text": "Congrats on the house!  It's always so much work!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-071928_910_live",
+  "persuadee": "user_1560",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 1.4,
+        "conscientious": 4.8,
+        "neurotic": 2,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.4,
+        "fairness": 5,
+        "loyalty": 3,
+        "authority": 2.8,
+        "purity": 2.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 1,
+        "benevolence": 2,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 6,
+        "power": 6,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, happy Labor Day. Are you a person who likes to help others?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Happy Labor Day to you as well. Not particularly, I mean I wouldn't ignore an elderly person who fell down in front of me but I don't usually do charity or volunteer work."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of the Save The Children foundation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not, what kind of foundation is that?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The organization solicits donations to provide food, shelter and clothing to help children in improvished countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh that sounds good. I bet the foundation takes a huge chunk of the donations though, most of the non-profit CEOs are making crazy money, which really bugs me."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I share your dislike for organizations taking most of the donations. Save the Children turns 98% of donations directly into helping the children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well that's wonderful to hear, glad to see some organizations are actually doing what they preach so much about."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children now helps over 150,000 children in poor countries saving many lives."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they have any specific countries or regions they focus on? Or is it just everywhere on the globe?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "A good share of the help takes place on the African continent."
+        },
+        {
+          "role": "persuadee",
+          "text": "That makes sense, I can't imagine the living conditions for some of those kids. I've seen pictures of the starving children from down there and it's pretty rough."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Very sad to see. Any chance you would consider donating 50% of what you will earn for completing this hit?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not sure I could donate that much, I use MTurk to pay bills but I may be able to donate a small portion."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know any about would be greatly appreciated. Would 10% of your hit earnings be possible?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I guess I could do 10%, it is for the kids after all and the organization does make sure almost all the money goes to them."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you for your donation. I know Save the Children will be very thankful. I am donating 100% of my hit earnings as this is just a means to keep my mind working. Thank you again, you are very kind."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's awesome, your doing the good work! I hope enough of us work on donate for it to make some meaningful difference to the children. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will do the best I can, again, that you for your help."
+        },
+        {
+          "role": "persuadee",
+          "text": "Glad to have the opportunity, it feels easier to donate money this way than to take cash out of my wallet and donate it, maybe because it\\'s just electronic \"cash\" right now or something heh."
+        }
+      ]
+    }
+  ]
+}

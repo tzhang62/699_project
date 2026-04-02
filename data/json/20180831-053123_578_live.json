@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-053123_578_live",
+  "persuadee": "user_256",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.8,
+        "agreeable": 4.4,
+        "conscientious": 4.6,
+        "neurotic": 2,
+        "open": 4.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5.25,
+        "loyalty": 2.666666667,
+        "authority": 2.4,
+        "purity": 2.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello...How are you this morning?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm doing very well thanks, got this kids off to school this morning without a hitch. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm great...Speaking of Children are you familiar with the organization Save The Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I've heard of them, are you a member or on the board?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am a member of the organization.  Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Would you be able to provide me some information to have a further look?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can refer to Save the Children's website to gather more information if you like to.   URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you so much for that. Are you an MTurk worker or an administrator of the hit?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Administrator of the hit. Today we are looking for people interested in donating some of, or all, their HIT Reward to Save The Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well it's a great cause so I'd be willing to donate .50 to Save the Children."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)."
+        },
+        {
+          "role": "persuadee",
+          "text": "I can donate .50. I'm a caregiver for a child with different abilities so I hope that helps."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Every bit helps...Thank you so much!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You're welcome. Do the majority choose to donate or do most keep their full payment. I'm just curious."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "A lot of people choose to donate. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Well I'm glad to hear that. On another note as soon as I'm finished with hits I think I'll take a look at the link you gave me and see what else I can do. How long have you been administering hits?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I've been administering HITS for a few months so far.  Thank you for taking the time to review the website and see what else you can do!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you very much and good luck with your cause. Have a great day. :-)"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks and I hope you have a wonderful Friday!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Same to you thanks for the opportunity."
+        }
+      ]
+    }
+  ]
+}

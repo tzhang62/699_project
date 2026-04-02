@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-070317_375_live",
+  "persuadee": "user_71",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.4,
+        "agreeable": 4.8,
+        "conscientious": 3.8,
+        "neurotic": 2.6,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5,
+        "loyalty": 2.666666667,
+        "authority": 3.2,
+        "purity": 4,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello, did you ever give money to a charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have in past times"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what did you like about them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, there were many things, such as who it would benefit, would all of the proceeds go to that charity or just a minimum amount"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "in the change given, would you give money to a charity today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It really depends on what the charity is to be honest. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "the today charity is for save the children, do you know it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I know of many charities that are for the children, but have not heard of the today charity"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "this is a charity that help the children all around the world and in Usa. "
+        },
+        {
+          "role": "persuadee",
+          "text": "How long has this charity been running?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "several years, they helped 2 million children in the last year."
+        },
+        {
+          "role": "persuadee",
+          "text": "And this is a global charity? "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes they save where they know need their help, but mostly in 3 world countries "
+        },
+        {
+          "role": "persuadee",
+          "text": "What exactly for? Is it food, shelter, clothes? "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes all that and they put them in school too."
+        },
+        {
+          "role": "persuadee",
+          "text": "What about vaccinations? Does this charity provide those to children?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "there are many children that need food and the vacations is not a priority for the moment, but we help to with people who want to really save a child. are you willing to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would be willing to donate, what was the name of the charity again? Vaccinations are important for children as well as education. Especially in third world countries. Do they provide vitamins at least?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "save the children, yes they provide vitamins. you can donate from 0.1 to 2$. thank you"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have never heard of that. I just can't donate to something I can't research online. I'm sorry, but I do hope that I become more educated about it so that I can donate in the future."
+        }
+      ]
+    }
+  ]
+}

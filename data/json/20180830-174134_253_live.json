@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180830-174134_253_live",
+  "persuadee": "user_1362",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4,
+        "conscientious": 3.6,
+        "neurotic": 2,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 5,
+        "loyalty": 3.666666667,
+        "authority": 3.8,
+        "purity": 3,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 2,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 4,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi! how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "do you have any particular hobbies or passions?"
+        },
+        {
+          "role": "persuadee",
+          "text": "My hobbies are spending time with my family."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i was reading up on a charity called save the children. have you heard about it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yea its a pretty popular charity, but I don't no where the donations go etc."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "as far as who it helps?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I just basically know the name."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it goes to some of the most important aspects of a childs life. their health, education way of life."
+        },
+        {
+          "role": "persuadee",
+          "text": "Right, what else you can tell me about it?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it gives children in developing countries the same accesses to better overall quality of life as the rest of the world. it also takes no more than 77 cents a day to go help these children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh ok so whats the next step?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you can always help save the life of a child by donating through this task. it can be anywhere from 1 cent to the entire possible payment of $2. of course you could also choose not to donate, but that would mean less children getting help."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok ill donate $0.50"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "glad to hear!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok well you got that"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "the research team will donate that portion from the payment of this task. "
+        },
+        {
+          "role": "persuadee",
+          "text": "ok cool thank have a nice day"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you! you too. it is greatly appreciated."
+        },
+        {
+          "role": "persuadee",
+          "text": "No problem thanks"
+        }
+      ]
+    }
+  ]
+}

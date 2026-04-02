@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-054654_563_live",
+  "persuadee": "user_2075",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 3.2,
+        "conscientious": 2.8,
+        "neurotic": 3.2,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 3.75,
+        "loyalty": 3.333333333,
+        "authority": 4.4,
+        "purity": 4,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 3,
+        "benevolence": 4,
+        "universalism": 3,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 26,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We are supposed to donate some of our bonus to charity I see.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate $2 to the charity. How much are you going to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Is it $2 each or do we share the bonus?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am not sure, however, I think it can be $2 each "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, well that's fine, I don't mind donating the whole thing as well."
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, I think that is an excellent idea"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "\"Making a donation agreement too early in the chat may lead to meaningless conversations.\"  Well.. lol.  How\\'s the weather? "
+        },
+        {
+          "role": "persuadee",
+          "text": "The weather here is fine, thank you! I think it is very important to donate to those in need especially organazations that support children."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yea, absolutely.   "
+        },
+        {
+          "role": "persuadee",
+          "text": "By donating $2 each, I believe that shows that we are compassionate about other people"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I always try and donate from these studies if I have the chance."
+        },
+        {
+          "role": "persuadee",
+          "text": "I typically donate at the grocery story while at the checkout "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh that's true, that too.   I like when it's right in front of me, because I like to donate but admittedly I am too lazy to search out new ways."
+        },
+        {
+          "role": "persuadee",
+          "text": "Many organiaztions have ways to donate to their employees education. I think that is a good idea and more companies should invest in their employees. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes thats true too"
+        },
+        {
+          "role": "persuadee",
+          "text": "I work for a non profit company and we rely heavily on donations to keep the company going"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh that's cool.   I've always wanted to do something like that, instead of working in the field I do now."
+        },
+        {
+          "role": "persuadee",
+          "text": "It is very rewarding working for a non profit "
+        }
+      ]
+    }
+  ]
+}

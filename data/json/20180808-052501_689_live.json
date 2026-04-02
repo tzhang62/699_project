@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180808-052501_689_live",
+  "persuadee": "user_2049",
+  "donation": 10.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 2.8,
+        "conscientious": 3.4,
+        "neurotic": 3,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 3.75,
+        "loyalty": 3.666666667,
+        "authority": 3.6,
+        "purity": 2.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 5,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": null,
+      "sex": null,
+      "race": null,
+      "edu": null,
+      "marital": null,
+      "employment": null,
+      "income": null,
+      "religion": null,
+      "ideology": null
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you like to donate to a Charity called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, it all depends on who you really are, if it's for a person very close to me if I'm willing"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It would go to supporting children in developing countries, especially in war zones. For instance, millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. "
+        },
+        {
+          "role": "persuadee",
+          "text": "if I would agree with that, and if my organ donated what problems would my body have? the operation has risks"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am not asking for an organ donation, but more of a financial one. You can give any amount, even as little as $0.01 can help."
+        },
+        {
+          "role": "persuadee",
+          "text": "oh ok I'm sorry I have read wrong, if I would be willing to donate with pleasure is a good cause"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am willing to donate $ 10"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Fantastic, you are a very generous person and this money will help the cause greatly"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not that, there are many needs in the world and this is a good cause"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, you are helping to ensure children's rights to health, education, safety, etc. "
+        },
+        {
+          "role": "persuadee",
+          "text": "If sometimes I go down the street and there are people with posters I raise money for children and I always give them something because it is a good cause"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you have children yourself? Does this cause have a very personal meaning to you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "If I have two very beautiful children that are my life, maybe that's why I'm very attentive to things like this of this magnitude"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What would you say to someone who does not have children, if you were trying to get them to help the cause?"
+        },
+        {
+          "role": "persuadee",
+          "text": "to think about all the needs that a child in need at this moment is helping, and to think that this may be their child"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Children really are the future and if humans have any hope of surviving in the long run, we need to raise our children to see the good in this world and help others"
+        },
+        {
+          "role": "persuadee",
+          "text": "if it's what I think they have everything in their hands"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, Well I thank you again for your donation and I wish you a very happy rest of your day!"
+        },
+        {
+          "role": "persuadee",
+          "text": "it is very happy day"
+        }
+      ]
+    }
+  ]
+}

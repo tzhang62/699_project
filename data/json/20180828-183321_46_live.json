@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180828-183321_46_live",
+  "persuadee": "user_2225",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 3.8,
+        "conscientious": 2.2,
+        "neurotic": 1.8,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 1,
+        "purity": 2,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 1,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 76,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of the charity Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No it sounds terrible though."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Terrible?  It provides food to hungry children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thats the parents job.  "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Some of these poor children do not have parents or their parents cannot afford food. Any tiny donation amount can change a child's life. Have you ever been truly hungry?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have hungry many times.  I am very poor.  "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm sorry you are poor and that you have been hungry.  I'm sure you understand how desperate the children are.  I'm hoping to donate 50 cents of my HIt to Save the Children.  Would you be willing to donate to help a hungry child:?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not a chance.  I only donate to worthwhile charities and children's charities aren't that."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand. I have a heart for children. They cannot provide for themselves and often are put in situations because of other people. I hope your situation improves.  Maybe just this once, would you be willing to donate 10 cents of your hit?  That would leave you $1.90 and a child can be blessed because of just 10 cents."
+        },
+        {
+          "role": "persuadee",
+          "text": "There are three kinds of charities I would never consider donating to:  children's, diseases and veterans."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What type of charities do you donate to?  Those are the 3 I would be willing to donate to. LOL"
+        },
+        {
+          "role": "persuadee",
+          "text": "Homeless shelters, food pantries, environmental stuff.  Poor people I see on the street."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great and very worthy causes. I know it is not easy to donate when you have no extra money. I also donate to food pantries and have passed out many sandwiches and drinks to the homeless. I even made a sleeping bag out of grocery sacks, it was waterproof so the guy gave it to could sleep off of the wet ground. Are you sure you would not be willing to just give 10 cents for a child?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I wouldn't give 1 cent for a child"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow, why not?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have different priorities.  There are victims that people blame; they need donations much more."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay. I appreciate you taking the time to talk to me.  I hope your financial situation improves greatly.  Hope you have a good night.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm sure I will; I hope I find something to eat."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hope you do too.  Be blessed."
+        },
+        {
+          "role": "persuadee",
+          "text": "You should give all of your pay to the children."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I should."
+        }
+      ]
+    }
+  ]
+}

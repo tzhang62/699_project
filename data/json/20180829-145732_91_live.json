@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180829-145732_91_live",
+  "persuadee": "user_2036",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2,
+        "agreeable": 5,
+        "conscientious": 3.8,
+        "neurotic": 3.4,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 1,
+        "purity": 1,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! Thanks for contacting Save the Children. How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am doing just fine.  And yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! Thank you :) Do you have time for a short story"
+        },
+        {
+          "role": "persuadee",
+          "text": "Always have time for stories."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I frequently make trips to Uganda for our organization, and on my last visit saw a little boy names Jon about four years old without any clothes or shoes. I found his home; he was living in a ditch dugout without any electricity or running water. Our organization strives to help children like Jon by donating our time, money and resources.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "That's a shame.  I am a parent myself and I know how important electricity, education, and clean water is to the well being of children.  "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am glad you understand the severity of his situation. There are so many more out there just like him! I try to donate 10% of my paycheck each month to send over to Ugandan children. I waste so much money on unnecessary things like coffee and donuts that I could be helping someone with!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Exactly.  Especially if you consider travesties like in Syria where the threat of violence is nearly a daily occurrence."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes Syria is just as bad. I wish we could help all of them, but all we can help is one at a time with the resources we have. Thanks so much for listening to my story! "
+        },
+        {
+          "role": "persuadee",
+          "text": "I am well aware of the plight of children in developing countries and make it a point to donate where and when I can as well as support legislation and petitions that align with these values."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thats wonderful. Could you spare some of your payment for this task to Save the Children today? We'd appreciate it immensely. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'd be happy to donate 1 dollar."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is wonderful, thank so much. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I am always happy to help when it comes to children."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you seen our website,  URL ?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have.  I have donated in the past."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great. Jon will appreciate your gift so much! "
+        },
+        {
+          "role": "persuadee",
+          "text": "It's no problem at all."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have a wonderful day! Thanks for contacting Save the Children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure thing!  Thank you."
+        }
+      ]
+    }
+  ]
+}

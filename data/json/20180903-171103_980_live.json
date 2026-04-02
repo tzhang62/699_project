@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180903-171103_980_live",
+  "persuadee": "user_74",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 4.6,
+        "neurotic": 1,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5.5,
+        "loyalty": 2.666666667,
+        "authority": 3,
+        "purity": 1.666666667,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 5,
+        "benevolence": 1,
+        "universalism": 1,
+        "self_direction": 3,
+        "stimulation": 5,
+        "hedonism": 6,
+        "achievement": 5,
+        "power": 5,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 12,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello , how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good.  How are you doing?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "do youlike children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I find children to be tolerable, not matter who they belong to...  Each of us were once a child too."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thats good to remember. Do you have kids?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Nope.  Do think I want kids of my own.  How about you?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes, I do. do you worry poor kids don't have food?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I worry about both poor children and poor adults not having food.  You know what is sadder than a child not having food?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what is that , what is sadder?"
+        },
+        {
+          "role": "persuadee",
+          "text": "An elderly man or woman who is too poor to afford food.  At one point in their life, they had so much to look forward to.  But now they've found themselves at the end and they are so powerless that they cannot even feed themselves.  I cannot fathom that level of sadness to sit there at the end of a very long life and to wonder how you got there..."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "do you worry about poor childrens education these days"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure...  I feel that there's a lot of people who don't care because they stand to profit more from ignorance in society, than from intelligence."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "do you know about a charity called save the children?'"
+        },
+        {
+          "role": "persuadee",
+          "text": "No.  I do not."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "at the end of the survey you can donate to save the children, How do you feel about that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I know nothing about this organization.  For every dollar I donate, what would be the overhead administrative costs?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "good question. I don't know, but think it is low, are you intereested?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not in particular.  I don't donate to causes if I don't know specifics about them."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "this one has been around for a long time with good reputation. a small amount goes a long way , Interested?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No thank you.  I have local charities that I know a lot more about and I can directly see their programs in action."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thanks for your consideration"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you as well."
+        }
+      ]
+    }
+  ]
+}

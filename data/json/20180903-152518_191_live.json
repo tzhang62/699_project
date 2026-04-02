@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-152518_191_live",
+  "persuadee": "user_425",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4.2,
+        "conscientious": 4,
+        "neurotic": 3,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 5,
+        "loyalty": 4.666666667,
+        "authority": 4.8,
+        "purity": 3.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 5,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 6,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, how do you feel about the charity Save the Children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sorry couldn't type for some reason. I feel like they are a good organization. Can you tell me more about them"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Those are all good things."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "  If you really look, you can see the future in every child. Through the power of child sponsorship, you can help a child in need realize her dreams ¡ª transforming her life and the future we all share. Sponsor a child today! Find your child  Somewhere, a child is waiting for you. Through child sponsorship, you can be the hero in the life of a child in need. You can make sure they grow up healthy, educated and safe"
+        },
+        {
+          "role": "persuadee",
+          "text": "How does this charity fund themselves."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We rely soley on volunteers and donations."
+        },
+        {
+          "role": "persuadee",
+          "text": "Is this like some of those charities that consume most of the funds themselves and do not actually contribute much to the cause."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no not at all, Emergency Alert Right now, Save the Children remains gravely concerned about the well-being of children in the custody of the U.S. government after crossing our southern border. We know from our nearly 100 years of service that family separation and detention can cause severe, long-lasting trauma, which ultimately results in the loss of childhood."
+        },
+        {
+          "role": "persuadee",
+          "text": "thats horrible, how many children are they helping the u.s "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks to the generosity of donors like you, we help the nation's most vulnerable children become ready for kindergarten _ and excel by third grade _ so they can succeed in school and in life. Plus our teams are there before, during and after emergencies _ preparing children, protecting them and helping them cope in the aftermath.  Save the Children is a leading advocate for children, ensuring their voices are heard and their best interests are prioritized. We fill critical gaps in services and deliver scalable solutions to the challenges children face."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they only support children in the U.S>"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, we support children all over the world. Children may only be 20% of our population, but they are 100% of our future. That's why advocacy is core to Save the Children's work on behalf of all kids across the United States. We're building bipartisan support at the local, state and federal level to make sure every child in the U.S. has access to high-quality learning opportunities, and much more."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is wonderful to hear. I am glad to hear more about this organization. I wish I could help."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "All across the globe, children are dying from preventable causes, missing out on education due to poverty or gender, suffering from violence, exploitation and neglect, and are vulnerable in times of crisis. In every corner of the world, children need a strong voice to stand up for them, work on their behalf and make their lives better."
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree that the children need a voice."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Every penny counts, to learn more about all of our programs please visir http:// URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "I will check out the site, and thank you for telling me more about the charity"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are moe then welcome have a blessed evening."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, you as well"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "BAD_20180808-054855_138_live",
+  "persuadee": "user_501",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 3.8,
+        "conscientious": 3.4,
+        "neurotic": 3.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 4,
+        "loyalty": 4.666666667,
+        "authority": 4.2,
+        "purity": 5,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 4,
+        "universalism": 3,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 5,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "HI"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "OK I just donated to save the children. It made me feel great to help those starving children. Would you like to donate a small portion of your hit pay to his cause, out of your hit pay? I'm going to doate again."
+        },
+        {
+          "role": "persuadee",
+          "text": "OK SURE, I AM DONATE TO THE CHILD"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "For give my typos  crippled hands. I'm going to donate .20 of my pay. How much will you donate today."
+        },
+        {
+          "role": "persuadee",
+          "text": "I WILL PAY 10 DOLLAR TO THE CHILD AND HOW COULD YOU PAY FOR MONEY OR CLOTHS LIKE THAT."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This donation will be made through the hit provider here and will only come from a portion of our hit pay. You can donate up to 2.00 the full pay of this hit."
+        },
+        {
+          "role": "persuadee",
+          "text": "OH, OK THANK YOU "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "so How much do you say you want to give I'm giving twenty cents."
+        },
+        {
+          "role": "persuadee",
+          "text": "OK I GAVE .20 CENT OF THEM."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "OK thanks for your donation"
+        },
+        {
+          "role": "persuadee",
+          "text": "OK HOW MUCH YOU GAVE FOR THEM"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "OK like you I gave .20 cents to them, how are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "ITS VERY NICE .HOW ABOUT YOU"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I can't complain, its been raining here this morning; I love the thunder sounds"
+        },
+        {
+          "role": "persuadee",
+          "text": "OH , I LIKE THE DONATE TO THE CHILDREN"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hmm, your responce seems out of place in this line of thought we were sharing. We have already said we would donate, that's over now. I was just chatting with you until the hit is over."
+        },
+        {
+          "role": "persuadee",
+          "text": "OH, OK I AM SORRY FOR THAT."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "LOL ARE YOU AN AI?"
+        },
+        {
+          "role": "persuadee",
+          "text": "OK THAT FINE. "
+        }
+      ]
+    }
+  ]
+}

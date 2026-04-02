@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-173836_197_live",
+  "persuadee": "user_1284",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 3.6,
+        "conscientious": 2.6,
+        "neurotic": 1.8,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 4.5,
+        "loyalty": 4,
+        "authority": 3.6,
+        "purity": 4,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 24,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi! I'm great, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm terrific!  I wanted to talk to you today about a charity I am really involved in"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, please tell me about the charity."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This charity is called Save the Children and is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries.  Do you ever donate to charity organizations?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I almost never donate. Do you?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I definitely do if I believe in the mission of the organization.  This particular organization is helping the future of our world by ensuring that children's rights are protected all over "
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds really great. I would be willing to donate to this organization."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's amazing!  How much would you like to donate to the charity now?  Your donation would be directly deducted from your task payment.  You can choose any amount!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'd like to donate $0.50"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is fantastic, thank you!  The researchers running this task will make sure that the organization receives your donation!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Awesome! So how exactly does the organization ensure that children's rights are protected?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In the U.S. and around the world, they give children a healthy start in life, the opportunity to learn and protection from harm. When crisis strikes, they are always among the first to respond and the last to leave. We do whatever it takes to save children, transforming their lives and the future we share."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, that is amazing. How long have you been involved?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I've been involved with the organization for about a year now and have learned so much about their mission. They help children here at home and abroad"
+        },
+        {
+          "role": "persuadee",
+          "text": "And what do you do at the organization?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I help promote the organization by speaking to people just like you and helping to generate donations.  Since the organization is not for profit, donations from individuals and organizations help them acheive their mission"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good for you! I would definitely love to donate and get involved in any way I can."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is great! I would like to personally thank you for your donation today!"
+        },
+        {
+          "role": "persuadee",
+          "text": "No problem! Thank you! I will donate 50 cents"
+        }
+      ]
+    }
+  ]
+}

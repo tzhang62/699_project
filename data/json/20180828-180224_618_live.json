@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-180224_618_live",
+  "persuadee": "user_689",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 2.2,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5,
+        "loyalty": 5,
+        "authority": 5,
+        "purity": 3.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "good evening! How was your day? what did you do to stay busy?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am feeling ill today so I did not do much."
+        },
+        {
+          "role": "persuadee",
+          "text": "sorry to hear that! do you have the flu or a cold?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think it's a cold. No fun at all. "
+        },
+        {
+          "role": "persuadee",
+          "text": "the upside to being sick is that it is a good excuse to be lazy and watch tv. did you watch anything good? my favorite show these days is goliath."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm watching ER. Have you heard about the organization Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "ER is classic. What is Save the Children?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": ". Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "I like that it is non-governmental. I think government should stay out of charities. I'm all about minimal government."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I totally agree. It has a very good reputation and has made a great impact in the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "do you know what they do with their donations? i hear many organizations use donations to pay CEOs instead of going towards the cause."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Our independently audited financial statements consistently show that nearly 9 out of every 10 dollars we spend goes to programs and services for children and families in need. We keep administrative costs low so that more funding goes to children's programs."
+        },
+        {
+          "role": "persuadee",
+          "text": "that is reassuring. My charitable donations are limited due to budgetary constraints so i am happy to hear this is a worthy charity."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate 10 cents."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Small donations will indeed help a lot of children and their families. "
+        },
+        {
+          "role": "persuadee",
+          "text": "are you going to donate also?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I plan to donate 10 cents as well. "
+        },
+        {
+          "role": "persuadee",
+          "text": "great. Imagine if everyone did the same what a difference it would make."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-185546_199_live",
+  "persuadee": "user_1870",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4.8,
+        "conscientious": 3.6,
+        "neurotic": 1.4,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 6,
+        "loyalty": 1.666666667,
+        "authority": 1.2,
+        "purity": 1,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am doing good! How are you"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good! I am well. I have a really important question to ask of you"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure, I'm up for answering some questions."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have been very lucky to be apart of a non-governmental organization called Save the Children and it provides relief and support to children in developing country"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds interesting. Sounds like good meaningful work for a good cause."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's so meaningful! Right now we are preparing a large shipment of supplies for Puerto Rico. There are families that we are in close contact with who have lost their children in the hurricane. More and more families are coming out of the woodwork, and we are becoming short on funds to help them. All I am asking is for the possibility of you to make a kind donation of two dollars so that we can ship more supplies to devastated families in Puerto Rico"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do feel sorry for the american citizens in Puerto Rico that have been ignored by our government. I want to help, but I would rather just donate 1 dollar because to be frank I don't know much about the Save the Children organization. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We would really appreciate that. Right now, we are an international organization that has helped over 250,000 children in developing countries. We are based in the United States, and all of the people who participate in this organization have a background involving children (mainly teachers and parents). With donations, we are projected to help over 750,000 children in the next three years."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll donate 1 dollar. Seems like a good organization that helps people in need. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm sorry, my computer kind of glitched out. How much would you like to donate to the organization now? Your donation will be deducted from your task payment. You can choose any amount from $) to all of your payment ($2)"
+        },
+        {
+          "role": "persuadee",
+          "text": "$1.00 dollar donation"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you very much. You are helping us give a wonderful service."
+        },
+        {
+          "role": "persuadee",
+          "text": "no problem. It's not much by myself, but I hope a lot of people pitching together makes a difference"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exactly. It's surprising how $100 can go so far within this organization."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm disappointed that the government isn't helping puerto rico like it did with katrina or any other disaster"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I completely understand, especially because they are our territory. That's why organizations have stepped up and taking the place of the government. We are so desperately in need of money though, so we sincerely  thank you."
+        },
+        {
+          "role": "persuadee",
+          "text": "You're welcome! Hope things get better soon for puerto ricans"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180808-040435_931_live",
+  "persuadee": "user_2",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3,
+        "conscientious": 3,
+        "neurotic": 2.6,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.2,
+        "fairness": 3.5,
+        "loyalty": 3.333333333,
+        "authority": 4,
+        "purity": 4.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good Morning!  I'm hoping you can help me out to today."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure, as long as you can help me out as well... you see, I have a child that is overseas, in a warzone. they are hungry and injured and also short"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm so sorry, what a terrible thing.  Well not being short, that's fine. "
+        },
+        {
+          "role": "persuadee",
+          "text": "yeah, i mean, i guess"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am also here to help children in underprivileged areas, by supporting the Save the Children Charity  "
+        },
+        {
+          "role": "persuadee",
+          "text": "what is save the children"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children promotes rights and provides support for children in serious situations.  They work to get food, medical help and education to poor children in under developed countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "do they help lots of kids"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Very much so.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "do they help kids in africa too"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They absolutely do.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "do they provide medical help too though?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's a very large part of their mission yes.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I see, and it's called Save the Children"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is. and they need you help."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they help adults?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The primary focus is on the children, but of course by supporting children the parents also have some of the vburdens taken off of them.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I see, and do they provide medical help as well?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They do.  And as I said we definitely need your help.  Would you be able to provide some monetary support to this charity and help them Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "If you can promise me that none of the money will go to help ANY Muslim child, then I will donate two dollars from my payment"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Unfortunately Save the Children does not discriminate against any suffering child.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "then unfortunately, i cannot give any money"
+        }
+      ]
+    }
+  ]
+}

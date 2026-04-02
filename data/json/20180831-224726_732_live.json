@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180831-224726_732_live",
+  "persuadee": "user_1599",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 5,
+        "conscientious": 3.8,
+        "neurotic": 1,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5.25,
+        "loyalty": 2.666666667,
+        "authority": 4.6,
+        "purity": 3.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 6,
+        "benevolence": 2,
+        "universalism": 1,
+        "self_direction": 2,
+        "stimulation": 5,
+        "hedonism": 1,
+        "achievement": 2,
+        "power": 2,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good Evening, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am doing well how about yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm very well, thank you. Are you ready for fall?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am so ready! Me and the heat are not friends and this electric bill is killing my pockets! What about you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "About the same. I have more purposeful things to use that money on.  I enjoy donating once in awhile to charities.  Do you or Have you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I do not donate. I am a single mother supporting 3 children by myself. I am usually the one in need of a charity. I am working on finishing my last 2 classes before I graduate with my bachelors in psychology so that hopefully one day soon I will be able to donate to a charity. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh wow, sounds much similar to my story.  I too almost have my Bachelor's in Psych. only I have 4 courses left. I was forced to leave my job because of a rare heart condition.  I develolped this after my 5th little girl was born.  I'm glad there was a support group and charity/group to help me out.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I am sorry to hear about your heart condition and 5 children??? I would die!!!! I am loosing hair with the 3 I have! My mother was just diagnosed with breast cancer and she did not have any charity to help her. Me and my sister did a yard sale to help her with hospital bills"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So sorry to hear that.  Cancer is awful!!  Have you ever heard of Save the Children?  If you'd be interested, you can look over the website and let me know if you'd like to donate any portion of your "
+        },
+        {
+          "role": "persuadee",
+          "text": "Save the children sounds wonderful... Yet right now I am up late doing this because I am in need for my children. My daughters birthday is today and I know she is only 3 but she is wanting a cake and a few cheap presents and I am trying to make sure I can do that for her. I will look into donating when I can afford to "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can actually donate just five cents of your money you make from this survey if you'd like?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am only receiving so much from this survey. So as much as I would love to I would not like to donate at this time."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, that is understandable.  I am in your same situation.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "But I appreciate you introducing me to this charity. and I hope I won't ever need their hep but I might one day so when I can I will look into donating to this cause"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it is a great cause and maybe you can keep this charity in mind should you run across it again in the future."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will be sure to remember considering my children mean everything to me. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Same here.  It makes me angry/sad that there are so many who are going hungry and I can't help feed more."
+        },
+        {
+          "role": "persuadee",
+          "text": " It is not fair that majority of the worlds money belongs to less than 1 percent of the US, yet there are children starving."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I agree.  Children should be the number one priority"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes they are our future."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you sure I can't persuade you for five cents of your $2.00 payment for this charity before I let you go?  You can feel accomplished even though you know you are already a great human!!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-063853_537_live",
+  "persuadee": "user_197",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 3.4,
+        "conscientious": 3.4,
+        "neurotic": 4.2,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 6,
+        "authority": 6,
+        "purity": 6,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi..I;m mike"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello Mike I am Pete"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi..pete, hows your life"
+        },
+        {
+          "role": "persuadee",
+          "text": "My life is awesome and your?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it's great,I can't complain"
+        },
+        {
+          "role": "persuadee",
+          "text": "What do you do for a living?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I day trade stocks and try to help children organizations like save the children...have you ever heard of that organization before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have heard about it but I do not know wgat they do"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they help children that is in need of support and a healthy life change."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thats an awesome labor"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would like to ask if you would like to help by donating what you make from this task to the organization which will be a great help...what you think?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think children need help."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "so would you donate your earns from this task??"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will gladly .Are donating as well?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would love too...thank you for your support "
+        },
+        {
+          "role": "persuadee",
+          "text": "You are welcome.Children are the futere"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes they are..where are you from??"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am from USA.What about you?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm from use too,new york"
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow .Does Save the children has the offices there?"
+        }
+      ]
+    }
+  ]
+}

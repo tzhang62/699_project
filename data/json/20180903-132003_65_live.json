@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-132003_65_live",
+  "persuadee": "user_558",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 3.8,
+        "conscientious": 3.8,
+        "neurotic": 3,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5,
+        "loyalty": 3.666666667,
+        "authority": 3.6,
+        "purity": 3.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "have you heard of a charity called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have I can't say I know a lot about the charity but I have heard of it."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they do a lot for kids in developing countries.  you know about what's going on in Syria?"
+        },
+        {
+          "role": "persuadee",
+          "text": " Yes I do I have heard of some unfortunate events where kids where hurt or killed.  "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes can you imagine growing up facing violence every day??"
+        },
+        {
+          "role": "persuadee",
+          "text": " The middle east is a place where you learn to respect ans love each day more then the average person would."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "would you donate to a charity like Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I meant to put and not ans. But yeah I would definitely give to a charity to help children in the middle east."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that's great! would you donate some or all of your payment for this task to the charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I would how much?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you can choose any amount from $0 to $2"
+        },
+        {
+          "role": "persuadee",
+          "text": "I not a rich person but my heart says the whole $2."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is so kind of you!"
+        },
+        {
+          "role": "persuadee",
+          "text": "It's the least I can do considering the situation."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes well I know every dollar counts when you are on a budget!  even small donations will make a difference"
+        },
+        {
+          "role": "persuadee",
+          "text": " Your probably right it's the thought that counts with every donation I suppose."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you for your donation!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for taking the time to tell me about the charity. "
+        }
+      ]
+    }
+  ]
+}

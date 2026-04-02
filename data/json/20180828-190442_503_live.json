@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-190442_503_live",
+  "persuadee": "user_570",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.8,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 1.8,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 5.25,
+        "loyalty": 3.666666667,
+        "authority": 6,
+        "purity": 5.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 1,
+        "universalism": 2,
+        "self_direction": 1,
+        "stimulation": 3,
+        "hedonism": 6,
+        "achievement": 3,
+        "power": 4,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 48,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Very well, how are you doing?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Im fine, have you heard about Save the Children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't know anything about that, is it like Make A Wish?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sort of, Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds very worthwhile. Does it help any children in the United States also?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Mostly developing countries where the help is needed most, would you like to donate part of your reward for this task?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to learn more about this charity before I commit to a donation. I also would be interested in a charity that assists children in the United States also, There is a great need here too"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thats great but I only can speak on Save the Children, millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. That's why it's important to help these children that can use your help."
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand. It sounds like a very worthwhile cause and one that is desperately needed in that country. How do the funds reach the children?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team will collect all donations and send it to Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "I see. And then how does it actually get implemented? "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children donations is essential to help ensuring children's rights to health, education, safety, etc"
+        },
+        {
+          "role": "persuadee",
+          "text": "Right I get that, but how does the money actually get to the children themselves. Does it go to the parents and the parents use it to take care of children?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No it doesn't work that way, like I said on the last message the money goes into ensuring the rights to health, education, safety etc. It does go directly into their pockets, it goes into advancing their life. How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am not sure I am ready to donate at this time. Can you tell me what percentage of the donated money goes to administrative costs"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "0 it all goes to the charity 100%, would you like to donate and help a child get an opportunity to have a better life?"
+        },
+        {
+          "role": "persuadee",
+          "text": "So all the people that run that charity are all volunteers?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You got it. Donate yes or no?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't think I will be donating at this time but possibly in the near future. Thank you for all your thoughtful answers"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-180231_790_live",
+  "persuadee": "user_689",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 2.2,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5,
+        "loyalty": 5,
+        "authority": 5,
+        "purity": 3.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Great! How are you? How is your weekend going?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not too bad. I'm excited to be volunteering my time to raise money for a children's charity. It's called Save the Children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "that's great that you volunteer. what kind of activities do you do for the children?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Mostly what I do is try and encourage people to donate what they can to the cause. Save the Children has been around since 1919!  The funds are used to promote children's rights, better their education and health care and also provide emergency aid in situations of natural disaster. "
+        },
+        {
+          "role": "persuadee",
+          "text": "do you know what countries they primarily donate to?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Actually, there a huge number of countries that are helped by Save the Children. It's an international organization. Some of the countries include the U.S., Uganda, Kenya, Peru, and Cambodia. "
+        },
+        {
+          "role": "persuadee",
+          "text": "that is great. i heavily support organizations that help our own united states."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Did you know that, even one year after the destruction caused by hurricane Harvey, Save the Children is still present in Texas helping children to fully recover? It's truly a blessing what they do. Money also goes to provide shelter.  Just 77 cents a day can provide shelter for a refugee family. Do you think Save the Children is a cause that you would consider donating to?"
+        },
+        {
+          "role": "persuadee",
+          "text": "wow I'm heappy to hear that. It's wild the devastation that hurricanes do."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In 2017, 155 million children were helped. There's always more to do though. How would you feel about helping Save the Children by donating some or all of your payment from this task?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i would be willing to donate 10 cents. My charitable donations budget is small because I do a great deal of donating to animal organizations. I love the italian greyhound rescue."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Even 10 cents is helpful. Thank you! That's great that you donate to animal charities. I support PAWS Chicago too. "
+        },
+        {
+          "role": "persuadee",
+          "text": "the snamils need our help just as much as the children do. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No doubt! I just heard about a country does not kill rescue animals in shelters. So every shelter they run is a no-kill shelter. Have you heard that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i didn't know about that. great to hear it! hopefully more will do the same. I have a 5k to run tomorrow for the italian greyhounds. all proceeds go to the animals."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good for you! Wow, that's great!  It's nice when volunteers can act in other ways in addition to giving money. Especially since not everyone has the money to give. "
+        },
+        {
+          "role": "persuadee",
+          "text": "right. I like to donate my time in addition to money. charitable giving is a good thing to do."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well thank you for offering 10 cents from this task to Save the Children. I will look into your charity as well and see what I can do to help. It's been nice talking with you. Have a great weekend and good luck with the run tomorrow!"
+        },
+        {
+          "role": "persuadee",
+          "text": "great, thanks. have a nice sunday!"
+        }
+      ]
+    }
+  ]
+}

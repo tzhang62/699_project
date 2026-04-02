@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180830-202306_689_live",
+  "persuadee": "user_2240",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 4.4,
+        "conscientious": 4,
+        "neurotic": 2,
+        "open": 4.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5,
+        "loyalty": 2.333333333,
+        "authority": 3.2,
+        "purity": 3.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 2,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you like to consider donating some or all of you income to the Save the Children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I might consider that"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much of your earnings would you consider donating to these poor needy children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not familiar with the charity, so I wouldn't give much because I'm not sure how much actually goes to the children. I would consider $.50. Are you donating?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "that's wonderful, but when I donate to charity I like to look at how their donations are used. Some tend to give those who run their non-profs large salaries while only giving a smaller percent to the recipients of their funds"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation is essential to help ensuring children's rights to health, education, safety, etc. Your donation will make a tangible impact for the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "that's great! what percent of donations actually go to the children?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "86% goes to program services for the children, 9% goes to fundraising for them, and 5% goes to general management "
+        },
+        {
+          "role": "persuadee",
+          "text": "interesting. how are you so familiar with the charity?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not only have I made personal donations in the past, but I made sure I did my research before getting involved with the charity in order to make sure my contributions were being used solely for the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's great! How much do you donate annually?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I donate a good portion of my income"
+        },
+        {
+          "role": "persuadee",
+          "text": "what percent would you say or how much monthly (if you don't mind me asking :) )"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I donate 55% of my income. I live comfortable with my remaining income and know that those children do not have it nearly as well as I do."
+        },
+        {
+          "role": "persuadee",
+          "text": "WOW. you must be rich! lol I barely have enough for myself at the end of the month. I would say I donate maybe $200 annually to charities which is a tiny portion of my income. Do you donate to other charities?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "At the moment my priority is this charity so currently I only donate to this one. I want to make sure these children get that maximum help they can from the community"
+        },
+        {
+          "role": "persuadee",
+          "text": "that's admirable of you. Do you volunteer with the charity?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do mainly fundraising and outreach to increase awareness"
+        },
+        {
+          "role": "persuadee",
+          "text": "that's awesome, so maybe I'll donate $.50"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you consider donating $.60?"
+        }
+      ]
+    }
+  ]
+}

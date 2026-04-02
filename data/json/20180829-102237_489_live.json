@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180829-102237_489_live",
+  "persuadee": "user_67",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.4,
+        "agreeable": 3.4,
+        "conscientious": 5,
+        "neurotic": 1,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 4.75,
+        "loyalty": 2,
+        "authority": 4.2,
+        "purity": 2.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 2,
+        "power": 2,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 44,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, I\\'m here to show you why it would an important and life changing act to donate to our organization \"Save the Children\""
+        },
+        {
+          "role": "persuadee",
+          "text": "I believe I have heard of this organization before"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is great to hear! So you know your donation will help ensure chidrens rights to health, education, and their safety etc. You can make a big impact on a child life by doing one simple act."
+        },
+        {
+          "role": "persuadee",
+          "text": "What countries or areas of the world does STC contribute or do work for?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It would be easier to tell you where they don't work, but they work in the United States, Africa, Asia, Greater Middle East and Eurasia Region, Latin America and the Caribbean. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That great.  I like the fact that the United States is included.  Often charities focus their efforts abroad and neglect the country to which the organization is based in"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I couldn't agree with you more the Save the Children Organization has been around for over 30 years and has saved over 155 million children and helped with their rights and has provided relief in many ways."
+        },
+        {
+          "role": "persuadee",
+          "text": "How is the money donated to STC used to help children around the world.  In other words, what is the money used for?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "your money will go to the help of getting the best health and nutrition programs to save the lives of children. We work to empower communities to build resilience, improve food security, and strengthen financial capability to ensure no child goes hungry.  Save the Children is on the ground every day protecting children from harm, including abuse, neglect, exploitation and violence, while promoting a safe family environment for every child."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds like a really great organization.  I like that you all focus on the mental and safety aspects aw well as the food and nutritional aspects.  About how much money do you all need to raise to effectively serve the number of children you wish to care for?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The amount is totally up to you. Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all you payment ($2). Anything helps like i said just the smallest act of kindness can make a huge impact."
+        },
+        {
+          "role": "persuadee",
+          "text": "So how much money do you all receive in contributions annually?  No need for exact amount, just a rough estimate of how much with the last year."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In 2017, we reached a total of nearly 237 thousand U.S. children in 22 states plus the Commonwealth of Puerto Rico, including an estimated 163,000 children directly $9 million or more in funding or material support over a three-year period toward our mission and programs. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, that's amazing.  However, I do have a concern about donating money to these types organizations."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well tell me why I might be able to ease your mind."
+        },
+        {
+          "role": "persuadee",
+          "text": "Historically, I have heard about a number of these charities that mismanage the contributions and the money is never used for it's intended purpose. Lavish trips, personal expenses, exotic cars, I have heard all kinds of stuff being purchased with contribution funds."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I can assure you that this is not the case here.  This is a very trustworthy organization I myself have personally have donated my money to Save the Children. The research team will collect all the donations they get and send it to Save the Children.  All you have is my word."
+        },
+        {
+          "role": "persuadee",
+          "text": "I hear what you're saying, but I'm sure you can understand my concerns."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand completely there are numerous organization that are scams, but I'm telling you that this organization cares about the kids there are so many stats that show they are making a difference in these children lives they have saved over 155 millions kids."
+        },
+        {
+          "role": "persuadee",
+          "text": "At this time, I decline to donate any money to the organization.  I wish you all the best in your future efforts."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "if there is anything i need to do to change your mind i willing to do and give you information"
+        }
+      ]
+    }
+  ]
+}

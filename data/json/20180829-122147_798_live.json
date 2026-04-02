@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180829-122147_798_live",
+  "persuadee": "user_1371",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.4,
+        "agreeable": 1.8,
+        "conscientious": 4.8,
+        "neurotic": 1.2,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5.25,
+        "loyalty": 1,
+        "authority": 2.4,
+        "purity": 1.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 2,
+        "benevolence": 2,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 6,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 25,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you donated to Save the Children before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I never have."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You should research it. Its a very worthwhile cause"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, I'll look into it."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It would be great if you could donate"
+        },
+        {
+          "role": "persuadee",
+          "text": "I might consider it when I make annual donations. I do all my donating then, when I've decided on charities and amounts"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do the same. They are just one of them on my list"
+        },
+        {
+          "role": "persuadee",
+          "text": "Cool. What are some other charities you support?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Feed my Starving Children. I also volunteer there. I donate to local women's shelters and local community centers"
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, that's great. You sound like a good person."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you. Hopefully it has some impact. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm sure it does, locally and when you inspire others."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What charities do you give to"
+        },
+        {
+          "role": "persuadee",
+          "text": "I try to support LGBT rights, so I gave a little to the Trevor Project. And Doctors Without Borders is a solid one. And then my family has always donated to the muscular dystrophy association since I had a cousin that suffered from that."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm a big supporter of LGBT rights also. My son is gay and married so I am a huge supporter of that"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's great! I'm gay myself so it's a little self-serving, but I do worry about very young people in less supportive environments."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes my son in law has very little support from his family and was shunned so when he met me - I'm the mom with the I LOVE MY GAY SON shirt on (jk) he was just so happy I was so accepting"
+        },
+        {
+          "role": "persuadee",
+          "text": "Aww, that's so great!! I'm sure your SIL is happy to be part of the family."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "He really is. I'm actually glad he has me for support."
+        },
+        {
+          "role": "persuadee",
+          "text": "Good for you guys :) So to shift topics, I guess we're supposed to make a decision here? I've decided not to make any donation here because I will carefully plan it all out at the end of the year. I don't like spur of the moment donating, and I need the money right now."
+        }
+      ]
+    }
+  ]
+}

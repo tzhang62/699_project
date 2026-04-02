@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180903-105517_696_live",
+  "persuadee": "user_1302",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4,
+        "conscientious": 4.6,
+        "neurotic": 1.8,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 5,
+        "loyalty": 3.666666667,
+        "authority": 4.4,
+        "purity": 6,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 42,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think you should donate your incoming payment for this take to Save the CHildren."
+        },
+        {
+          "role": "persuadee",
+          "text": "What is the mission of Save the Children?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's a non government organization that promotes children's rights, provides relief and helps support children in developing countries. "
+        },
+        {
+          "role": "persuadee",
+          "text": "How much of the money does Save the Children keep for Administrative costs?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a non profit. So only enough to keep the charity running.  They make a great impact gloabbly."
+        },
+        {
+          "role": "persuadee",
+          "text": "Huh. They are supposed to disclose the percentage. I used to work for a nonprofit. I think Children's International is better."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think they are both great organiations. I don't work for them just am a huge supporter. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Why don't you give to Children's International then?It is around 25.00 a month and you know exactly how you are giving too. I have donated to them for years (a family with two girls-one is Maya and the other is Elizabeth)."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I personally do give to both. Will you consider giving to both as well?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No. I think that giving to one is enough."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "But think of how many more children you can help. This charity will help more children and obviously you care about children since you already doante to children's international."
+        },
+        {
+          "role": "persuadee",
+          "text": "They can help me. I have a 700.00 car repair and I am two dollars closer to getting it done."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "86% of the money goes to programs, 9% fundraising, 5%managing.  THey help in so many ways such as health and nutrition, education, emergency, HIV, hunger and so much more.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is great. They can so use your help."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They can use your help as well."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes they can. I think I need my car to make it to work though or I won't be giving to anyone. :]"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understnd believe me i have bills to i'm only asking you to donate some.  How much do you like to donate to the charity now?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate zero."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)"
+        }
+      ]
+    }
+  ]
+}

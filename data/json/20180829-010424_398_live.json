@@ -1,0 +1,228 @@
+{
+  "dialogue_id": "20180829-010424_398_live",
+  "persuadee": "user_1387",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.8,
+        "conscientious": 4,
+        "neurotic": 2.4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4.5,
+        "loyalty": 2,
+        "authority": 2.2,
+        "purity": 4.666666667,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 2,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi how are you"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good! How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Tired, but i am ready to work "
+        },
+        {
+          "role": "persuadee",
+          "text": "That sums me up pretty well. "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We think alike  we have great minds"
+        },
+        {
+          "role": "persuadee",
+          "text": "Awesome! Did you do anything interesting today?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Today i like to ask you about donations. As for interesting things, just waking up."
+        },
+        {
+          "role": "persuadee",
+          "text": "Great! What would you like to ask me?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of charity called save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't believe I have. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are a trusting organization that helps children that are homeless, sick, etc. Children and animals i care most for to be honest."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds nice. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Any donation would be appreciated. Would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Unfortunately, I would need to read a bit more about the organization before I donate. But thank you for awaring me! "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok. When you have time, please research save the children. They help save thousands of innocent lives everyday. If you can, even 5 cents that would be great."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will! Do you know which region they support? "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I believe its global around entire world that i know of."
+        },
+        {
+          "role": "persuadee",
+          "text": "I always like to know how much of the donated amount actually reaches the NGO. Alot of times these organizations have quite a large overhead. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The exact number i am unsure of to be honest. But i know for sure they are caring abd and legitimate."
+        },
+        {
+          "role": "persuadee",
+          "text": "I read recently in the news about an NGO with a similiar name that only donate like, 10 percent of the actual amount to charity. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes that is correct. But you do not have to do that much "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. I will donate $.10. Like you said, even a small amount helps. "
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes that would be appreciated. Thank you so much."
+        },
+        {
+          "role": "persuadee",
+          "text": "Have a great one! "
+        }
+      ]
+    },
+    {
+      "turn": 12,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "U 2. Enjoy your Wednesday "
+        }
+      ]
+    }
+  ]
+}

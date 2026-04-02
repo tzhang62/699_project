@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180830-154221_116_live",
+  "persuadee": "user_2030",
+  "donation": 0.77,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.4,
+        "agreeable": 2.2,
+        "conscientious": 4.2,
+        "neurotic": 1.2,
+        "open": 1.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 6,
+        "loyalty": 2,
+        "authority": 4.4,
+        "purity": 2.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 1,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 1,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 57,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey there! How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am good thanks, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing pretty well. So do you know anything about Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have heard about Save the Children. "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'd like to talk to you about possibly donating some money to them - is there anything about the organization that I can specifically tell you about?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Most charities have a rating, Do you know what their's is? "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, Save the Children is rated A"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is good. That means a large part of the donations go to the cause. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, the breakdown that they advertise on their website also spells out where the funds go which is helpful. I'm very cautious when it comes to donating because I don't want my money misused."
+        },
+        {
+          "role": "persuadee",
+          "text": "I feel the same way. If to much money is going to the administrators that is not good. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, sort of defeats the purpose in my opinion. So are there any other questions I could answer for you before you decide how much you'd like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Where does the money go? What countries?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So right now the organization is in 120 countries, which is pretty incredible. It goes to many many things, such as, shelter for refugee families, healthcare - funding hospitals and programs, education - funding schools and programs, food/shelter options..."
+        },
+        {
+          "role": "persuadee",
+          "text": "Alright, that is a lot of help for children. What comes next? How much do people donate?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So people donate anywhere from just a few cents to as much as they possibly can given the fact that the money is well used. To give you an idea, 77 cents a day can provide shelter for a refugee family. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Alright, I can donate 77 cents. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you! Every little bit counts!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Is there anything we have to talk about? This is the first time I have done this chat?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, I believe we can wrap it up now if you don't have any more questions!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do not thank you!"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you! Have a great day!"
+        }
+      ]
+    }
+  ]
+}

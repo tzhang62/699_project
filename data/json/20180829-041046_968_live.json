@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180829-041046_968_live",
+  "persuadee": "user_636",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 3.2,
+        "conscientious": 3.6,
+        "neurotic": 1,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 5.5,
+        "loyalty": 3,
+        "authority": 3.8,
+        "purity": 2.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 1,
+        "benevolence": 4,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 35,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 10,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello how are u doing this morning?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good morning, I am tired because my son woke me up early"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh well i got up at 3am this morning ,watching and listening to the news ,were these chrildren were going hungrey and sick."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's sad, it would be nice if children were not sick and hungry."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "she mam it would ,the little things is skin and bones ,they have no money for food and clothing"
+        },
+        {
+          "role": "persuadee",
+          "text": "It's too bad their parents don't have money to buy them food or clothes.  Does the government at least give them some food?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i think they may donate some but not very much ,its so many people and chrildren going without ,starveing and going hungrey and the women over there keep getting pregnate with them knowing this its a shame"
+        },
+        {
+          "role": "persuadee",
+          "text": "It sounds like they could benefit from contraceptions."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes or maybe a tube clap surgrey.or something.they are just presious little kids that didnt ask to be brought in this world but they here and needs to be cared for and loved."
+        },
+        {
+          "role": "persuadee",
+          "text": "Are they being adopted or staying with their parents?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "well i think the way it gies is that u can send money to this place called save the chrildren and they let u oick a girl or boy and the money you send will go toward there food clothing and school."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's nice.  How do you know if the money will really go to the children and not just people who work for save the children?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they send you pictures of the child like every two weeeks .and they keep you up dated on the child."
+        },
+        {
+          "role": "persuadee",
+          "text": "Nice, then you can see it grow up.  Are you going to donate to the program?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes mam i am im going make the biggest donathion i can to help a few of kids.can you make a good dothion today mam "
+        },
+        {
+          "role": "persuadee",
+          "text": "How much donation is required for each child?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "as much as you can give,theres not a set amount"
+        },
+        {
+          "role": "persuadee",
+          "text": "So how do I know how many children I will get pictures of?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you can choose as many as you want and you tell the manger that is over save the chrldren and tell him them payment amount and if you want boys or girls or bough and he will set you up for the payments and he will send you all the informathion out bto you"
+        },
+        {
+          "role": "persuadee",
+          "text": "So if I want to get pictures of all the children I can donate 1 cent and tell the manager to send me pictures of every child every two weeks?  That sounds a sweet deal, it would probably cost them more to send all the photos though."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "so i hope you make a good desion on helping the chrdlern,we be weighting for your response thank you."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not so sure, there is a lot of typos in your sales pitch, and if I really donated 1 penny it would cost you more to mail me pictures than I would be sending you.  Also it seems like there would be a set amount per child.  I feel like I am being scammed for my hard earned money."
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no mam no scam you can pay as little as two dollers.its are moral responisibility to help these kids so pleas i ask of you mam please consider makeing a dothion right now please dont weight every min a child is dieing of hunger"
+        }
+      ]
+    }
+  ]
+}

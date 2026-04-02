@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180826-020520_686_live",
+  "persuadee": "user_1315",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3,
+        "conscientious": 3,
+        "neurotic": 3,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 3.5,
+        "loyalty": 4,
+        "authority": 3.6,
+        "purity": 3.333333333,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 3,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 22,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! What if i told you that you have the opportunity of a lifetime to make a change in the world? Would you take it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i will like to know about the opportunity first "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, the opportunity would be able to help fight world hunger by donating to Save the Children. Would you do it now?"
+        },
+        {
+          "role": "persuadee",
+          "text": "powerful people cause war and war cause hunger, and we average people sit on our chair try to donate some money to the poor "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It benefits every where not just war torn countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "i get that. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The best part is knowing that you can help make a change in a person's life who is currently unable to financially"
+        },
+        {
+          "role": "persuadee",
+          "text": "yeah i know how donation works. I have 300000 immigrants in my country. we helping a person to better their life this is what we humans do "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Actually, it is a lot more than that because the \"true\" Americans are the Native Indians. Everyone else came from Europe or Africa"
+        },
+        {
+          "role": "persuadee",
+          "text": "where do you came from?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So in hindsight we are all immigrants who need a little charity from time to time."
+        },
+        {
+          "role": "persuadee",
+          "text": "charity is a bad for that. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever made a donation that you have been proud to be a part of?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yeah i did. but it never reached to the people i heard so far"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, if you make a donation to Save the Children i can gaurantee that you will know where it goes. Would you donate then?"
+        },
+        {
+          "role": "persuadee",
+          "text": "maybe i will do"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great to hear. What amount were you thinking of donating? It can be as much as you want."
+        },
+        {
+          "role": "persuadee",
+          "text": "have you ever done any donation to this charity?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I sure have, that is why i can cofidently say that now only will your money be going where you want it to but it will be put to good use when it gets there."
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i sure will do donate. after i die i will donate my all.."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much would you like to donate today?"
+        }
+      ]
+    }
+  ]
+}

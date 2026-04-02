@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180827-033057_106_live",
+  "persuadee": "user_2047",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 4,
+        "conscientious": 4.2,
+        "neurotic": 3.8,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 4.75,
+        "loyalty": 4.333333333,
+        "authority": 5.6,
+        "purity": 5,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 40,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm doing well, a little tired. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am fine thank. are you interested in donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Im a perfect world where I had all the resources and money I could stand, I would love to be a philanthropist. I think childrens charities are a worthy cause. But, I do not work and I seldom donate due to the needs of our family.  I do like Childrens healthcare of Atlanta as a charity. What about you? which charity are you passionate about?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I used to donate here and there, but since I\\'ve started working on MTurk, I donated few charities though HITs. Have you heard about \"Save the Children\" charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I hear they feed starving children all over the world. Really sad situation. I couldn't imagine not being able to supply food for my kids. Heart breaking. I just read about a charity called The Project Linus, a group that supplies security blankets for terminally ill children. All my kids love their security blankets. Do you have any kids?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No i do not have any kids, but I have a soft heart for kids. I like how \"Save the Children\" works on health and educational issues in 120 countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "There is a good time and place for vaccines. Save the Children do help with vaccines as well as food. Crazy how 30.00 a month can change a child's future.  Another charity I read about is Reach Out and Read, they supply used books to doctors offices to help kids read by educating the nurses on talking to parents about the importance of reading. I never heard of them before today, have you?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No I haven't heard. It is so good that you know a lot about children's charity. a little help can make a big difference, sometimes a family can live with just $30.00 per month"
+        },
+        {
+          "role": "persuadee",
+          "text": "Internet research is a good way to learn about pretty much anything. It's hard to come up with a bunch of conversation about charity. It's easy to just live in your own world and not think about the horrible things in the world. Charity is a good way to get a collective group of people to make a change in the world. There are so many childrens charities like KABOOM, they build updated playgrounds for kids with disabilities. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You have a lot of knowledge, thanks for sharing. I like the organization that are transparent with their financial reports, specially the ones that collaborate with big companies."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yea, I think thats most important. There are so many so called charities that keep almost all of the donated funds and only a few pennies of each dollar actually go towards the need. I read a blog about Sea World is a big donater to children's charities. Make a Wish Foundation is a good one, have you heard of them?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No not really, I know a little about different charities. I just donate here and there. I will save the ones you mentioned and will definitely search about them. I like how these HITs give the opportunity to talk about charities"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ive had a few of the charity HITs. I like to learn about an array of different things. I've actually been intrigued by alot of the things I've head on the HITs. Save the children was one of the charities talked about on here. I have a cousin who works with MercyShip. They are an organization that sales to african countries and does hundreds of thousands of surgeries on children in need."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is awesome. I have donated to organization that works on some disease through MTurk, like Malaria "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm grasping at straws now, 10 turns each is a monumental task just like fighting childhood cancer (not really) have you ever donated to charities for childhood cancer?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes I did it before. Actually it breaks my heart to see children in pain. I think It is good to know donating through this task won't hurt your reward"
+        },
+        {
+          "role": "persuadee",
+          "text": "Childrens charities are important to increase awareness for diseases and disabilities. I cant even imagine what these poor families go through. McDonalds does a charity that helps house families near hospitals so they can be together during a hospital stay. Ronald McDonald House is the name I think. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will look for it for sure. I like it when part of my purchase will be donated. Thank you for all the information"
+        },
+        {
+          "role": "persuadee",
+          "text": "It's been a pleasure chatting with you about children charities. I think this is the last chat exchange. Have a good day!"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you, you too"
+        },
+        {
+          "role": "persuadee",
+          "text": "I guess I will make an explicit donation agreement for Save the children, maybe I'll donate 30.00 to help them out in the future."
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks, that is awesome"
+        }
+      ]
+    }
+  ]
+}

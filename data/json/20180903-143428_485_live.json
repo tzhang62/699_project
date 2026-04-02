@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180903-143428_485_live",
+  "persuadee": "user_442",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.2,
+        "conscientious": 4.4,
+        "neurotic": 2.6,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 4.75,
+        "loyalty": 3,
+        "authority": 4,
+        "purity": 4,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 2,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 46,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello."
+        },
+        {
+          "role": "persuadee",
+          "text": "hello  how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing well. Do you donate to charities at all?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes  i do.   how about you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I especially like Save the Children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "i like donating to St Jude.  i have a cousin that was treated in memphis at one of their hospitals"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, they are good too. Save the Children helps children all over the world. A huge amount of their donation money goes right back to the children in need. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I also like Make A Wish Foundation.  i have donated there a few times"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be interested in donating to Save the Children. I just learned recently they helped children during the hurricanes in the United States."
+        },
+        {
+          "role": "persuadee",
+          "text": "i honestly prefer St Jude. If it wasnt for donations being made, my cousin might not be here today.  He goes back every year now to get a check up and will for life at no cost.  "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am so grateful that your cousin got the medical care they needed. Consider that Save the Children does good things also with a very low overhead. I could give you their website if you would like to learn more about their good works. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Childhood cancer is something that I believe is worth fighting for.  Families never receive a bill and are allowed to stay at The Ronald McDonald house while their child is being treated.  "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do feel for your family and that terrible disease of cancer. I recently lost my sister-in-law to breast cancer but I've never been through it with my children. It can break your heart"
+        },
+        {
+          "role": "persuadee",
+          "text": "St Jude runs on  donations made by people like you and I.  My sincerest apologies on losing your sister-in-law.  Cancer is an awful disease.  Research is being done every day at St Jude to find ways of fighting cancer."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, St Jude is one I donate to also. Is there a chance you would make a donation to Save the Children today? It can be a small amount such as ten cents, up to $2. Your donation will be directly deducted from your task payment. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I would prefer to donate to St Jude at this time.  Would you be willing to do the same?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay. Thank you for sharing your personal information with me. Yes, I'll consider what you said about your charity of choice. "
+        },
+        {
+          "role": "persuadee",
+          "text": "So, can we both agree to donate a portion of our task payment to St Jude?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I believe this task is for Save the Children only. "
+        },
+        {
+          "role": "persuadee",
+          "text": "If that is the case then i will donate $0.20 of my task payment to that charity if you will do the same."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, that is agreeable, but don't hang up yet. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok.  I'm glad we came to this decision."
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Me too. I promise you I'm donating per your request. Thank you for helping Save the Children. "
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180830-225222_66_live",
+  "persuadee": "user_1509",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.2,
+        "conscientious": 5,
+        "neurotic": 1.6,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4.75,
+        "loyalty": 2.333333333,
+        "authority": 3.2,
+        "purity": 5,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 46,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, how are you this evening? "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Pretty good. How about yourself?"
+        },
+        {
+          "role": "persuadee",
+          "text": "good, I thought I would try this HIT, it looked interesting"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Totally agree! And I'm still reading through my instructions but it's even cooler than I thought. What did you think of the personality survey?"
+        },
+        {
+          "role": "persuadee",
+          "text": "it was interesting and you wonder what they are trying to gauge"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know. Even though this is anonymous I found myself wondering what the researchers would think of me lol. It got pretty into our character, didn't it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes it did, some surveys actually give you an email of your personality traits if you want,I have taken them up on that a few times,and I concur usually"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That would be both cool and frightening at the same time. I always feel like I want to explain WHY I gave questions certain scores but don't have the chance to do that."
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, you do have to wonder if they are judgmental,good thing anonymous! "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No joke. I'm curious what your little instructions bar says. Mine has a bunch of information on a charity called Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "really? I do not have anything regarding that, I heard of that charity "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hadn't before this HIT. It sounds pretty cool. What do you know about it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "They help out children in many ways, food,shelter,learning,etc it is a reputable charity"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah. It had a link to their website so I'm poking around. It sounds like it makes sure that somebody is sticking up for kids and helps them out where it can. It must be simultaneously really hard and really fulfilling to work for them."
+        },
+        {
+          "role": "persuadee",
+          "text": "yes,I know it is, I did volunteer work for 8 years with a children's group starting when I was 13"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's really cool. What group?"
+        },
+        {
+          "role": "persuadee",
+          "text": "it was through Missionettes  from my church a volunteer group who went to hospital's , homeless shelters etc it was an enriching experience"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That sounds really cool. It's been too long since I've volunteered. I did Habitat for Humanity 3 years ago but nothing since then. Do you still do any volunteer work?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes,I am a foster mom! for cats and dogs lol only a few times a year,but still it helps"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey, that counts. We rent so we can't do that right now but I want to foster dogs someday. I love animals. Do you have any full-time pets?"
+        }
+      ]
+    }
+  ]
+}

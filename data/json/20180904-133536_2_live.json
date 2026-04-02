@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180904-133536_2_live",
+  "persuadee": "user_1519",
+  "donation": 0.15,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 4.6,
+        "conscientious": 4.6,
+        "neurotic": 1.2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 4,
+        "loyalty": 3.333333333,
+        "authority": 4.2,
+        "purity": 4,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 1,
+        "achievement": 3,
+        "power": 1,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 50,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, good thanks. How about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good thank you for asking, have you ever donated to charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have, many times actually!"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great, have you heard of the Save the Children Charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not sure. The name sounds vaguely familiar. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, let me inform you. Save the Children is a foundation that helps children all across the world. There are many children that are in major need of help. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, nice. What kind of things do they for kids?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Helps feed, clothe and provides shelter for children who are in need. Millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. "
+        },
+        {
+          "role": "persuadee",
+          "text": "So the charity helped the Syrian children?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh yes and others all over the globe. Would you donate to this charity today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, maybe so. Can i donate part of the $0.30 from this HIT or do I have to go to their website?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can donate the $0.30 form this hit every penny helps. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, sounds good. If you don't mind, I'll donate half, so how about $0.15?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay that is great. We appreciate your donation. Knowing that you are willing to help says a lot. "
+        },
+        {
+          "role": "persuadee",
+          "text": "No problem. Sorry it's not more. Do you know how I donate? Do I need to fill in a form or something?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Like I stated before every penny helps thank you. The donation will be deducted from your pay for this hit. No forms, no sign ups."
+        },
+        {
+          "role": "persuadee",
+          "text": "Simple enough. Thanks so much for telling me about the Charity!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your welcome have a nice day."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hey thanks. You too!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-133702_487_live",
+  "persuadee": "user_0",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.8,
+        "agreeable": 5,
+        "conscientious": 4,
+        "neurotic": 1.6,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 4.25,
+        "loyalty": 3.666666667,
+        "authority": 3.4,
+        "purity": 5,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 3,
+        "achievement": 5,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 65,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi!  I hope you are having a nice Holiday"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes and I hope yours is good also"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have a grown daughter and two precious grandchildren.  And you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "WE just have a cat named Sissy. She's our child. LOL"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "WE have a dog named Bailey.  So including my husband I really have three children"
+        },
+        {
+          "role": "persuadee",
+          "text": "LOL, yeah they are like children. Bot pets and husbands."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of the program Save the  Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I saw an ad on TV recently about it."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a highly rated (88% out of 100%) program that provides health, education and emotional support for children around the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's a lofty goal."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree, sometimes we have to break it down. .  You know, I am particularly interested in the children in Puerto Rico after Hurricane Maria.  They recently increased the death toll to over 3000.  But there is no breakdown for children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, they suffered greatly. there. But I'm more interested in what can be done for children in the US especially in the inner cities and Appalachia. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children wrote and article called :The Urban Disadvantage.  It details what the call \"The Survival of the Richest.\"  Save the Children has hundreds of low income clinics in cities are over American, and hundreds of outside educational programs to help urban children keep up."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh that's really good to know. I thought they dealt mainly with ioverseas projects."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In the US, 1 out of 5 children are living in poverty.  Can you believe that, here in the US?  Save the Children was founded in 1932, and has provided services ever since."
+        },
+        {
+          "role": "persuadee",
+          "text": "(Forgive my spelling mistakes! I need to proof before hitting send) I do believe that about the US. I used to work with inner city kids and know the horrors they live with here in the US."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The requester, Richard Kim has a 4/5 point rating.  He says the research team will collect all donations and send it to Save the Children. \"How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2) "
+        },
+        {
+          "role": "persuadee",
+          "text": "You told me stuff I did not know about Save the Children. Because of that I'll donate half ($1.00). Good job!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you.  I appreciate your generosity."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hey, I'm also the one that the cub and girl scouts mark my house cause I'm an easy touch esp where kids are concerned."
+        }
+      ]
+    }
+  ]
+}

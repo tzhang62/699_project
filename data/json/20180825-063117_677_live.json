@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-063117_677_live",
+  "persuadee": "user_1200",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.8,
+        "conscientious": 4.6,
+        "neurotic": 2.4,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5.5,
+        "loyalty": 2.333333333,
+        "authority": 4.6,
+        "purity": 2.333333333,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 1,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 24,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much would you like to donate to save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hey, is there a limit?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can donate as much as you want"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh wow, so I could just go ahead and do like $25 million?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If you have that much money"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, from my personal account? Hmm, I can do maybe 100. I work part-time and attend college so I don't have much now. Thought this was hypothetical."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Then you will do 100"
+        },
+        {
+          "role": "persuadee",
+          "text": "How much will you be planning on donating to the charity?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am homeless and at Mcdonalds on the wifi. I am doing this for charity. But I plan on doing 10"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds good, thank you for being charitable. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Also, thank you. This is for a good cause. Promoting the right's of children that are suffering."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I feel like if anything could use more funding, it should be children who need extra assistance."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be willing to make a pledge to donate at least 100 every month?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hm, it depends on my schedule to be honest because I still have to pay rent and I don't have set hours but I'd be willing to give around $100 if I have solid hours every month."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It good to stand by your word and giving to the children. And I thank you"
+        },
+        {
+          "role": "persuadee",
+          "text": "You're welcome. Do you know what these children are suffering from and what the money will be funding?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are suffering from violence and starvation. Your money will help to address these issues."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, I can't even fathom feeling starved as a child or experiencing violence at a young age (outside of television/video games). "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " URL here is a link to the save the children website. As a donor I wanted you to see the site and the children that you would be helping"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for linking the website, I will check it out right now. "
+        }
+      ]
+    }
+  ]
+}

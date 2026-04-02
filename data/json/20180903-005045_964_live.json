@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180903-005045_964_live",
+  "persuadee": "user_745",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 3.4,
+        "conscientious": 3.4,
+        "neurotic": 4.2,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 6,
+        "authority": 6,
+        "purity": 6,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 1,
+        "universalism": 1,
+        "self_direction": 1,
+        "stimulation": 1,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 1,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, I'm doing great and yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Very well thank you.  Do you have a moment for me to tell you of the good deeds of the Save the Children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have a moment to spare. Go ahead."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you familiar with the organization, perhaps from television or a class collection when you were in school?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I am. A family member told me about, but I never got around to donating. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We had a family friend two, she had several pictures on her refrigerator of a few children she sponsored.  Some of them for many years.  I was always sad of the presentation of the poorly dressed child holding empty plate in the ads.  Are you aware of the other things the organization does for kids? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I've never really looked into it, could you give me some more information?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes! Besides the usual schooling and basic healthcare many of us are familiar with, Save the Children also assists communities during natural disasters such as earthquakes, they try to help communities with economic opportunities, and they event get involved with child intervention in area of war such as Syria or other parts of the world that are experiences in influx of refugees. "
+        },
+        {
+          "role": "persuadee",
+          "text": "You don't say. I'm getting really interested in donating from the information you gave me. What do you think would be a good starting donation?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's fantastic!  It is truly my belief that any gift is a good gift and not knowing your history or situation, I would not ask of you what you could not comfortably provide.  Any deed on behalf of Save the Children is good vibes from the universe.  Also, did you know that April 15, 2019 Save the Children will be 100 years old!!!!!   It could be a birthday present!!!!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thats a great idea! I think I'll start saving now. I'll donate $100 for next year to celebrate! "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you sure you couldn't even toss over a lucky penny for 2018?  The day of innocence which is the day to donate to Save the Children happens on December 28th? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I think at the moment I can start with about $20 towards it. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow, that would be a whole bucket of lucky pennies!!!  I'm telling you, a gift like that will give you warm fuzzy feelings for the rest of the year.  It's like the little kids who collect coins in the little milk carton type boxes at halloween.  I don't know if you remember those.  I remember bringing them to school and turning them over for the charity.  I felt like a badass little kid, if there could be such a thing. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I remember do that as well as a kid. I always felt great. I hope my small donation gives another child job as well"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hope so to.  Just remember any time next year, 5 years from now you can always go to their website and make a donation    URL   I really appreciate you making a donation today.  You are the bomb!!!!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for the infomation! You were a great help."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, thank you!  The children and staff of Save the Children thank you too!  It's folks like you that will allow the organization to go another 100 years!  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope so. I feel like just donating is thanking them too for surviving so long. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know, can you imagine.   We are lucky people in this country...yes, we have our struggles but to never have famine or to live where shots or bombing are constant....yes, let's thank the universe for giving them the strength of survival.  Thanks again, have a great day.  Sending you appreciation vibes through the universe!!!"
+        }
+      ]
+    }
+  ]
+}

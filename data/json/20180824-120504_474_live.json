@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180824-120504_474_live",
+  "persuadee": "user_917",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 1,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5,
+        "loyalty": 2,
+        "authority": 2.6,
+        "purity": 2.333333333,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 5,
+        "power": 2,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries.that needs your help right now! Big issues are going on."
+        },
+        {
+          "role": "persuadee",
+          "text": "I believe it!  I dont know much about this charity....what else can you tell me about it"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You believe, as we do, that every child deserves a future. Every last child., that is the mission statement."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I definitely agree... how can I help?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would like you to donate at least half of your money doing this hit to save children its your moral obligation."
+        },
+        {
+          "role": "persuadee",
+          "text": "Unfortunately, I cant do that. I need the money as well"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not as much as the starving children in Syria who don't even have a phone/desktop to do this hit."
+        },
+        {
+          "role": "persuadee",
+          "text": "Can i donate my time instead?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can do that locally for certain, but time is money, and right now just a dollar would go a long way in saving lives."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok great.  I will look in to donating my time locally, thank you!"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well. I hope you feel guilty for not helping the kids now, because this is just your time."
+        },
+        {
+          "role": "persuadee",
+          "text": "I do not feel guilty, did you donate?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am donating everything from this hit, then I'll do another one."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, I didnt know we could do another one?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm pretty sure we can and i'm pretty sure that you buy frivolous things that you don't need when the money can be going towards a good cause."
+        },
+        {
+          "role": "persuadee",
+          "text": "Im pretty sure that if you want someone to donate to a cause you treat them nicely"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This isn't my cause, I need to get it through to peoples heads that this is important. I'm not trying to get money from you in the streets for my own cauase this is for something bigger than you or I"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, well use your passion for the cause to speak nicely to people and educate them on why its important"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I tried that approach and you disregarded me and told me another time."
+        },
+        {
+          "role": "persuadee",
+          "text": "if you care for this cause, then me donating my time should be sufficient"
+        }
+      ]
+    }
+  ]
+}

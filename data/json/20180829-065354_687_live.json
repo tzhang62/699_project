@@ -1,0 +1,228 @@
+{
+  "dialogue_id": "20180829-065354_687_live",
+  "persuadee": "user_68",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 3.8,
+        "conscientious": 4.8,
+        "neurotic": 3.4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.4,
+        "fairness": 3.75,
+        "loyalty": 2.333333333,
+        "authority": 4.4,
+        "purity": 5,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! Good morning!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good morning!  How are you today?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Doing good. how about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm doing well.  Thanks for asking."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard about a children's charity called Save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I'm not aware of that charity.  Can you share any information about it with me?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is an International non-governmental organization that promotes children's right and provides relief and support for children in developing countries. Those children suffer from hunger and they don't have any access to education"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a cool organization.  Is it headquartered in the United States?  How does the organization get its funding?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The organization funds itself. We don't get any help from the government so we really need your help. Any donation can make a great impact for those kids."
+        },
+        {
+          "role": "persuadee",
+          "text": "Is there any reason why the organization doesn't want grants or other funding from the government? "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Because we believe that when society works together we can achieve great result. We try not to burden the government and hopefully we can do it. 90% of your donation will go straight to the children and we try to keep the cost as low as possible"
+        },
+        {
+          "role": "persuadee",
+          "text": "Can you give examples of how donations are used?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In US, we help kids in poverty and those who cross our southern border. We help them from family separation and detention. In Asia, we help the kids from Rohingya which is traumatic and need a lot of support since the ethnic war in the country. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, but what are some specific examples of where the funds go to help these children?  For example, do you buy food, clothing, and emergency supplies?  That's what I'm asking."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In Rohingya, we set up a camp and provide food, emergency supplies, clean water and shelter for the families there. we helped 30,000 people move to a safer place and we built some infrastructure to help the country recover"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's amazing work!  What about in the US?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Since 1932, Save the Children has been on the ground providing support to the most isolated and underserved children in rural America. We provide food and help them with education through our home visiting program. We help relief the kids in disaster area since Hurricane Katrina and provide those kids with shelter and a safe place."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, I wasn't aware the organization had been in existence for so long."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes we are. I know we need more publicity "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I think that would be very helpful in order for the organization to get more donations."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Can you donate a few cents? It will help us a lot"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate 25 cents."
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you from us and the kids"
+        },
+        {
+          "role": "persuadee",
+          "text": "You're more than welcome.  Have a wonderful day."
+        }
+      ]
+    },
+    {
+      "turn": 12,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have a wonderful day!"
+        }
+      ]
+    }
+  ]
+}

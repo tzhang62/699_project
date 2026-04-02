@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180808-050533_601_live",
+  "persuadee": "user_755",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4.4,
+        "conscientious": 5,
+        "neurotic": 1.6,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 5.25,
+        "loyalty": 3.333333333,
+        "authority": 5,
+        "purity": 4.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 2,
+        "universalism": 1,
+        "self_direction": 1,
+        "stimulation": 6,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 3,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a great organization that looks out for the well being of children in need.  Currently they are looking for individuals to help their cause."
+        },
+        {
+          "role": "persuadee",
+          "text": "where is this organization based? Do they help children from a particular country or is it all around the world? "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They help children mostly in developing countries around the world.  Think about all the stories you hear in the news and on social media about children that need help or have been taken advantage of."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah stories like that are very heart breaking. What types of programs do they offer? Like do they just supply food?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They often protect children from being victims of hunger, violence, and child labor.  They also advocate for schooling and provide opportunities for families to get ahead.  It is a great social cause that is worth donating to!"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sound great but you know my biggest concern with making donations to charities is always the question of just how much of the money I give actually reaches to the intended people."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a very well known, credible organization with transparency.  Visiting the organization's website allows you to understand how even a small donation can have an impact."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh I see so they have a website that I could learn more about them. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Think about how much money you spend on non essentials in your life.  Now think about sacrificing just one of those to help out a child."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah I think its good to help any little bit you can. How much is the typical donation amount usually?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It all depends on what you are comfortable with.  Every bit helps.  But one thing is for certain, you will feel good about your donation!"
+        },
+        {
+          "role": "persuadee",
+          "text": "So after making a donation, I won't exactly see how the money I give will be used right? I mean this is not like sponsoring a child or family situation right?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You will not see how it directly impacts one child, but instead think about focusing on how your donation would impact multiple children and families!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes that is true. Have you made a donation to this organization before?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I try to donate a couple of times per year, especially around the holidays.  I have felt great in the past about this and will continue in the future.  You will instantly feel better about your decision once you do."
+        },
+        {
+          "role": "persuadee",
+          "text": "This will be my first time donating to this organization so sorry if I have a lot of questions about it.  "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No problem.  Many people have questions but inquiring is the only way to know that you are doing the right thing."
+        },
+        {
+          "role": "persuadee",
+          "text": "When making the donation, what are the steps? Once I decide to make the donation what should I do next?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If you would like to make a donation you can now?  How much would you like to donate from you payment..anything from $0 to all of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate $0. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you sure you do not want to make a small donation?  Once again it is for the children!"
+        }
+      ]
+    }
+  ]
+}

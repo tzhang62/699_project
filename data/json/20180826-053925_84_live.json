@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-053925_84_live",
+  "persuadee": "user_2225",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 3.8,
+        "conscientious": 2.2,
+        "neurotic": 1.8,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 1,
+        "purity": 2,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 1,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 76,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello would you like to donate little amount of money to a a children's charity called Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Why would I want to do that?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "because I love , dont you ?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Love is a transitive verb.  It needs an object.  Who do you love?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "excuse me.. that was a typo my friend. because I love children, dont you"
+        },
+        {
+          "role": "persuadee",
+          "text": "Actually I don't.  Children are irritating."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "okay thats fine its your personal preference."
+        },
+        {
+          "role": "persuadee",
+          "text": "There are much more worthwhile charities than those that promote children."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "there could be, i am not denying it."
+        },
+        {
+          "role": "persuadee",
+          "text": "I can think of lots of them.  For instance homeless shelters, food pantries, environmental causes.  "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "understand but thats not the point though. if you dont want to donate to charity called Save the Children. its your choice.. its your money."
+        },
+        {
+          "role": "persuadee",
+          "text": "I can guarantee you I would never"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you do not have to guarantee to me. I dont care if you donate or not. it is your choice my friend"
+        },
+        {
+          "role": "persuadee",
+          "text": "Then why are you asking me to do it.  What are you saving these children from?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "who knows? Did I ask that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It seems implicit in the title of the charity unless its a fraud."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "could be. all i need is to submit this survey."
+        },
+        {
+          "role": "persuadee",
+          "text": "So you weren't even serious about asking me to throw away money on children?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "may be. maybe not."
+        },
+        {
+          "role": "persuadee",
+          "text": "That seems somewhat ingenuous.  Why would you think you could convince me like that?"
+        }
+      ]
+    }
+  ]
+}

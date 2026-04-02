@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "BAD_20180824-020444_983_live",
+  "persuadee": "user_684",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4.4,
+        "conscientious": 4.8,
+        "neurotic": 2.4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 4.5,
+        "loyalty": 5.333333333,
+        "authority": 5.4,
+        "purity": 4.666666667,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 21,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi. how are you. i want to donate money."
+        },
+        {
+          "role": "persuadee",
+          "text": "hello, I am well, how about you? and yes I agree."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "great.then you also want to donate money?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. So, being on topic, what social issue do you want to talk about? political controversies?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "okay. we start to talk the political issue."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. Have you heard about the recent problem with Donald Trump?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes. i hear some problems."
+        },
+        {
+          "role": "persuadee",
+          "text": "There's a lot going on with him, such as the people are exposing his workers one by one and getting them arrested."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "okay. you like donald trump."
+        },
+        {
+          "role": "persuadee",
+          "text": "No sadly, I do not. Do you?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i also don't like him."
+        },
+        {
+          "role": "persuadee",
+          "text": "Why not? What's your reasons? "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "he just like hitlar"
+        },
+        {
+          "role": "persuadee",
+          "text": "How so? Is it because he's a white supremacist?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no.. that's not a problem. In my point he just like hitlar. what do you think of him?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think he's very racist and biased. Very judgmental and idiotic."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "okay. what about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like a president that's more fair like Obama."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i also want that kind president"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. Someone who came from hardship and is understanding. It was great talking to you. Thank you."
+        }
+      ]
+    }
+  ]
+}

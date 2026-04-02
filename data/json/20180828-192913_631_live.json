@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180828-192913_631_live",
+  "persuadee": "user_1307",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.6,
+        "agreeable": 4,
+        "conscientious": 5,
+        "neurotic": 3.2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.2,
+        "fairness": 4.25,
+        "loyalty": 2.666666667,
+        "authority": 3.4,
+        "purity": 3,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 2,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! I'm glad we got matched. Can I start out by asking if there are any charitable causes that you feel specifically drawn to?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I  am very interested in breast cancer and raising funds for that "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you, that is definitely a worthy cause. I wanted to get a feel for whether your interests tended to be focused on people, environment, etc. and I'm glad to hear that you are concerned for people's well-being. Unfortunately the donation I want to bring up isn't directly related to illness, but it is related to the health and livelihood of people. Have you heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It souns vaguely familiar does it help children in this country"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "one of the beautiful things about it is that it helps children in the US AND around the world. (I myself sometimes get a bit discouraged or feel like my personal donations don't mean as much if its reach is too localized. Especially when it's something as important as helping and in many cases rescuing children from violent areas or from malnutrition/disease. Thousands of children die every day due to circumstances that are completely outside of their control and this organization actually helps to provide them with stability which eventually will better our global future."
+        },
+        {
+          "role": "persuadee",
+          "text": "that sounds like something I wuld be interested in."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome! I'm happy to hear it. At the end of the day kids are particularly vulnerable so this organization's mission is one that I feel really strongly about.  URL here is their website if you'd like to check out accreditation before my next topic which is how this HIT lets us help. Let me know when you've looked at it :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "let donate $1"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah! I was just about to say we can choose to donate anywhere from 0 to $2. At the end of the day, what we're really donating is our time (the minutes that it's taken to do this HIT). I don't want either of us to have to forego earning anything for our time, but I think $1 is great"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have children and my son was very ill at one point so anything that helps children I am very interested in.  I checked ou the website and I feel like it is something I can get behind"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand completely and I hope your son is doing better and continues to stay healthy! From what I'm seeing, the donation gets deducted from the task payment and even though it seems like a small donation (in the grand scheme of things) they put 90% of donations to direct aid so every dollar really adds up"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes he is doing better thank you for saying.  Yes every dollar adds up.  I think it is a worthy cause"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! I'm glad to have been matched with a generous person :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree great minds think alike"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes! And if this HIT keeps the same charity for all of the workers, then I think it's great that it's getting visibility too"
+        },
+        {
+          "role": "persuadee",
+          "text": "I didn;t even think aout it like that but you are right.  I think if we could all just donate a tiny bit of our income it would help everybody"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's a great idea. I would too even if it's a small percentage. This is on a similar topic but not directly related, but just in case you shop on Amazon and didn't know-- if you shop through smile.amazon.com you can actually choose a charity that gets a portion of donations on the money you spent. Doesn't cost you extra, I'm sure there are ones devoted to breast cancer!"
+        },
+        {
+          "role": "persuadee",
+          "text": "wow I didn't know at all.  Is that an app or a direct website?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "just the direct website! I think it should be the default honestly. your login and everything is the same and you can change the charity it goes to whenever you'd like :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "awesome I am going to definitely use them I am spending money anyway why not  donate as well.  It is a win win"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes! exactly. I'm buying the same things and use amazon all the time, so it makes me feel a little like I'm helping at the same time. Thanks for chatting and taking this HIT with me:)"
+        },
+        {
+          "role": "persuadee",
+          "text": "you as well thank you for all the information good night."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180903-094545_472_live",
+  "persuadee": "user_374",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 3.6,
+        "conscientious": 3.6,
+        "neurotic": 3.4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5.5,
+        "loyalty": 3.333333333,
+        "authority": 5.2,
+        "purity": 2.666666667,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 3,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 44,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm good. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing great! I am here to let you know about this amazing international foundation called Save the Children that promotes children's rights, provides relief and helps support them in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Please tell me more."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " These children are being used in horrific ways, the food and supplies that are supposed to be going to them are being stolen and we are trying to gather money to ensure the supplies get to these children who really need these supplies and help. With a donation today, not only will we be able to ensure the supply lines safely reach villages, but doctors will also go and help the children with medical care they desperately need. All I ask is that you donate a portion of your task payment to this charity to help the children."
+        },
+        {
+          "role": "persuadee",
+          "text": "How do I know this charity is legit?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are free to look up any information you like at  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "How much of the donations goto the children and the effort?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "100% of your donation will go directly to Save the Children. Just think of it this way, instead of getting your morning coffee, or that bag of chips at lunch, you could donate $2 today and help ensure that 3 children get the care they need and food in their stomachs."
+        },
+        {
+          "role": "persuadee",
+          "text": "Does 100% go to the effort directly or does any of the monies go to employees like the director of the charity ect?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team will collect all donations and send it all directly to Save the children. So it will go to pay for the flights to get the team over there, medicine, food, everything needed to help these children"
+        },
+        {
+          "role": "persuadee",
+          "text": "What roughly is the percentage that goes to the running of the charity and helping the children directly?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Like I said earlier, 100% of your donation goes directly to helping these children. Look, already in 2018 alone, 1,000 children have been reportedly killed or injured in intensifying violence. They need your help. They need your donation more than you do honestly. What is $2 to you when that money can literally save lives over there?"
+        },
+        {
+          "role": "persuadee",
+          "text": "There are many scams out there that take more to profit then to actually help the kids. I need to know these things before I donate even if it is as little as $2."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can go to the website I provided you earlier to know in your heart that this is not a scam. Can I count on you to help these children? Are you willing to trust me enough to donate your task payment to help these children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do not know in my heart that this is not a scam. I have been scammed before. That is why i am asking you for the details. Againwhat  roughly is the percentage that goes to the running of the charity and helping the children directly?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " I went to the website and looked up the actual numbers. 86.5% of donations goes directly to the villages and the rest goes to fund the outreach, website, and publicity. it is a non-profit organization. You don't have to donate the entire amount of your task payment. you can choose any amount from nothing to the $2. I am just hoping you would be gracious to help these children enough to give the $2 and give them a fighting chance. I really believe you know this isn't a scam"
+        },
+        {
+          "role": "persuadee",
+          "text": "How do you donate?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This chat is being recorded, you Tell me how much you would like to donate and I will give it to the research team for them to deduct it from your task payment and send it to Save the Children. How much would you like to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am still not 100% confident this isn't a scam as it is all done via the computer and not face to face."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you like to take a few minutes to go over the website first before you commit?"
+        }
+      ]
+    }
+  ]
+}

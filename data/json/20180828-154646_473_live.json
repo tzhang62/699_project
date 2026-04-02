@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-154646_473_live",
+  "persuadee": "user_113",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.6,
+        "agreeable": 4.6,
+        "conscientious": 4.2,
+        "neurotic": 2.6,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 4.75,
+        "loyalty": 4,
+        "authority": 3.8,
+        "purity": 4.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 10,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am fine, are you interested in donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "not currently, you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am, actually since I've started working on MTurk I could donate through few HITs"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am new to this and do it to earn extra money for living expenses"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I see, I usually donate part or whole of my bonus. Sometimes It does not even hurt the reward anyway. I also have soft heart for children so I donate to children's charity"
+        },
+        {
+          "role": "persuadee",
+          "text": "it did not state what we would be donating any portion of the bonus to, I am not uncharitable but I do like to know what I am donating to."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Actually this HIT is about the charity \"Save the Children\" they fight with children\\'s hunger and disease in 120 countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh wow, that sounds worthwhile.  How much are you donating?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am not specific to donate. I mean I donated $0.50 and $1 before, I will be donating almost same amount this time too. I actually visited its website before, on website there is a minimum for donating, but here anything is possible"
+        },
+        {
+          "role": "persuadee",
+          "text": "I see, so what do we do now?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I can give you a little information about this charity. I am also able to share its website. Their clear financial report made me trust"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think in this arena, we are just supposed to agree upon an amount between $0 - $2 for each of our donation.  "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, but to be honest if they were not clear and if they did not cooperate with well-known companies I could not trust"
+        },
+        {
+          "role": "persuadee",
+          "text": "agreed, I liked to be informed about organizations before I donate to any of them, especially ones that misappropriate funds "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know right. I like donate to make a change, a little amount can actually help if it will be used correctly"
+        },
+        {
+          "role": "persuadee",
+          "text": "and lots of little amounts add up to big amounts as well"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes, exactly. thanks for your time and attention. have a nice day. it is the link you can get more information:  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "ok great thanks for the info!  Have a great week!"
+        }
+      ]
+    }
+  ]
+}

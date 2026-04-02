@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180723-113128_856_live",
+  "persuadee": "user_1332",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 3,
+        "conscientious": 4.2,
+        "neurotic": 3,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 1.4,
+        "fairness": 3.75,
+        "loyalty": 3.333333333,
+        "authority": 4.2,
+        "purity": 1,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 1,
+        "benevolence": 4,
+        "universalism": 2,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 20,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Atheist",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, how much do you know about Save the Children? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm afraid I don't know anything about Save the Children."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's an international organization that promotes education, health and safety for all children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, that's great! What sort of assistance do they offer specifically?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They currently have an initiative to assist children at the Mexican/American border. They also recently aided children impacted by flooding in Japan."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, they really help people all around the world. Are you at all associated with Save the Children?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I've been a donor and advocate for years. It's really easy to get involved."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, really? What's the best way to get involved in your opinion?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Considering the monumental need, there is always a need for funding. Even small donations have a huge impact."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know where I can go to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team here can transfer a donation for you. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That'd be fantastic! Do you know where Save the Children mainly operates out of?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The main headquarters is in Fairfield, CT, and there is also office in Washington DC."
+        },
+        {
+          "role": "persuadee",
+          "text": "They actually have an office near me then. I'd love to visit one of their facilities."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm not sure if they do tours, but you can check out their contact info at  URL  There is a lot of info about the organization there."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, that's unfortunate, but I'll definitely check out all the information on their website."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Excellent! Would you like to donation a portion of your task payment today to get the ball rolling?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would definitely like to make a donation!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! How much would you like to contribute? You can choose any amount from $0 to all of your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll gladly give all of my payment."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's fantastic - the children will definitely appreciate it!"
+        }
+      ]
+    }
+  ]
+}

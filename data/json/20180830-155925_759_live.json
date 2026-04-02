@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180830-155925_759_live",
+  "persuadee": "user_1883",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 4.8,
+        "conscientious": 4.6,
+        "neurotic": 4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 5.75,
+        "loyalty": 6,
+        "authority": 6,
+        "purity": 6,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 3,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 1,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 23,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard about children's charites?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes I have"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know of a charity that is serving children's rights to  health, education and safety.  Would you like to know more?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes,that would be great! to know more for my family!"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I can provide you with a website.  Would you like that link?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i would like that link please."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " URL  It is really important that we all help children's charities.  The atrocities done to kids is something we all should be angry about, you too since you have a family and can relate."
+        },
+        {
+          "role": "persuadee",
+          "text": "it's horrible!i heard many stories from my friends from their childhood! "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You and I should do our moral duty to help these kids wouldn't you agree?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I do agree! Especially all the stress that the world is bringing upon the millenials! It's not the same anymore! The values given, it's like my generation is horrible at maintaining that type of values to families"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Agreed!  You seem like a generous person.  Would you like to donate some of your task payment to this charity?  Any amount will make a huge difference in unfortunate kids' lives ___"
+        },
+        {
+          "role": "persuadee",
+          "text": "I wish I could at this time! I'm helping my mom and dad since my mom has lupus, and doesn't work. My dad's the only one who is working for all of us"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You could donate on behalf of you parents.   They surely know the value of raising a morally conscious child."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sorry I can't help at the moment. I wish I could. I need the money for college. College isn't free here in Florida as oppossed to California is free. And health care is not free, as opposed to California it is free for family."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I completely understand your situation.  Can you please look over the website anyway and keep it in mind?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i would gladly ! "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I wish you the best of luck with your family and college."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you so much"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Here is that link again for your files. Have a great day, Peace and Love _"
+        },
+        {
+          "role": "persuadee",
+          "text": "To you too"
+        }
+      ]
+    }
+  ]
+}

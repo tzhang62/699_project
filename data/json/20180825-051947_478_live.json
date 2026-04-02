@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-051947_478_live",
+  "persuadee": "user_1210",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4,
+        "conscientious": 3.6,
+        "neurotic": 2.4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4,
+        "loyalty": 3.333333333,
+        "authority": 3.6,
+        "purity": 3,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'M READY"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am ready too. How do you feel about children's charity?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "IT IS VERY COMFORT FOR THE CHILDREN'S"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, i'm glad there are organizations to help children, since they can't really help themselves. What are some of the more nameworthy charities you can think of? We have St Judes Childrens Hospital rather close to here as well as several different charities for all kinds of needs"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YEAH,SOME OF THEM CAN'T REALLY HELP FOR THE CHARITY.BUT SOMEONE GIVE'S THEIR HANDS FOR THEM"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, you definitely got to be on the look out for false charities. I use resources like Charity Navigator for this. Have you heard of it? It provides a non-biased \"grade\" for charities based on how thruthful they are as well as how well they manage their funds. It helps me make the right choices and not just throw my money away"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YES I HEARD ABOUT THAT.EVERYONE SHOULD AWAKENED AND GIVES CHARITIES TO THEM"
+        },
+        {
+          "role": "persuadee",
+          "text": "Definitely. Do you donate to charities ever? I am not financially well-off, but I try to give forward what I can. At grocery stores or supermarkets they usually have those Helping Hand charities or something similar and I usually give my change to them. It has to count for something, hopefully.."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YES I DONATE TO MANY CHARITIES. EVEN THOUGH WE ARE NOT FINANCIALLY WELL OFF GIVE A SINGLE DOLLAR IS HELP THEM TO SATISFIED FOR FOOD"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah definitely. President Obama did the same sort of thing with \"Grassroots\" Fundraising. Instead of getting a few really large donations, he was able to get several millions of small donations to fund his presidential campaign. It shows the power of small amounts of money. Charities rely on funds to keep doing their work so I think it\\'s important to help when possible. I always told myself if I am ever more financially secure in the future, I would help as much as possible."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " THAT'S GOOD TO DO"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you. Do you also have charities soliciting money in grocery stores and gas stations or banks around you?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "NO BUT IN SOME SORT NEARBY"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thats good. At least you have some local people trying to make a change"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "FINE.YEAH ABSOLUTELY SURE  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Very fine. I hope you're having a good day"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "SURE.THANK YOU.YOU TO HAVING A NICE DAY"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I am having a nice day. It's raining here currently pretty hard but I like thunderstorms."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "OK.HAVE A SAFE AND GOOD DAY"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, I don't plan on doing anything today but relaxing but I will try to make it safe"
+        }
+      ]
+    }
+  ]
+}

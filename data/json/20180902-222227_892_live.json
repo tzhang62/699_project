@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180902-222227_892_live",
+  "persuadee": "user_322",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 2.2,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5.75,
+        "loyalty": 4,
+        "authority": 4.2,
+        "purity": 3.333333333,
+        "freedom": 2
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 6,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi there!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello.  How you doin"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "pretty good.  It looks like this chat is supposed to be to learn more about \"Save the Children\".  Have you ever heard of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I am aware of that charity"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It seems vaguely familiar but I never paid attention specifically.  Have you ever donated to them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not but I have to some others recently"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you feel that Save the Children is a good charity to give to?  From what I'm reading, it sounds like a great cause"
+        },
+        {
+          "role": "persuadee",
+          "text": "I know a little can you maybe provide some info for me?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It seems to be international, and supports children in developing countries.  It's apparently very influential in war zones like Syria"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh wow that is good to know.  I know Syria is a mess recently"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely.  It says on their site that in the first two months of this year alone, 1000 children were killed or injured there"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ugh that is rough..  Nobody deserves that in this world"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I can't imagine what that's like for the parents.  As a mom myself, I'm thinking about donating my earnings from this task to them"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a good idea so what amount is the max i can donate?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "From what I can tell, we can donate anywhere from 0 to $2 (the full payment).  Then through the official Save the Children website, I'm sure there's no max (and there'd be a tax deduction)"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok good to know.  Thank you very much forthat info you have been very helpful!  I will donate all of $2 then :)"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How often do you donate to things like this?  "
+        },
+        {
+          "role": "persuadee",
+          "text": "There are always things in my community that I attend and donate as much as I can and donate my time as well at the local Salvation Army."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I usually give to animal charities like the local no-kill shelter, but it's always interesting to learn about new places to make an impact.  Do you feel that you donate more in terms of money, or in terms of volunteering your time?"
+        },
+        {
+          "role": "persuadee",
+          "text": "More money but I enjoy giving the time"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm usually pretty busy so try to donate a little here and there.  Anyway, glad to meet you!  Have a great rest of your night!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Nice to meet you as well have a good one :)"
+        }
+      ]
+    }
+  ]
+}

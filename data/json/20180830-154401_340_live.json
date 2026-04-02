@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180830-154401_340_live",
+  "persuadee": "user_1765",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.4,
+        "agreeable": 3,
+        "conscientious": 4.4,
+        "neurotic": 1,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 3.25,
+        "loyalty": 2.666666667,
+        "authority": 3,
+        "purity": 3,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 2,
+        "stimulation": 3,
+        "hedonism": 5,
+        "achievement": 2,
+        "power": 4,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 10,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello. I am great! How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing well. Are you aware of the charity Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have heard of it, but don't know anything about it."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a great charity. It helps children all around the world. "
+        },
+        {
+          "role": "persuadee",
+          "text": "What do they do?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "that is a really vague answer."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "A specific example is helping children in war torn countries like Syria."
+        },
+        {
+          "role": "persuadee",
+          "text": "but how exactly do they help them?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "By giving aid such as food."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds great. Do they provide education also?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, you can learn more here.  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "thanks. I will check it out."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I really feel like I should research it more."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Even a few cents helps. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I really need the money from Mturk. That's why I'm here."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Me too but I think some one else could benefit much more than you and I could from 10 cents"
+        },
+        {
+          "role": "persuadee",
+          "text": "You seem really passionate about this non-profit. I just checked their website. Their annual report looks good."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Will you donate that small amount?"
+        }
+      ]
+    }
+  ]
+}

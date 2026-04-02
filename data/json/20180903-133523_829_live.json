@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-133523_829_live",
+  "persuadee": "user_221",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 1.2,
+        "conscientious": 4,
+        "neurotic": 3,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.2,
+        "fairness": 4,
+        "loyalty": 4.333333333,
+        "authority": 5.6,
+        "purity": 5,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 2,
+        "universalism": 3,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 3,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 43,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello there. What do you think of children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "mine are a pain most of the time"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Haha, it was quite the adjustment for me and my wife once we had our baby daughter. Worth it though. How old are your kids?"
+        },
+        {
+          "role": "persuadee",
+          "text": "22,6, and 2. and yours?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow, that's quite the range. We just have one, she's only half a year old."
+        },
+        {
+          "role": "persuadee",
+          "text": "very nice, they're actually fun at that age.  I've basically had 2 different adult lives."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, we're not looking forward to the teenage years but we hope to keep a good relationship with her so she doesn't totally rebel."
+        },
+        {
+          "role": "persuadee",
+          "text": "All 3 of mine are girls, my 2 cats are girls, and plus my wife.  I'm looking to find some sort of male presence in my house.  Maybe I should get a dog."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Dang, defying the odds there with three girls. I've always wanted a dog but we're pretty tight on money plus the apartment we live in doesn't allow pets unfortunately."
+        },
+        {
+          "role": "persuadee",
+          "text": "We just moved into a bigger house so when they are teenagers I won't have to fight for a bathroom"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That must be nice. Flip the toilet paper the way you want, leave the seat up etc. I wish we could afford a house but it's too expensive where we live."
+        },
+        {
+          "role": "persuadee",
+          "text": "They are pretty affordable here right now, but the market is climbing.  With rising interest rates it'll make it even harder.  This will be the last time I move until I retire though."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Putting down roots, eh? Say, what would you think of a donation to  URL  Not everyone is as fortunate as us and I'm planning to donate $1 to them as part of this HIT."
+        },
+        {
+          "role": "persuadee",
+          "text": "nope, I'm very generous with my donations but I'm not willing to give to organizations that have top heavy costs."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's too bad, though I get what you're saying. Is there anything I could say to change your mind? I don't think  URL as that much overhead."
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I have my preferred charities and they are not on my list"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand. It's good to do your research and at least you're not sitting idly by and being part of the problem."
+        },
+        {
+          "role": "persuadee",
+          "text": "My church has had great success with 99.4% going to the needy."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, while I'm not religious myself, churches can do a lot of good for their local communities."
+        },
+        {
+          "role": "persuadee",
+          "text": "There are a lot of good organizations out there, I just hope people do their research before donating time and money."
+        }
+      ]
+    }
+  ]
+}

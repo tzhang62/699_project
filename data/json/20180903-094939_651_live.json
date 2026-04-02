@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180903-094939_651_live",
+  "persuadee": "user_1879",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.8,
+        "conscientious": 4.8,
+        "neurotic": 1.2,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 3.666666667,
+        "authority": 2.2,
+        "purity": 1.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 6,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 42,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi.  How are you today? How is your holiday weekend going?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good and you?  Going to a bbq later."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Nice.  Yeah mine is going well too.  I'm just happy not to have to work today.  How about you? Are you off today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah been off for a couple of days. It's nice."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Nice.  You know every year around this time I try to give a little bit of money to charity, before the holidays start and I know I'm going to be broke. How about you? Do you usually give to charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I give from time to time, if it's a good cause"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Nice.  What kinds of charities do you usually give to, if you don't mind me asking?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I usually give to local charities that provide for the homeless."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do as well here in Chicago. Recently though, I've started to give more to charities that have to do with children. I feel like children are often the most as risk in disasters and conflict around the world. With them even just a little bit of money goes a long way in feeding them. Have you ever donated to a children's charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have donated to the McDonald house"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Nice. I remember seeing those commercials on TV.  One that I like is called Save the Children.  It's an organization that helps children in very difficult circumstances, both here in the US and around the world.  Have you heard of them before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds like a good cause.  Do you have a website?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. It's  URL   There you will see the various projects they are working on.  For exaxmple, the work they are doing in Syria right now is incredibly important as there are unfortunately thousands upon thousands of orphans due to the war."
+        },
+        {
+          "role": "persuadee",
+          "text": "Looks like they also help border children in the US.  I am all for that."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. I agree. That's also a very important endeavor.  There are just so many difficult situations out there for children.  But it's good to know at lease one organization tries to help the most in need.  Did you know that they accept donations from mturk?  So we could donate directly to them from our funds for this HIT.  Even small amounts go a long way when so many people donate."
+        },
+        {
+          "role": "persuadee",
+          "text": "I can donate 50 cents right now, the rest goes into my childs college fund"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok. That sounds great.  I'm going to donate a similar amount myself"
+        },
+        {
+          "role": "persuadee",
+          "text": "sounds good, it is always worthwhile to donating something, nothing is too small"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree.  Especially with how many people are participating.  If everybody in America gave 1 dollar today, that would be 370 million.  It's amazing how many adds up"
+        },
+        {
+          "role": "persuadee",
+          "text": "Plus who doesn't want to help children?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exactly.  Well, you take care and enjoy the rest of your holiday. It was nice chatting with you"
+        },
+        {
+          "role": "persuadee",
+          "text": "Nice chatting with you too."
+        }
+      ]
+    }
+  ]
+}

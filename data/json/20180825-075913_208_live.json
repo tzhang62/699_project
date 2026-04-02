@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180825-075913_208_live",
+  "persuadee": "user_882",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4,
+        "conscientious": 4,
+        "neurotic": 2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 4.75,
+        "loyalty": 3.333333333,
+        "authority": 4,
+        "purity": 3.333333333,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 6,
+        "hedonism": 3,
+        "achievement": 5,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 25,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be interested in donating to Save the Children ?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am one who like to donate. Can you tell me more about it?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children helps to promote childrens rights to health, education, and safety."
+        },
+        {
+          "role": "persuadee",
+          "text": " Do they have any focus right now?  More as where are the majority of the fund headed towards right now/"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "At this point a lot of the focus is children in war zones. some of these donations can address the problem of the daily threat of violence"
+        },
+        {
+          "role": "persuadee",
+          "text": "It seems like Syria seems to be a high stakes area. Are any fund going to help the the children in Hawaii after the volcano and hurricane?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm not sure, but I think that would be a great idea. Maybe you could get more information on that by getting in contact with someone at  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "What are some of the things that they do for the children? I would like to donate but I am not a huge fan or donating just for promotion?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They help to provide basic health care, provide disaster relief, and help to ensure their rights to education and safety. How much would you like to donate ? Your donation will be deducted from your task payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am interested in donating most of my task payment. How would I go about this?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do believe you have to go to  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": " Would 60% of the task payment be enough? I know its not much."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, that sounds good. How much would that be ?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it would be roughly $1.20. Is there a follow up on to see how my money while little is may be is being put to use?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do believe you can get that information from their website. Thank you so much for taking the time to speak with me and also for your donation. Take care and have a great day."
+        },
+        {
+          "role": "persuadee",
+          "text": "This charity seems to have children's best interests at heart. I am very happy to help"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes it does. Now, how do we submit this hit ?"
+        },
+        {
+          "role": "persuadee",
+          "text": "We still have chat a bit more. Have you heard any break thought about this charity? I am really interested."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You were asking about the hurricane relief in Hawaii. From what I understand, they are on stand-by and ready to provide help if needed. I think that is awesome. I had no idea they operated in the USA also. I always thought these organizations focused on other countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is very awesome. I am proud to be apart of helping them help others"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I also found out that 86% of donations goes to services and only 5% goes to management. I was glad to hear that. It was nice chatting with you. I enjoyed this. You take care and have a good day."
+        }
+      ]
+    }
+  ]
+}

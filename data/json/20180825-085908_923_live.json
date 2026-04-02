@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180825-085908_923_live",
+  "persuadee": "user_785",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 4.4,
+        "conscientious": 5,
+        "neurotic": 2.8,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 4.5,
+        "loyalty": 3.333333333,
+        "authority": 5.2,
+        "purity": 4.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 5,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 47,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm good!  How are you doing?  What's your feelings about giving to children's charities?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Itvdepends on the charity. Some of them are scams I think. Do u donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree that you have to be careful.  I do donate to Ronald McDonald House and St Jude.  How much do you donate?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have donated to Ronald McDonald before, but not on a regular basis. Have you heard of Save The Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have heard of Save the Children but I'd rather keep my donations US-based "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree on thay most of the time, but this organization does wonderful things for these children."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am not sure about where all the donation money ends up.  I'd rather give to Ronald McDonalds especially since I know people who have personally benefited. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I can understand that, but in my experience with this organization they truly use the donations for the kids and have prevented many from starving to death."
+        },
+        {
+          "role": "persuadee",
+          "text": "there are so many starving and abused kids here in the US that I'd feel more comfortable helping them first. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are right, but you can donate a portion of ypur payment to this organization and continue to donate to your charities. "
+        },
+        {
+          "role": "persuadee",
+          "text": "that's true.  I could spread out donations. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Right, every little bit helps. I will be donating from my payment today. Are you willing to donate a portion of your payment?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'd rather donate to Ronald McDonald - how much are you donating, though?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am donating .15 of my payment to Save The Cildren. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll donate but not that much"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's fine any amount helps. Thank you so Mich for your donation!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Would you give some of that .15 to Ronald McDonald?  I'd do .15 with splitting "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would be willing to consider that."
+        },
+        {
+          "role": "persuadee",
+          "text": "OK perfect!  Let's both do .15 but split among Ronald McDonald and Save the Children!"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! Thank you for your donation!"
+        }
+      ]
+    }
+  ]
+}

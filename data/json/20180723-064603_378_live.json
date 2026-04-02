@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180723-064603_378_live",
+  "persuadee": "user_922",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.4,
+        "agreeable": 2.2,
+        "conscientious": 4,
+        "neurotic": 2.8,
+        "open": 2.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 2.75,
+        "loyalty": 1.333333333,
+        "authority": 3.6,
+        "purity": 2,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 5,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 1,
+        "stimulation": 6,
+        "hedonism": 1,
+        "achievement": 4,
+        "power": 4,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 40,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 12,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, I'd like to interest you in committing to a donation towards the Save the Children fund, an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "I appreciate your concern.  Tell me more about this charity before I make a decision."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a foundation that runs world-wide with a focus on providing health, education, protection, hunger elimination, emergency aid, and global advocacy. So far we have reached 155 million children in 120 countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Interesting that you know so much.  How long has this charity been around?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The charity was founded in 1919 and their belief is that every child deserves a future so nearly 90% of every dollar goes directly into the mission itself while the remaining 10% goes directly into fundraising and advocacy awareness programs to help promote their current efforts. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is important that most of the money goes to the charity and not into administration."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Agreed, they post their yearly audit reports so that individuals can track where the funds are allocated."
+        },
+        {
+          "role": "persuadee",
+          "text": "It looks like they will be celebrating their 100 year anniversary soon. That is quite a milestone."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, they are an extremely reputable charity that have been in good standing for the entirety of their history. Originally founded immediately after World War I when so many children were orphaned and/or homeless. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is interesting.  Do they do work in the United States or just overseas?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They work world wide providing both support in the US and overseas, the US chapter was founded in 1932 following the great depression, and today their team goes where other's cannot - to the most rural communities in the US. Last year, they provided support to 237,000 US children across 22 states and Puerto Rico."
+        },
+        {
+          "role": "persuadee",
+          "text": "What country outside of the US do they do the most help for?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Other than the US, Africa receives 43% of the budget, helping more than 32 million children in 2016 across Burkina Faso, Burundi, Democratic Republic of Congo, Ethiopia, Guinea, Kenya, Liberia, Malawi, Mali, Mozambique, Niger, Nigeria, Rwanda, Sierra Leone, Somalia, South Sudan, Sudan, Tanzania, Uganda, Zambia, and Zimbabwe."
+        },
+        {
+          "role": "persuadee",
+          "text": "Interesting. Yes I see that most children are helped in Africa."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Right. So, can I interest you in making a donation from your reward today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Although I do appreciate all of your info, I am not interested in making a donation at this time."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you certain? Just a small donation can make a large impact on the entire life of a child and allow them to receive proper medical care and education, food and safety."
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand, but I already have charities that I support on my own.  Thank you, but no."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok, I thank you very much for your consideration!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You are more than welcome."
+        }
+      ]
+    }
+  ]
+}

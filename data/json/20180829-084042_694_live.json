@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180829-084042_694_live",
+  "persuadee": "user_1305",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4,
+        "conscientious": 4.6,
+        "neurotic": 1,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 5.5,
+        "loyalty": 3,
+        "authority": 2.6,
+        "purity": 2,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 2,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 60,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 12,
+      "religion": "Atheist",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "how are you today?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "so you gonna donate or what"
+        },
+        {
+          "role": "persuadee",
+          "text": "sure I can donate but what is the game?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you gotta donate your payment "
+        },
+        {
+          "role": "persuadee",
+          "text": "If I donate, what do I get in return?  Will you donate the same amount back to me?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, I don\\'t believe that\\'s the case. However, it\\'s for a good cause. \"Save the children.\" dont you like children? they need your help. its just 2 bucks. or ill tell you what, how about just half?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll give .50 if you send are actually an mturk human.  respond with your mturk number and I'll donate .50"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "why should i give you my mturk number? also, i think you should be a little bit more generous, come on bro, 1 dollar wont kill you. "
+        },
+        {
+          "role": "persuadee",
+          "text": "ok, I'll do $1 but I want to know your mturk worker ID to prove it's a person"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no you could use my info to do some sketchy crap. Don't i sound human, what kind of AI talks like this. Also, im skeptical to see if youre actually human. tell me a joke to prove it. robots cant laugh, a im sure you know "
+        },
+        {
+          "role": "persuadee",
+          "text": "That's true.  I do believe you are human based on the conversation.  I'll donate a $1."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "sounds good thanks"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hopefully it is for a good cause and not just a waste."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "its for a good cause, im not a complete asshat"
+        },
+        {
+          "role": "persuadee",
+          "text": "that's good.  you do have to be skeptical though"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hear ya. When is this over?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I was wondering the same thing.  I think it's 10 exchanges"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how many has it been?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I haven't counted but we must be very close.  Hopefully we can move on soon to get back to other tasks."
+        }
+      ]
+    }
+  ]
+}

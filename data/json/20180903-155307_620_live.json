@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180903-155307_620_live",
+  "persuadee": "user_1072",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 3.4,
+        "conscientious": 3.4,
+        "neurotic": 4,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 5.5,
+        "loyalty": 5.333333333,
+        "authority": 5.8,
+        "purity": 6,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 2,
+        "universalism": 2,
+        "self_direction": 1,
+        "stimulation": 1,
+        "hedonism": 2,
+        "achievement": 1,
+        "power": 1,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 24,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello-- have you ever heard of the charity Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": " Curious.  quite im me to the explain exain you can have i think UI'm"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international charity that provides food and services to children in desperate need around the world."
+        },
+        {
+          "role": "persuadee",
+          "text": " africa like countries in donations the Is much how interesting sounds That"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exactly!  They work in Africa and other places around the world where children need help.  Would you be willing to donate some of your task payment to this charity to help children in need?"
+        },
+        {
+          "role": "persuadee",
+          "text": " eventually donate will will will i moment the at low quite Is.  money my but Yes"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand.  Sometimes I have money problems too.  But if you think about the children that would be helped, they have nothing.  No food, no medical care, sometimes no home.  You can donate anything from zero to the full task payment amount.  It would really help."
+        },
+        {
+          "role": "persuadee",
+          "text": "card debit my use i do work this does Howyou for fine is that if 0$ donate would I"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team conducting this conversation task will collect all donations and send them to Save the Children, so you don't need a credit card.  Even a few cents would help provide food or clean water for a child."
+        },
+        {
+          "role": "persuadee",
+          "text": " house my around change of bit little a have i cool Thats"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm so happy that you're willing to give!  If you want to donate part of this task payment, all we need to do is agree on an amount."
+        },
+        {
+          "role": "persuadee",
+          "text": " nickels nickela some have i house my around check to have i acceptable dimes and pennies is Okay"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In this case, we will use electronic payment through this task.  It could be up to $2.  How much do you think you would like to donate from your payment?"
+        },
+        {
+          "role": "persuadee",
+          "text": "enough cebt1 5 5_5050$ Is"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm sorry--I don't quite understand the amount you are suggesting.  Donations are in US$.  So it would be $0.15, for example?  or maybe $0.50?"
+        },
+        {
+          "role": "persuadee",
+          "text": "cents01 0. donate i Can"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Just to make sure, you would like to donate $0.10 US?  Is that right?"
+        },
+        {
+          "role": "persuadee",
+          "text": "cent1  its is phone my sorry Im"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, so just one cent?  Is that your donation amount?  Every cent helps, but ten cents would be even better!"
+        },
+        {
+          "role": "persuadee",
+          "text": "tjst with.  with agree I.  cents10 "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great!  Ten cents to help children!  Thank you so much!"
+        }
+      ]
+    }
+  ]
+}

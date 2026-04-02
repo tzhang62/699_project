@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-112903_682_live",
+  "persuadee": "user_91",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 5,
+        "conscientious": 4.4,
+        "neurotic": 2.2,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 3.25,
+        "loyalty": 4,
+        "authority": 5.6,
+        "purity": 6,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 5,
+        "universalism": 2,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 9,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm okay. I've been pretty tired lately. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Me too! It's been raining so much in my area...hard to not be tired! Do you have time for me to tell you about my favorite charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "We haven't gotten much rain, I just have a new baby, so I guess it is to be expected. Sure I'd love to hear about it."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "New baby...I barely remember those days...probably because I was exhausted.  After I had my baby, I started becoming interested in the charity, Save the Children.  Have you heard of them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have but I don't know much about what they do. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are an organization that helps support children in developing countries.  It's hard to realize how fortunate we are to have the resources we do."
+        },
+        {
+          "role": "persuadee",
+          "text": "What kinds of things do they do for children? Is it nutrition related? Or education?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They help in pretty much every area.  Fight fornchildrens rights, get them healthcare, help with education, etc.  Do you currently donate to any charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do. We donate to St Jude's regularly and do a fundraiser for the CF Foundation every year.  "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Those are both great foundations too! If you ever have any extra to spare, you should consider donating to Save the Children too.  When I read about what they do, I just feel so blessed to have my baby safe with me."
+        },
+        {
+          "role": "persuadee",
+          "text": "We do often take things like that for granted.  Do you know how much of donations go directly to the charity. Some foundations do a better job then others."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "A little over 80% go right to helping.  Around 10% is used for fundraising.  The rest just keeps the foundation operating.  They do a good job of allocating resources."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds like they a good job.  I would like to make a donation."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! You can actually donate any amount of your earnings today.  Any amount helps as you know."
+        },
+        {
+          "role": "persuadee",
+          "text": "How do I do it? Do I just say the amount?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "At the end, you'll be asked how koch of your $2 that you'd like to donate.  You'll enter the amount and the researchers will make sure the funds get to the organization."
+        },
+        {
+          "role": "persuadee",
+          "text": "OK that sounds easy. Thank you for all of your knowledge on this subject."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks for listening.  You are obviously a very giving person.  I hope you get some rest!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, me too! haha! Have a great weekend."
+        }
+      ]
+    }
+  ]
+}

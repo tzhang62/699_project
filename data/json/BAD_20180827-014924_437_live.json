@@ -1,0 +1,111 @@
+{
+  "dialogue_id": "BAD_20180827-014924_437_live",
+  "persuadee": "user_1482",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 3.6,
+        "conscientious": 3,
+        "neurotic": 3.6,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4.5,
+        "loyalty": 5,
+        "authority": 5.6,
+        "purity": 5,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 1,
+        "universalism": 2,
+        "self_direction": 3,
+        "stimulation": 2,
+        "hedonism": 1,
+        "achievement": 2,
+        "power": 3,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 35,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how are you"
+        },
+        {
+          "role": "persuadee",
+          "text": "i am fine."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "do you know children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, i know children charity. "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "are you donate any charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes sir. but not now one year back."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how much amount you gave charity?"
+        }
+      ]
+    }
+  ]
+}

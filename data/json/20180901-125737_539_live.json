@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180901-125737_539_live",
+  "persuadee": "user_2249",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.6,
+        "agreeable": 4,
+        "conscientious": 2.6,
+        "neurotic": 2,
+        "open": 2.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 5.25,
+        "loyalty": 3.333333333,
+        "authority": 3.4,
+        "purity": 2.666666667,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 2,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 4,
+        "achievement": 2,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 56,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "My name is Ren, how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi Ren! I am doing fairly well, thank you."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I see we should discuss a social issue. How do you feel about struggling children in developing countries?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I feel sad for all children that have to struggle; no matter where they are from."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I feel the same way! I saw this clip today that just broke my heart"
+        },
+        {
+          "role": "persuadee",
+          "text": "What type of clip was it? Were the children without family and the necessary tools to survive?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It was one of those emotional videos, showing children and their families without food and other necessities. It got me thinking of how I can help."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is sad. There are so many people in this world that don't have money, so they have to rely on other people to help them. I see homeless people here, and sometimes try to help them out also."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "My heart just goes out to them. Would you be willing to donate a portion of your bonus to these children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "What organization would be receiving the donation?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children. The research team can organize for them to receive it. I am also going to donate half of my bonus to them. Things add up and can make a difference in someone's life. Will you help us?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It\\'s very hard to not be leery about about online donations; but in this case, I would donation a portion to this cause. Can you tell me a little more about \"Save the Children\"?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. "
+        },
+        {
+          "role": "persuadee",
+          "text": "You seem to know a lot about this organization; have you made donations to this cause previously?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Actually I haven't. I was just looking for a way to make a contribution and found them. The researchers for this study will handle the monetary contribution. These days you really have to be careful of sending money to anyone. I figured that since this is a bonus, we wouldn't even have to give any credit card information, it's perfect. How much do you like to donate to the charity? I'm giving a dollar! "
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I have an amount in mind; do you know what percentage of all donations actually go directly to the cause?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "All proceeds donated will be given to the charity. We really have to help each other in this world. Thank you so much for our talk today and your donation. Hopefully other opportunities will allow us to be more effective in changing the world around us!"
+        },
+        {
+          "role": "persuadee",
+          "text": "It was interesting talking to you, do you donate often to charities? "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do! from I can establish that it will help someone in need I will definitely give. By the way, I'm curios how much have you decided to give? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I will also donate $1.00."
+        }
+      ]
+    }
+  ]
+}

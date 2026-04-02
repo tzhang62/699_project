@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180830-184045_958_live",
+  "persuadee": "user_1946",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 3.2,
+        "open": 4.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 6,
+        "loyalty": 4.333333333,
+        "authority": 5.4,
+        "purity": 2,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 41,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi. Save The Children is a good charity. "
+        },
+        {
+          "role": "persuadee",
+          "text": "It sounds like a good charity. Do you know the purpose of their charity? "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "To help impoverished children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Nationwide or worldwide?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I believe they're worldwide."
+        },
+        {
+          "role": "persuadee",
+          "text": "What have they accomplished so far?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ending hunger for some. The need is greater than the supply."
+        },
+        {
+          "role": "persuadee",
+          "text": "I imagine it would be. I hate to think of a hungry child."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you approve of giving to charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do. I give to a few charities."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do too."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is a great quality."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I think so too."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you often donate to charity?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. Tithing is part of it. "
+        },
+        {
+          "role": "persuadee",
+          "text": "What is tithing?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Giving a tenth. Giving to Save the Children is possible. Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2). Do you want to help?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. I would like to donate."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great. Decide ho much and the researchers send it on to them. Nice chatting with you!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you. Have a great night."
+        }
+      ]
+    }
+  ]
+}

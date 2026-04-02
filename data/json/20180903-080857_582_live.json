@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-080857_582_live",
+  "persuadee": "user_1394",
+  "donation": 1.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4.2,
+        "conscientious": 4.2,
+        "neurotic": 1,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 6,
+        "authority": 6,
+        "purity": 6,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 26,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of save the children? Its a great charity to help kids. Would you consider donating to this cause?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I dont think I have, can you tell me more about it?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah its a charity that ensures childrens rights to health, education, and safety. They work with children in less fortunate countries and war torn areas. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh wow that seems great. I think I would love to help the children"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can choose any amount from 0$ to 2$, whatever you do choose to donate will be going to help unfortunate children."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I will go with 1.50. I hope this helps."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It definitely will. Thank you so much for your donation!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You are very welcome. I cant wait to hear the progress this charity makes."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " URL    this will give you more information if youre interested. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I will check it out right now!"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Glad to hear that,"
+        },
+        {
+          "role": "persuadee",
+          "text": "The site looks great! I dont regret making this donation!\\\\"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thats good, we'd hate to have anyone regret"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thats for sure, I think more people will donate to this great cause too!"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We dont spend money on tv commercials so word of mouth is the best way to let others know"
+        },
+        {
+          "role": "persuadee",
+          "text": "You sure are spreading the good word of it, thank you for that."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your welcome and thank you for your help"
+        },
+        {
+          "role": "persuadee",
+          "text": "Dont mention it, I love to help!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The world needs more people who love to help the less fortunate."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is very true, it would be a better place."
+        }
+      ]
+    }
+  ]
+}

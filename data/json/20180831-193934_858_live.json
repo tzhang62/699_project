@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180831-193934_858_live",
+  "persuadee": "user_568",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.8,
+        "agreeable": 2.8,
+        "conscientious": 3.8,
+        "neurotic": 2.4,
+        "open": 2.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 3,
+        "loyalty": 4.333333333,
+        "authority": 3.4,
+        "purity": 2.666666667,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 3,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how is it going today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello its going fine thank you. And yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing pretty well now that the 3 day weekend has arrived :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I'm looking forward to a break from work finally! :)"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hear ya there!  Ok I just want to know a little more about you.  Have you recently donated to any charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I donate a portion of my paycheck every 2 weeks to the united way. I also volunteer once a year to the humane society and big brothers and big sisters organziation in my city."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow that is admirable!  Wish there were more people like you in this world.  It would be a much better place.  I have donated as well whenever I can.  Today you and I can both make a difference to a certain charity that could really use our help.  h"
+        },
+        {
+          "role": "persuadee",
+          "text": "And which charity is that?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of Save the Children Foundation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I believe I have yes."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Because of a lack of support for children in developing countries, especially in war zones. For instance, millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence.  Save the Children is focusing on getting these children into safety."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am willing to donate a portion of my payment to this cause."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is what I like to hear.  I tell you what, you can donate any amount from $.01 to $2.00 from this turk study.  I will match whatever you would decide to donate!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate $1.00 to this cause. I would like to keep the other dollar for doing this study please."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, that is more than acceptable and very generous of you.  So $1.00 from each of us will be donated can you please confirm that amount."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate $1.00."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Cool,  I hope you have a good weekend"
+        },
+        {
+          "role": "persuadee",
+          "text": "You as well thank you! :)"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Football is on the horizon :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes it is thank goodness! :)"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Alrigh peace be with you"
+        }
+      ]
+    }
+  ]
+}

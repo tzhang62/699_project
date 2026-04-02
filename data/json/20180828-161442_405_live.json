@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180828-161442_405_live",
+  "persuadee": "user_577",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 4,
+        "neurotic": 1.6,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 6,
+        "authority": 6,
+        "purity": 6,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 6,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 6,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 25,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would like to ask you to donate money to the Save The Children Charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "What is that"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They give children in the USA and around the world they give children a healthy start in life , the opportunity to learn and protection from harm."
+        },
+        {
+          "role": "persuadee",
+          "text": "Is this organization trustable?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it is very trustworthy.Charity watchers, consumer advocates and donors  have deemed this charity trustworthy.  They have been the world's  leading charity for over 100 years"
+        },
+        {
+          "role": "persuadee",
+          "text": "And how do they help these children? As in the specific"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Their US programs reaches America's most vulnerable children through early education, literacy,health and disaster preparedness. They work in 120 countries.They do wherever they are needed and do whatever it takes to ensure children grow up healthy, learning and safe."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am not sure, do they do any voluntary work?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They have helped over 157 million children last year. Ninety percent of every dollar raised is used directly for the children. They do have volunteers to help with their mission. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they have any physical office I can visit?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "501 Kings Highway East, Suite 400 Fairfield, CT 0682 is their physical address.Hours of Operation Mon-Fri 9:00am-5:30pm EST | Main Switchboard 203.221.4000"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good, so, what is the minimal donation to this charity?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can choose to give $0 to $2 of your task payment. But if you want to personally give to this non-profit charity you can choose to give monthly or a one time donation. I would appreciate it if you would donate at least one dollar."
+        },
+        {
+          "role": "persuadee",
+          "text": "It sounds like a thing I'll be doing from now on"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That sounds great! You will be helping a child in need. You wouldn't believe how many children die each year when the world knows how to save  them."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds very sad, I'm glad I can help"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, 16,000 children under the age of 5 die each year from preventable causes, 1 in 6 children worldwide aren't in school and 1 in 80 children have to flee their homes because of violence,, they are giving up everything."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds awful, I will give all of my wage to these poor kids"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So you will give the whole $2 to this charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I will, is least I can do"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you very much. The research team will collect all donations and send it to Save the Children."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180719-120436_413_live",
+  "persuadee": "user_1363",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.8,
+        "agreeable": 1,
+        "conscientious": 1.8,
+        "neurotic": 4.2,
+        "open": 1
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 1,
+        "purity": 1,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 1,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 1,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of the Save the Children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I actually have not. What do they do to help children?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is an international organization that helps protect and promote rights for childrens and provides for them in suffering conditions - such as lack of basic needs, like water, clothing, and food."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm glad a charity like that exists internationally."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's for a great cause. Children are the future and unfortunately too many of them don't get the quality of life that we take advantage of today. Sometimes we're in a better place and we have to do what we can to help their conditions a little bit. Even little bits can go a long way, you know?"
+        },
+        {
+          "role": "persuadee",
+          "text": "it does, and charities can go further with the amount of money donated."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely. I remember seeing ads on the television about it and it breaks my hear to see children so sad and suffering in conditions that they live in. I haven't personally witnessed experiences first hand, however, it comes down to basic human needs."
+        },
+        {
+          "role": "persuadee",
+          "text": "It's sad to think being born in the wrong conditions can have such a lifelong impact."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exactly. It's not like we really get the choice of how/when/where we are born. It's a matter of chance. It's unfair to be born into conditions like that."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hopefully, more the people born more lucky can lend a hand."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely! Would you like to be able to assist some of these children by donating any amount of your choosing up to $2? A little bit can go a long way!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, absolutely. I can donate $0.50."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The charity will greatly appreciate your contribution I'm sure! Are you absolutely sure you'd like to donate $0.50?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I am sure."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, the charity will greatly benefit from your help! If you'd like to donate a few more cents, that would help even more children get out of poverty and live a much more clearer life."
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand. Unfortunately, I have to take care of my kids, too, and can't afford to help more."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I absolutely understand. Thank you for taking the time to help assist the charity and I hope that you have a wonderful day!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope you do as well!"
+        }
+      ]
+    }
+  ]
+}

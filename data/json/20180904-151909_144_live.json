@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180904-151909_144_live",
+  "persuadee": "user_380",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.4,
+        "conscientious": 4.4,
+        "neurotic": 1.2,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 4.25,
+        "loyalty": 3.666666667,
+        "authority": 4,
+        "purity": 5,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey! How are you doing this evening?"
+        },
+        {
+          "role": "persuadee",
+          "text": "im good thank you, you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing pretty good."
+        },
+        {
+          "role": "persuadee",
+          "text": "what will you talk to me about today? whats the issue?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of the charity Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i think i have heard of it."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They're a great non-governmental organization that promotes children's rights, and support in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "wow very cool, do they help in USA  too?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They help all over the world, wherever there is a need."
+        },
+        {
+          "role": "persuadee",
+          "text": "how many childs they help in a year?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They helps thousands of children each year. They're funded by public donations. Would you like to donate some or all of your earnings today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i would but i have to ask, do my donation goes really for the children or just someone use thet for themselves "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It goes to the children, the research team collects all donations and sends it to Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "so you are saying that they have transparency ?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely. You can check out  URL for yourself to learn about some of their efforts."
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you for the info, i will visit the page. i would like to donate $0.5"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great! Every bit helps, I will match your donation myself."
+        },
+        {
+          "role": "persuadee",
+          "text": "maybe we can really save a child with our donations."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think we can. Any bit helps."
+        },
+        {
+          "role": "persuadee",
+          "text": "i will go donate now, thank you"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180903-103431_860_live",
+  "persuadee": "user_411",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4.4,
+        "conscientious": 3.4,
+        "neurotic": 2.4,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5.25,
+        "loyalty": 2.333333333,
+        "authority": 2.2,
+        "purity": 2.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 1,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 5,
+        "power": 5,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you like to donate the charity save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Could you tell me a bit more about the charity?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "of course we help children all over the world with their education and health, even just donating $1 can really help our cause"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds great! What is an example project that the charity supports?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We give children in Third World countries vaccination from illnesses that are common there. Things like polio which we haven't had in America for a long time still affect the Third World"
+        },
+        {
+          "role": "persuadee",
+          "text": "It's tragic that polio is not yet eradicated.  You also mentioned education.  Can you tell me anything about those types of projects?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes its very tragic. We make sure children have the chance to go to school. In some countries very few girls get to attend school. We support programs that give children the best possible start in life to help their futures."
+        },
+        {
+          "role": "persuadee",
+          "text": "This does all sound great.  Can you tell me what percentage of each dollar received in donation goes toward these projects, and what goes toward administrative costs, etc.?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We have worked very hard to lower out costs and be transparent about how money is used as many people research charities these days to know their donation reach those who need it the most. 94% of all money donate goes towards our causes and 6% goes towards our other costs."
+        },
+        {
+          "role": "persuadee",
+          "text": "Awesome! is your charity featured on Charity Navigator?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes it is, as one of the most well known children's charities we make sure anybody who wants to research can do. We just hope our causes speak for themselves so people choose to donate."
+        },
+        {
+          "role": "persuadee",
+          "text": "The causes you support do sound like they stand on their own.  You mentioned that you support projects all over the world.  Would you be able to tell me an example country where you are supporting an education project?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes we are supporting education projects in Niger in West Africa, its is one of the poorest countries in the world so having as many educated people as possible in the current generation can really help the country grow and become more affluent."
+        },
+        {
+          "role": "persuadee",
+          "text": "Am I able to direct my donation to a specific project?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes we allow people to donate to areas and causes that interest. If you donate even a dollar to any of our causes it really helps. A dollar might be chocolate bar or a soda to you but to the people we help its worth so much more."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate.  What do we do next?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Go to our website  URL and it will let you know all the ways you can donate. Give up a soda today and put a smile on a child's face, its certainly better for you!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Great! Thanks for lettting me know about your charity! I will donate that one dollar."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Welcome and thank you for your donation. Have a wonderful day."
+        }
+      ]
+    }
+  ]
+}

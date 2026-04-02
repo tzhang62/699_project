@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-065106_23_live",
+  "persuadee": "user_299",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 3.8,
+        "conscientious": 4.2,
+        "neurotic": 2.2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4.5,
+        "loyalty": 2.666666667,
+        "authority": 4,
+        "purity": 4,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 1,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 43,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello.  I hope you are well."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Same, would you like to donate to Save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it is very important to help children that are less fortunate.  Tell me more about \"Save the children.\""
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation will be directly deducted from your task payment. It would do a great help with your donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "What service does this charity provide? "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "I like the sound of that.  Does it work by sponsoring a specific child who you get to know or does everything run through the organization?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "he money goes to the charity as a whole not to a particular kid, so when you donate you know you helping more than one child."
+        },
+        {
+          "role": "persuadee",
+          "text": "That makes sense and I do like the money to be spread to everyone.  Is this primarily in African and South America?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, as well as other places also...How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "How do we know that our donation is reaching those in need?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " For instance, millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. Your donation would be a small part in keeping the children safe from the violence."
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope that is the case as I hate to read about children in danger.  Is this donation a one-time thing?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, this donation is a one time thing. But if you like to continue donating your welcome to do so, how much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I could donate $5.00."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok, $5 is a great amount make sure when its time to donate you deliver and the children will be proud. Thank you"
+        },
+        {
+          "role": "persuadee",
+          "text": "You are welcome; anything for the children I say!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your a great person and thanks again, have a nice day."
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope you have a great day as well!"
+        }
+      ]
+    }
+  ]
+}

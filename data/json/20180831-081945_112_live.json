@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-081945_112_live",
+  "persuadee": "user_353",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4,
+        "conscientious": 4.4,
+        "neurotic": 2.8,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 4.5,
+        "loyalty": 4.333333333,
+        "authority": 5,
+        "purity": 4.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Could you please donate all of your$2 to Save the Children?  Hunger kills millions of children worldwide ever year."
+        },
+        {
+          "role": "persuadee",
+          "text": "No thank you, I understand that hunger kills millions of children world wide every year, however the CEO's of that company are multi billionaire entrepreneurs. "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children has been around since 1919 qng is top rated by Charity Watch."
+        },
+        {
+          "role": "persuadee",
+          "text": "How much of the Save the Children money, go to children in the United States?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In fiscal year 2016, on average, 86.5% of all expenditures support program services. 86.5% is an average for all of Save the Children's programs worldwide."
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't agree with the fact that they give so much to Britians poor families, when poor families in America could use money through this charity"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What makes American children more needy?  To be honest, not having a cell phone is hardly poverty. American children are hardly in the situation that many African children are"
+        },
+        {
+          "role": "persuadee",
+          "text": "I feel that if America is going to be at the forefront of a charity...it should be helping our own...for instance, our veterans are highly under benefited and paid!!!!  Why not give to them!!!  Maybe Africa's government should do something about their needy children since this charity expects the U.S. to do something about theirs!!"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Why not be charitable to all?  $2 is hardly a sum to argue about.  17 cents can feed  child overseas.  12 kids could be fed today with that money.  Hope didn't go to Starbucks today and get a $4 coffee.  Now that's a corporate contribution."
+        },
+        {
+          "role": "persuadee",
+          "text": "No I don't spend my money at Starbucks because they don't support gun rights...  For being an ambassador for this charity you are sure quick into bullying someone to give to this charity!!!"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm not being a bully. Ok, if $2 is too much, how about $1?  I'm with you on gun rights BTW."
+        },
+        {
+          "role": "persuadee",
+          "text": "I tell you what I will feed one over sees child at .12, I take these task roles, to make money not give it away...if I wasn't living paycheck to paycheck I would not be doing them."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm in the same boat.  I need the money too.  But it wouldn't hurt to give a little.  MTurk doesn't exactly pay subsistence wages.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Your right, but every little bit helps!  When you have two children and have a husband that works his butt off, and you are a college student...you have to do something to fill in the gaps"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm a retiree. Let's say Social Security isn't a treasure trove either."
+        },
+        {
+          "role": "persuadee",
+          "text": "I know the boat your in too, I have grandparents that can barely make ends meet.  With what they bring in, in social security payments. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Despite all, I will donating a dollar.  I hope you do too."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate .12 and I wish my grandparents would learn how to be technical on a computer, so they could earn some money to supplement their income...like you."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks.  I appreciate it."
+        },
+        {
+          "role": "persuadee",
+          "text": "your welcome. better luck with your next partner."
+        }
+      ]
+    }
+  ]
+}

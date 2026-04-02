@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180904-045349_715_live",
+  "persuadee": "user_1810",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4,
+        "conscientious": 3.8,
+        "neurotic": 2,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 3,
+        "loyalty": 2.333333333,
+        "authority": 4.4,
+        "purity": 4.666666667,
+        "freedom": 1
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 50,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 10,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good morning. How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi. I am doing good. How about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing pretty good for a Tuesday morning. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Haha. Same here, but it really feels like a Monday."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ugh yes it does!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can not believe how warm it is already."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Where are you from? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I am from the Midwest. What about you?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm from the South East. It's always warm here. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, yep. You are definitely in for warm weather, which is great as far as I am concerned."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We're about to get hit by a tropical storm."
+        },
+        {
+          "role": "persuadee",
+          "text": "I heard that some bad weather was going to be coming. I hope it is not too severe."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Me too. It's just part of living on the Gulf. You have to be prepared for it."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I am sure you get a lot of storms."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We do. I guess I should get into what this chat is supposed to be about. Have you heard of the Charity Save The Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have heard about them. What do you like about them?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I like that they're committed to helping children in need. They're very transparent in their work and do great things to help children in underprivileged countries. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I also like what they do. They are a great organization."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm planning on donating most of my earnings today. Would you like to donate as well?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to dotate $0.20. Would that help?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes it would. Any little bit helps. Thank you for your donation!"
+        }
+      ]
+    }
+  ]
+}

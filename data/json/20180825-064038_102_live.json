@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-064038_102_live",
+  "persuadee": "user_1171",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3,
+        "conscientious": 3,
+        "neurotic": 3,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 4,
+        "loyalty": 4,
+        "authority": 4,
+        "purity": 4,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 3,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Fine how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am well"
+        },
+        {
+          "role": "persuadee",
+          "text": "What is your favorite childrens charity"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well I recently heard about Save the Children Charity.  They donate money to help children in developing countries. Have you heard about them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have heard of them. They do a lot for kids"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes they do.  They help out a great deal.  My job today is to see if you would be willing to donate any of your earnings to the charity"
+        },
+        {
+          "role": "persuadee",
+          "text": "At this time I am not willing to do that"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, well I am supposed to ask you how much of your payment you would like to donate.  Anywhere from zero to the full amount.  So I am to understand you do not wish to help any of them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes that is correct "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, well let me give you some details about the charity so we can finish out this conversation.  we need 10 chats each to complete this hit"
+        },
+        {
+          "role": "persuadee",
+          "text": "okay im fine with that"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well one statistic that in 2018 alone over 1,000 children were killed or injured in Syria.  This charity's goal is to help them out."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thats sad so many children were killes"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know.  I am not sure the exact details but more about their website is  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks for the info I will check it out"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "sorry, i meant  URL   I know, and I'm not really sure if they would deduct any real money.  Many times they say they will and use their own funding based upon our replies.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "okay did you choose to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They didn't give me an option, but if they did I would donate the full amount.  Anyways, I believe we've chatted 10 times.  Hopefully our government will do something rather than relying on those of us who are moral to donate.  Have a great day and thanks for the chat!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand you too"
+        }
+      ]
+    }
+  ]
+}

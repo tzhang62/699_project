@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-052346_342_live",
+  "persuadee": "user_874",
+  "donation": 50.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3,
+        "conscientious": 3.4,
+        "neurotic": 2.4,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 4.5,
+        "loyalty": 4.666666667,
+        "authority": 4.6,
+        "purity": 4.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 3,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Iam Fine. What about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing well thank you. I wanted to talk to you about a charity today. Do you donate at all?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I donate one year back. What about you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I try to give when I can, but it can be hard sometimes"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh. Will you know about Charity?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So the Save the Children charity is an organization that helps children in need around the wrold"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh super Thanks for explanation."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you donate to organizations for children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes But one year Back i would donate."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is excellent! I truly believe the children are our future, and if we can help them out today, we can save them from physical and emotioanl struggles down the road"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes Surely. I like to donate for the children's.  But i cant able to give money thhis year."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand. But even just a few cents can go a long way. if everyone in the US gave 5 cents, that is over 16 million dollars!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I tried to give money for the children. What about you?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I try myself. I like to volunteer too, or donate clothes"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes Me also like to donate clothes, Foods, etc."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It can be hard to spare money when you are trying to make ends meet, but clothes and food are excellent way to help"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thankyou for encourageing me."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you are very welcome. How much would you like to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I like to donate 30 dollars. "
+        }
+      ]
+    }
+  ]
+}

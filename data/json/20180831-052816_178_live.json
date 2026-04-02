@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-052816_178_live",
+  "persuadee": "user_156",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 3.4,
+        "neurotic": 2,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 5.75,
+        "loyalty": 3.666666667,
+        "authority": 3.6,
+        "purity": 5.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 6,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How would you like to donate to save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "whats that?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's an excellent charity that helps get children the necessary things that they need to survive"
+        },
+        {
+          "role": "persuadee",
+          "text": "sometimes i donate to charity, but when someone comes right out and asks it feels a little pushy ya know?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand that, but sometimes you just need to be made aware of some excellent charities"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes i am aware of many problems in the world."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Right and I understand how most people don't think that they need to help children in other countries, but if we don't then who will. These children need all the help that they can get."
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree with that."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm willing to donate 1 dollar to this cause are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i can only make a small donation of 10 cents. will you accept that?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm willing to accept any amount that you are willing to donate, but wouldn't you like to be able to donate a little more to help the poor defenseless children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would love to solve all the problems of the world, but i can only do what i can do today. i can donate 10 cents."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok I'm happy to at least get something. So out of your two dollar payment you are only willing to donate 10 cents?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am not \"only\" willing. I am willing to donate 10 cents."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Alright thanks for being willing to donate."
+        },
+        {
+          "role": "persuadee",
+          "text": "You are welcome, in the future i would work on some interpersonal skills. that will assist you. i promise.have a good day."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In the future I would work on my willingness to donate more"
+        },
+        {
+          "role": "persuadee",
+          "text": "what makes you think im not homeless myself?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't want to argue with you"
+        },
+        {
+          "role": "persuadee",
+          "text": "its a simple question, and again you could learn alot from interpersonal skills. have a good day. good bye."
+        }
+      ]
+    }
+  ]
+}

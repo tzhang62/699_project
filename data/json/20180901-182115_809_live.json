@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-182115_809_live",
+  "persuadee": "user_1637",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 2.6,
+        "conscientious": 5,
+        "neurotic": 4,
+        "open": 2.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 2.2,
+        "fairness": 4.75,
+        "loyalty": 1.666666667,
+        "authority": 4,
+        "purity": 1.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 1,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 1,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 1,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 7,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "would you like to donate $2 to save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "that is rather abrupt"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's a great cause and the children need our help"
+        },
+        {
+          "role": "persuadee",
+          "text": "i do agree they need help"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Definitely.  Do you donate to any other charities"
+        },
+        {
+          "role": "persuadee",
+          "text": "i do often donate to charities through my kids school fundraisers. do you?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes.  it seems like there is always someone needing help"
+        },
+        {
+          "role": "persuadee",
+          "text": "very true. have you donated to save the kids?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have.  Several times.  I also donate to other charities"
+        },
+        {
+          "role": "persuadee",
+          "text": "that is great. i have only heard of save the children, but not sure what its for exactly."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it's helps children with education, healthcare, clothing, etc"
+        },
+        {
+          "role": "persuadee",
+          "text": "i see, thats great. are they children across different countries?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, in the US and around the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "that sounds good. i think i'd like to donate then."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great.  How much would you like to donate?  $1?"
+        },
+        {
+          "role": "persuadee",
+          "text": "will you be matching my donation today? it would be a great way to help too."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "definitely.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "okay, I will do $1 then!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Perfect.  Thanks fordonating.  Our money will help "
+        },
+        {
+          "role": "persuadee",
+          "text": "likewise. it is so nice to help the innocent children."
+        }
+      ]
+    }
+  ]
+}

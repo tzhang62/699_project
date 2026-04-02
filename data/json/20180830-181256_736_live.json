@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180830-181256_736_live",
+  "persuadee": "user_608",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3.2,
+        "conscientious": 3.2,
+        "neurotic": 3.4,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.5,
+        "loyalty": 4.333333333,
+        "authority": 3.8,
+        "purity": 5,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 40,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi! How are you? What would you like to discuss?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "First let's start out with how was your day today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "My day has been going great! I love living in the USA! It's the best country in the world!"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We do have a lot of freedom dont we?  Some others are not so fortunate though :("
+        },
+        {
+          "role": "persuadee",
+          "text": "I feel ya. I sometimes wonder what could be done to fix the world's many problems."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You and me both.  We just need some smarter people in charge.  We also need more people to help others that are not so fortunate.  Wouldn't you agree?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think that the government needs to do more to help other. I don't know what someone like me could do. I'm barely making it myself."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am also not doing the greatest with finances at the present moment.  Mturk is actually putting food on the table for me and my children.  But today you and I could make a difference."
+        },
+        {
+          "role": "persuadee",
+          "text": "How could I make a difference? I have so little, and need to keep every penny I earn. It's tough out there!"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hear that, trust me I do.  Are you a believer in karma?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have seen much good karma, only bad. I want to believe, but I just don't know."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have personally noticed many things in the last 10 years where the universe is someway connected and of course there are things that are not known to man or maybe not even be discovered.  But yeah we can make a little difference today and hopefully something good will happen.  Would you be interested in donating some or all of the money you would be getting from this task today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I wasn't planning on making a donation. I was hoping to use it for my household needs. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We can find another way.  There will be opportunities tonight yet.  If you donate an amount today I will match that donation.  Is that cool?"
+        },
+        {
+          "role": "persuadee",
+          "text": "How much were thinking of donating? I can't say that I have much room to spare."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay understandable, tell me what you think about what is happening in different parts of the world today.  For instance, millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'd heard something about that. Many are suffering there. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it is tragic.  We have the opportunity today to help some of those children out through the Save the Children foundation.  Like I said I will match whatever you decide to donate, which could be up to $2.00 each."
+        },
+        {
+          "role": "persuadee",
+          "text": "If I donate ten cents, will you donate just as much, or more?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will donate what you would be willing to donate. No pressure at all"
+        }
+      ]
+    }
+  ]
+}

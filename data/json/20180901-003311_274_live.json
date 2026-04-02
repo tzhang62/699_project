@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-003311_274_live",
+  "persuadee": "user_2208",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 3.6,
+        "conscientious": 3.6,
+        "neurotic": 1.8,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5.5,
+        "loyalty": 3,
+        "authority": 3.2,
+        "purity": 2,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How is your day going today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It was a busy day at work today.  Are you ready for the three day weekday?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh of course labor day weekend is always a fun holiday. Do you usually donate to charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't much.  I do donate clothing and things that I don't need anymore.  "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh that\\'s nice of you, have you heard of \"Save the Children\\'?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes.  I have seen many commercials on TV about this charity.  Do you donate to this charity?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I am today and was wondering would you like to donate to it also with the funds you get for this task?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I really can't. I am working hard on Mturks to make extra money.  I am so low on funds and so right now would be a good time to donate to this charity."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand but you dont have to donate a large amount, it's for a good cause. You can start off with donating $0.50?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can do $0.25 today. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's fine too, it will be very appreciated."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes then I'll do that amount.  It's for a good cause"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you, so im go make it clear you want to donate $0.25 correct?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes that is right."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok cool, whats your plans for Labor day?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Very busy.  I am in charge of my sister in law's baby shower, so I'll be finishing plans for her baby shower on Sunday. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sounds like fun, have a great time with the baby shower and it was great speaking with you."
+        },
+        {
+          "role": "persuadee",
+          "text": "Great! Thank you/"
+        }
+      ]
+    }
+  ]
+}

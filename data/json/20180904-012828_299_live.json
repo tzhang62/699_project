@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180904-012828_299_live",
+  "persuadee": "user_1928",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.6,
+        "agreeable": 3.2,
+        "conscientious": 3.6,
+        "neurotic": 3,
+        "open": 2.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 4.5,
+        "loyalty": 3,
+        "authority": 3,
+        "purity": 1,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 24,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi there how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great and you"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am doing fine, thanks for asking."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Can I ask you a question?"
+        },
+        {
+          "role": "persuadee",
+          "text": "You sure can"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you have any kids?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't have any children but there are many children in my family."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Im sure you love them as your own, I have a big family do you? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I do have a big family, I enjoy it at times, other times I don't"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I truly understand. But I know I would do anything for them especially if it was for their wellbeing, do you feel the same way"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I do."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's great to know that there are others who feel the same way. Have you heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I haven't. Could you QUICKLY tell me about it"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay that sounds nice and an important service"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "And the money raised helps feed and clothe them. Its a lot of children that are starving and need our help. Would like to help?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to help in the future when I am more financially stable."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand but even the smallest amount would be a BIG help."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am sure but I just am not able at this time"
+        }
+      ]
+    }
+  ]
+}

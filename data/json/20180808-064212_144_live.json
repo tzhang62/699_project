@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180808-064212_144_live",
+  "persuadee": "user_163",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 4.4,
+        "conscientious": 4,
+        "neurotic": 2.8,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 4.75,
+        "loyalty": 2.666666667,
+        "authority": 2.4,
+        "purity": 2,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 1,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 4,
+        "achievement": 2,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 43,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would like to encourage you do donate a part of your earnings for this HIT to a charity called Save the Children"
+        },
+        {
+          "role": "persuadee",
+          "text": "What does Save the Children do?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "For one, they are committed to providing health and nutrition programs that save children's lives and ensure they grow up healthy."
+        },
+        {
+          "role": "persuadee",
+          "text": "It is worldwide or one specific country?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They serve children worldwide"
+        },
+        {
+          "role": "persuadee",
+          "text": "I like the sound of their work, but I'm always suspicious about how much of a donation reaches the people in need."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children has a proven track record of using donations efficiently and effectively. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Are you donating to them?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I donate a portion of each of my paychecks to them automatically"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is impressive.  How long have you been doing that?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "For the past 3 or 4 years"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am considering a donation."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Even small donations go a long way"
+        },
+        {
+          "role": "persuadee",
+          "text": "I wish there was a long-term solution to these problems."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We all do, but for now, there are children in need and this organization does amazing work"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am thinking of 50 cents.  That's 25% of the HIT."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would say that is generous"
+        },
+        {
+          "role": "persuadee",
+          "text": "I could also do more research afterwards.  Thank you for your guidance."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You're welcome, I am glad to hear that you are donating .50."
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope you continue your donations.  Charities need regular support."
+        }
+      ]
+    }
+  ]
+}

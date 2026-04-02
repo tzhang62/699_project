@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180828-192007_353_live",
+  "persuadee": "user_859",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.4,
+        "agreeable": 2,
+        "conscientious": 4.4,
+        "neurotic": 4.8,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3,
+        "fairness": 4.5,
+        "loyalty": 1.666666667,
+        "authority": 2.8,
+        "purity": 1,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 1,
+        "benevolence": 2,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 1,
+        "hedonism": 1,
+        "achievement": 2,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 59,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "hello there"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am here on behalf of an organization called Save the Children have you heard of them before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It sounds faintly familiar, but I can't recall exactly. What do they do?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We are a charity that specializes in ensuring the health, safety and education for children around the world.  We specialize in providing aid to children in war torn countries.  Would you be interested in making a donation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's admirable, but I wouldn't be interested in making a donation at this time,"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I completely understand.  It wouldn't be much.  Every little bit counts.  In the first two months of this year alone 1000 children were killed or injured due to violence in developing nations.  All were asking for is a $2 donation to ensure that children affected can get access to the resources they need to live a healthy and prosperous life."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sorry, but no. That sucks for them and everything, but I have like 4 cents in my bank account so every little bit counts for me right now too"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "These children live on less than that every month.  Its less than the cost of a cup of coffee at your local Starbucks. Think about it, for just $2 you can bring security to a child in war torn Syria.  Im sure you could find $2 in your couch cushions."
+        },
+        {
+          "role": "persuadee",
+          "text": "i don't even have a couch honestly. I can't donate."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "And neither do these children. We arent asking for much.  Anything you can spare will benefit the children. We would gladly accept a modest donation of $1.  What do you say, could you spare even a single dollar to help these kids?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I can not"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand the apprehension.  I know times can be tough for us here as well.  These children do not know when they will eat next.  They struggle to find a place to sleep.  Many have lost parents due to violence and are faced with conditions that we could not even imagine here.  Its just one dollar.  Are you sure you cant spare a single dollar?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sucks. I sympathize but I can not. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not even 75 cents.  We will take any donation possible.  Like I said any small amount helps."
+        },
+        {
+          "role": "persuadee",
+          "text": "no im sorry"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You cant spare 75 cents for a starving child?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no i can not"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Is there any amount you would be willing to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no i won't be donating today"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I really encourage you to open your wallet."
+        }
+      ]
+    }
+  ]
+}

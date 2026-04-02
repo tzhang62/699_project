@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180824-123136_997_live",
+  "persuadee": "user_1240",
+  "donation": 0.15,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.4,
+        "agreeable": 4,
+        "conscientious": 3.6,
+        "neurotic": 2.8,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.4,
+        "fairness": 4,
+        "loyalty": 4,
+        "authority": 4,
+        "purity": 3.333333333,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 5,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, I know you would like to earn your m turk reward today but I have a proposition for you that you may like to consider"
+        },
+        {
+          "role": "persuadee",
+          "text": "Whats that?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You have the opportunity to donate the money you earned to a noble cause called Save the Children. Any small amount of money can make a significant impact when thousands of people decide to donate."
+        },
+        {
+          "role": "persuadee",
+          "text": "What does this charity do specifically?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "As you likely know already, millions of children die from hunger each year. This organization promotes children's rights and helps support children in impoverished areas. Save the Children has helped many children already, and some of the success stories of Save the Children will truly make you wish to help this cause."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a really good cause.  How do I know the money gets to them?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team in charge of this study will collect the donations themselves and send it to Save the Children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "What is my other option?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, you can choose any amount to donate. You can choose to keep the entire payment yourself or you can give all or some of your payment to Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "How about I do half and half!"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can do as you like, but keep in mind the success stories Save the Children could me risen tenfold if everyone maximized donations when provided an opportunity."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to do half and half please!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok that sounds good, you will just need to give a specific amount of donation at the end of the task. Since there is a 10 minimum chat turn, I can provide you other stores about Save the Children the researchers have provided. You do not need to change your donation amount if you do not want to though."
+        },
+        {
+          "role": "persuadee",
+          "text": "Can you tell me how long this organization has been around? "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, this is a longstanding organization founded in 1919. You are able to sponsor children and help sustain their livelihood. You can personally protect children from the dangers of hunger and lack of education in underdeveloped countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "Where is this organization based out of?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a British organization with a great reputation. It is one of the most successful non-governmental organizations in the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they have any US based locations?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There us a separate organization called Save the Children USA that you can also research"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will have to do that.  Sounds like a good organization that I am happy to donate to"
+        }
+      ]
+    }
+  ]
+}

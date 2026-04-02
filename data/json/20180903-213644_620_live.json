@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-213644_620_live",
+  "persuadee": "user_1160",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 4.6,
+        "conscientious": 3.8,
+        "neurotic": 3.6,
+        "open": 4.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.25,
+        "loyalty": 2.333333333,
+        "authority": 3.8,
+        "purity": 1.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 24,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " Hi, my name is Robert."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, my name is Albert. How are you today?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am fine, have you heard of an organization called \" Save the Children Foundation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I haven't.  What do they do?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes rights, provides relief and helps support children in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "What counties are they active in? Is there any area that they're involved in more than others?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are active in all countries. There are no overhead charges."
+        },
+        {
+          "role": "persuadee",
+          "text": "Impressive. What kind of relief do they try to provide to the children?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation will make a tangible impact for the world such as help ensuring children's rights to health, education and safety."
+        },
+        {
+          "role": "persuadee",
+          "text": "What does the donation generally go towards within the organization?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The donations go toward helping needy kids."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure, I'd be glad to donate."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will like a few more minutes of your time to give a little more information."
+        },
+        {
+          "role": "persuadee",
+          "text": "Absolutely, is there anything you'd like to highlight?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can donate to an individual child or a group of children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Is there any difference to what the children receive if it's the individual or the group?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, also  Your donation will be directly deducted from your task payment. you can donate from 0.01 to $2.00."
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, I'll donate the full $2.00."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you very much for your donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm sorry, I never said to who.  I'd like to donate the full $2.00 to the group of children if that's okay."
+        }
+      ]
+    }
+  ]
+}

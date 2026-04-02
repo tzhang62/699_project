@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180829-082505_548_live",
+  "persuadee": "user_1021",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 2,
+        "conscientious": 1.4,
+        "neurotic": 1,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5.5,
+        "loyalty": 3,
+        "authority": 1,
+        "purity": 2,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 4,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 1,
+        "power": 1,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi!  How are you?  Today, I am working toward getting donations for an international organization called Save the Children.  Are you a parent?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, I'm good.  How are you?  I am not a parent. "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm really good.  I have three children in high school.  I always wanted more children and I think that is why I am so passionate about Save the Children.  Do you donate to any children's charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I have never donated to any children's charities. I usually donate to other causes."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Personally, I only donate to two causes.  I donate to a local Down Syndrome Organization and Save the Children.  I have found that many charities are making the organizers rich and the money doesn't always go toward causes I believe in.  Have you heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have only heard of Save the Children from doing HITs on mTurk.  Its a commonly referenced charity...so much so that I am convinced its not real lol"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Lol!  I have seen it several times as well, but I assure you, it is real.  Donations to Save the Children ensure children's right to health, education and safety.  I prefer helping people in my own community, however, I feel that Save the Children is so important to children in the USA and other countries.  Today, I am only looking for a small donation.  Would you ever consider donating to an international organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I would consider it"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "To prove that Save the Children is real, I can provide their website if you would like to research it:   URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Looks good to me.  Donating would be a nice thing to do"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sometimes I doubt what I see on mTurk too!  I wanted to assure you the organization is real.  Did you see that half of refugees are children and 77 cents a day can provide shelter for an entire family?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah I did.  Its hard to believe that so little can do so much!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "When I saw that, it made me feel terrible.  Just yesterday I spent twice that on a fountain drink at a gas station.  I drank half of it and threw the rest away.  Did you have an amount you were thinking of donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah its amazing when you think about how much we waste in our day to day lives.  A dollar seems like a good amount to donate. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Like I said, I am only looking for small donations today, so $1 would be fantastic!  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Alright great.  A dollar it is!"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team will collect all donations and send them to Save the Children"
+        },
+        {
+          "role": "persuadee",
+          "text": "OK, its just good to know that Save the Children is actually real"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree.  I always do mTurk hits as a way to save for a family vacation.  I rarely donate when they ask because I'm never sure they are real or if it's a way for the requester to save money.  Thank you so much for your donation and it was nice chatting with you!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Same here.  These requestors sure can be sneaky.  It was nice chatting with you too!"
+        }
+      ]
+    }
+  ]
+}

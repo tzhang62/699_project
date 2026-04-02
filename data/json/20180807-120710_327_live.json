@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180807-120710_327_live",
+  "persuadee": "user_908",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 2.2,
+        "conscientious": 3.2,
+        "neurotic": 3.2,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 4.5,
+        "loyalty": 4.666666667,
+        "authority": 4.6,
+        "purity": 5.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 2,
+        "universalism": 3,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 1,
+        "power": 3,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 35,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i am fine"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Where are you from?, I'm in New York"
+        },
+        {
+          "role": "persuadee",
+          "text": "i am also new york"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Small world eh?"
+        },
+        {
+          "role": "persuadee",
+          "text": "ya its very short"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The humidity has been kind of brutal here the last couple of days."
+        },
+        {
+          "role": "persuadee",
+          "text": "ya humidity is very high"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So I was wondering? Have you ever heard of a charity called SAVE THE CHILDREN?"
+        },
+        {
+          "role": "persuadee",
+          "text": "very nice job"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What do mean very nice job?"
+        },
+        {
+          "role": "persuadee",
+          "text": "servey is very easy job"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Is English your first or second language?"
+        },
+        {
+          "role": "persuadee",
+          "text": "engilish is my first language"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be willing to donate a portion of your task money to SAVE THE CHILDREN? ensuring children's rights t health, education and safety?"
+        },
+        {
+          "role": "persuadee",
+          "text": " Children with the \"Most Needy\" flag are facing the least stable living circumstances and fewest material comforts."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is correct, so how much of your task money would you like to donate, right now?"
+        },
+        {
+          "role": "persuadee",
+          "text": "twenty times in my life"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are giving answers which make no sense, so obviously this task has given you different instructions to what I have. I will ask you one last time, are you willing to donate to save the children, you can donate anywhere from $0 to all of your task earnings."
+        },
+        {
+          "role": "persuadee",
+          "text": "Some of the most bizarre questions that jobseekers have actually been asked, and how you could respond if they're posed to you."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you willing to donate any of your task earnings to SAVE THE CHILDREN, or would you much rather spend it on frivolous items like starbucks and candy, this is the last tme I will ask you. commit to a number between $0 and ALL"
+        },
+        {
+          "role": "persuadee",
+          "text": "Same with money. How many people do you know who talk about what they would do with an extra $1,000/monthÿbut if you ask them what they've done to earn more, they start mumbling about how they're ¡°still looking for an ideaÿ¡±"
+        }
+      ]
+    }
+  ]
+}

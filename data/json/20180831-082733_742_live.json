@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-082733_742_live",
+  "persuadee": "user_1495",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4.4,
+        "conscientious": 3.8,
+        "neurotic": 1.2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5.25,
+        "loyalty": 4,
+        "authority": 2.4,
+        "purity": 2.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i'm good. how are you? are you ready for your 3 day weekend?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm good, I'm never ready when I should be , haha"
+        },
+        {
+          "role": "persuadee",
+          "text": "luckily i don't have to really do much, so what brings you here today?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, how do you feel about charity's like Save the Children? Do you donate often?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I haven't donated to them but i'm sympathetic to their cause"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you ever consider donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know what the donations go to? i'm not very well versed on the details "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure, they go to many things well, revolving around children anyway. Some of their funding goes to the refugee children who are going hungry, without education, and medical help. They go to children who have been through natural disasters to help them and their families rebuild the communities like the most recent hurrican in Texas. They also fund programs for inner city kids to have a safe haven while continuing their education."
+        },
+        {
+          "role": "persuadee",
+          "text": "are you a supporter / donor?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I've donated reguarly, most of the time I wish I could do more but even the smallest amounts help.... even pennies add up if there's enough ::)"
+        },
+        {
+          "role": "persuadee",
+          "text": "i would think about donating something at some point. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, today the research team are giving all of us the oppurtunity to donate some of our bonus money if we are interested in doing so....  "
+        },
+        {
+          "role": "persuadee",
+          "text": "how much have you donated today? or intend to donate today?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm going to donate $.25 of mine like I said it's not much but something is better then nothing at least that's what I've been told since I was a kid :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "can you tell me anything else about save the children?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, they're a international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. And all of the donations they recieve go towards the children unlike other charities who only donate a portion."
+        },
+        {
+          "role": "persuadee",
+          "text": "okay, id be willing to donate 30 cents to them. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "See, $.25 has now turned in $.55 almost the price of a candy bar ;)"
+        },
+        {
+          "role": "persuadee",
+          "text": "thats true, :) if only everyone else did it too, that 55 cents would go really far"
+        }
+      ]
+    }
+  ]
+}

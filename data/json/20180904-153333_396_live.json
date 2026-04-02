@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180904-153333_396_live",
+  "persuadee": "user_608",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3.2,
+        "conscientious": 3.2,
+        "neurotic": 3.4,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.5,
+        "loyalty": 4.333333333,
+        "authority": 3.8,
+        "purity": 5,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 40,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm great! How are you doing?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am fine thank. Are you interested in donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Donating? Donating to what?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "donating to charities, like children's charity"
+        },
+        {
+          "role": "persuadee",
+          "text": "I usually don't donate to charities. What charity do you represent?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is called \"Save the Children\" charity. They work on children\\'s issues all around the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've never heard of it. What kind of work does it do?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "These sound like serious problems. Have you ever donated money to this organization? Have you ever volunteered for them?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have donated to this organization through HITs, but I do not have enough free time to be volunteered in person. I read about them and they are clear with their financial reports."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am reluctant to donate to charities because I don't know  how efficiently they use their money."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think you're right I can't trust every charity, but some big companies cooperate with them like Disney and IKEA. and donating did not hurt the reward of the HIT so I did not lose anything anyway"
+        },
+        {
+          "role": "persuadee",
+          "text": "If I donate money, it doesn't cost me anything? "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think I at least donated 10 times before though HITs, my payment was never less than $2. but I trusted this charity so much I decided to help on its website too"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. I'll donate if you donate as well. How much are you willing to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will donate $1, but you can donate less if you want even 10 cents or 5 cents. anything is possible"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. I'll donate 5 cents if you promise to donate 10 cents."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will donate $1 actually, I promise. thank you for your time and attention. How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. I'll donate 5 cents. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you, have a nice day"
+        }
+      ]
+    }
+  ]
+}

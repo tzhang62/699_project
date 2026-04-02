@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-133419_244_live",
+  "persuadee": "user_1803",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.4,
+        "agreeable": 5,
+        "conscientious": 4.4,
+        "neurotic": 5,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 6,
+        "loyalty": 3,
+        "authority": 5,
+        "purity": 3,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 6,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 5,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, I hope you are doing well today. I have a question for you. How do you feel about helping children in need?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It depends on how I will be helping them."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of the charitable organization called Save the Children? I can tell you more about them if you like. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure, tell me about them."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countrie . Would you like to know what their donations go toward?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. I would like to know what the donations go to."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Donating to this cause would pay for their education, healthcare, disaster relief, hunger, and protection. The protection factor is important to me, it helps to prevent abuse, neglect, violence and exploitation of innocent children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh that sounds excellent! Do you know what percentage of the donations actually goes to help the children?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I believe 100 percent of the donations go to the children. I should do some more research on this because that is a very important question."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am sure not a 100% goes to the children they would probably keep some for fundraising and spreading the word like a lot of other charities do but the percentage is important. Some charities don't even send 50% of donations to the actual cause."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is true, you bring up a valid point. Are you willing to donate any of your profit to this task for Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am not sure. Have you donated to them before? "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I did yesterday through this venue, but not sure if my donation has been processed yet."
+        },
+        {
+          "role": "persuadee",
+          "text": "Did you feel comfortable donating?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I felt comfortable donating a small amount, fifty cents, because I can't afford a lot, but I know even a small amount will make a big difference."
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, I will donate some of my profit."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome, after we finish up our conversation it will give you an option of how much you are willing to donate."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate .20 cents not much but even a little helps."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Every bit helps! Thank you and have a great day!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Have a great day as well!"
+        }
+      ]
+    }
+  ]
+}

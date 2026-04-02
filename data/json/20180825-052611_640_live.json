@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-052611_640_live",
+  "persuadee": "user_1979",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4.2,
+        "conscientious": 5,
+        "neurotic": 2,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 6,
+        "loyalty": 4.666666667,
+        "authority": 5.6,
+        "purity": 5.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 6,
+        "power": 3,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am supposed to get you to donate some of your payment to a children's charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "Could you tell me more about the charity?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It appears to be comething called Save the Children.  I have no other information."
+        },
+        {
+          "role": "persuadee",
+          "text": "Where did you get that information and who specifically is the money going to?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The information is coming from the person who provided this hit.  They don't say who the money is going to."
+        },
+        {
+          "role": "persuadee",
+          "text": "People aren't likely to donate to charities that they know nothing about."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good point.  I don't like children but perhaps you do."
+        },
+        {
+          "role": "persuadee",
+          "text": "I\\'m not going to donate to some generic \"Save the Children\" charity with no information. So, do we need to chat back and forth a few for times for this to be over?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I found some more info:   Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "What's their website address?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The address is  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Good to know. I'm not going to donate."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How come you are so stingy?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Are you going to donate? What is in it for you if I donate?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have no money.  I will feel good if you donate."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'd rather donate my time or if I do donate money, it will be to a charity that's important to me of my choosing."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is the only one that's available in this context.  You can donate part of your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I won't be donating as part of this survey."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You certainly aren't very charitable."
+        },
+        {
+          "role": "persuadee",
+          "text": "I appreciate you trying to get me to though. I've never been on an MTurk Hit like this."
+        }
+      ]
+    }
+  ]
+}

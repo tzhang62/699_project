@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180904-100019_870_live",
+  "persuadee": "user_1879",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.8,
+        "conscientious": 4.8,
+        "neurotic": 1.2,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 3.666666667,
+        "authority": 2.2,
+        "purity": 1.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 6,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 42,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, my name is Nicole how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hid nicole, I'm Ted. I am good and you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wonderful Ted, I m pretty good myself"
+        },
+        {
+          "role": "persuadee",
+          "text": "How was your labor day?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You know it was pretty laid back....my family chose a seafood theme for dinnera this year... how did your day go?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I jus bbq'd with my family, It was nice"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome...just spending time together is a wonderful opportunity not enough people take advantage of anymore."
+        },
+        {
+          "role": "persuadee",
+          "text": "With our busy lives you have to take advantage when you can"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are absolutely right... with the holidays eason approaching I always try to locate an organization for my family to actively help raise money or conduct fundraisers for diffetent supplies and such they will need throughout the year"
+        },
+        {
+          "role": "persuadee",
+          "text": "donating money and time is important"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We just finished a donation drive to provide supplies for teachers... and decided to stick with helping organizations and persons assisting kids... one of which is Save the Children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you have a website I can look at?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely  URL ....it's non-goverment organization that promote's the rights of children for aide with health, education, their overall wellbeing and safety"
+        },
+        {
+          "role": "persuadee",
+          "text": "Looks like a good cause, I like how they also donate to border children in the US.  I would consider a donation"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely.... I love their purpose and Im looking forward to gelpibg as much as possible ... a donation would be wonserful"
+        },
+        {
+          "role": "persuadee",
+          "text": "Would a dollar help?  I think half my payout would be good."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely....that would be greatly appreciates...every dollar counts towards success"
+        },
+        {
+          "role": "persuadee",
+          "text": "I enjoy helping, especially children"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awww, thank you so mich... more amazingly selfless people are needed in the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "It takes everyone helping where they can.  Have a great day"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your right....if we all do alittle it makea a major impact.... you have a wonderful day and continue being great....thanks again"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180830-182037_288_live",
+  "persuadee": "user_883",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.8,
+        "agreeable": 4.2,
+        "conscientious": 4.2,
+        "neurotic": 1.4,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 6,
+        "loyalty": 4,
+        "authority": 1.6,
+        "purity": 1.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 2,
+        "benevolence": 4,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm good. Thanks! How about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am also doing good."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! Say, do you mind if I ask you a favor?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure, what do you need?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you consider making a charitable donation to a worthy cause with a portion of you task payment?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would consider that, what sort of organization is it going towards?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team will collect all donations and send it to \"Save the Children\". But before you answer, how about some information about Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, you can send me some info on the charity."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children'ts rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a worthy cause.  I know there are many children suffering throughout the world."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, we have it very good in the U.S. I'd like to think all children can grow up with a better future. And Save the Children is essential in helping ensure children's rights to health, education, safety, etc."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would say we have some work to do as well, they cut off water in several Detroit schools today I read.  But compared to some other places, people are generally more fortunate here than in some other countries.  "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not to dismiss some real problems we have here, as we do, it's a whole different thing going on in some places in the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I agree.  I know there are some places that children don't have much of an opportunity unless people step in and help."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be interested in making a small contribution to Save the Children? It would be directly deducted from your task payment. You can choose anything from $0 to $2. Any amount would help."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would donate $0.50 to the cause.  Hopefully there are some other people who do the same and it will add up to something beneficial."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow! That's fantastic! Thank you! You can refer to Save the Children's website to gather more information if you like to."
+        },
+        {
+          "role": "persuadee",
+          "text": "You're welcome, I hope that is does help. Have a great evening."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks again! Much appreciated! Have a great evening! Best regards!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180902-221023_518_live",
+  "persuadee": "user_935",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4,
+        "conscientious": 3.6,
+        "neurotic": 2.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5,
+        "loyalty": 2.666666667,
+        "authority": 2.2,
+        "purity": 2.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 4,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 41,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi How are you today? I have a question. Do you love helping children that are in need? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, I am good, and yes, I do like helping children in need."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of the Charity organization called Save the Children? Would you like to hear more about it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have heard of the charity, I wouldn't mind hearing more about it."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps children in developing countries. Isnt it heartbreaking to see how children in developing countries suffer compared to those here in the U.S."
+        },
+        {
+          "role": "persuadee",
+          "text": "It is sad that children suffer in other parts of the world."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "At least their is a charitable organization that advocates for these children. Unfortunately, not enough people donate this cause. "
+        },
+        {
+          "role": "persuadee",
+          "text": "It is good that there are charities to address important causes."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, there is I plan on donating to this cause. It is true that every cent helps, even if it is just pennies."
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree that every little bit helps."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If every person in the US gave just a penny it would make a husge difference. Unfortunately that is unrealistic."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, it would be hard to get everyone to donate, even if it was just a penny."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What about yourself? Would you be willing to donate a small amount to this charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I would be willing to donate a small amount to the charity."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be willing to donate fifty cent of your profit from this task if it was guaranteed to go to Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I would donate fifty cents from this task if it was guaranteed to go to Save the Children."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you that is wonderful! The research team will collect all the donations and send it to Save the Children. You can donate up to $2 if you like. If you are willing to donate more than .50 cents how much are you will to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am willing to donate just the fifty cents."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you, that fifty cents may not be much to you and I, but it will make a huge difference in the lives of these children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, I agree every little bit helps!"
+        }
+      ]
+    }
+  ]
+}

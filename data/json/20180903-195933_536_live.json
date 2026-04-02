@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180903-195933_536_live",
+  "persuadee": "user_799",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4.8,
+        "conscientious": 4.2,
+        "neurotic": 1.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 4.75,
+        "loyalty": 4.333333333,
+        "authority": 4,
+        "purity": 4.333333333,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 3,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 42,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of Save the Children? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I have heard of Save the Children"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What are your thoughts on it? I think it is an amazing organization,  but I always like to hear others opinions on charitable organizations."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it is a wonderful organization.   I am a teacher and the idea of children suffering is horrible to me.  I love the idea that this organization can reach out and help so many kids that can't help themselves. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely! And it is amazing how they can stretch their donations to help so many. Literally, the cost of a snack can feed handfuls of children and their families."
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree it is amazing what they can do. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever donated to Save the Children or a similar charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have actually donated to Save the Children before.  "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Really!? That's awesome. I'm actually going to donate myself. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That's wonderful.  It takes so little to help out these children and make a difference in their lives. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "100% agree. When is the last time you made a donation? Would you be interested in donating again? "
+        },
+        {
+          "role": "persuadee",
+          "text": "It has been a few months, but I am wiling to make another donation.  "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome! If you are willing to donate now, your donation can be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2). It's actually a really great thing."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is a great idea.  I will donate $1"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wonderful! I can only imagine how many mouths that will feed!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am glad to help.  "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team is collecting all the donations to send to Save the Children. I'm so glad that we are able to be a part of something so important. Thank you so much for your donation!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you!  Hope you have a great night. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you! Have a wonderful evening!"
+        }
+      ]
+    }
+  ]
+}

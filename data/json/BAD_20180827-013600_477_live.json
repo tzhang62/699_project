@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "BAD_20180827-013600_477_live",
+  "persuadee": "user_817",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 3.4,
+        "conscientious": 3.4,
+        "neurotic": 4.2,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 6,
+        "authority": 6,
+        "purity": 6,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 1,
+        "universalism": 1,
+        "self_direction": 1,
+        "stimulation": 1,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 1,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 26,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i how r u"
+        },
+        {
+          "role": "persuadee",
+          "text": "hello I am doing great. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i am fine"
+        },
+        {
+          "role": "persuadee",
+          "text": "Awesome. What are you doing today?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i am chatting with u "
+        },
+        {
+          "role": "persuadee",
+          "text": "Where are you from?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i am from usa u"
+        },
+        {
+          "role": "persuadee",
+          "text": "Same here. Where from in the USA?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "VANCOUVER. you know about save the children charity"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have always wanted to visit there. Yes I have actually."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "tell something about children charity"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well I know that those charities benefit many children around the world. Do you donate to them?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i donate. tell about ur family"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have a wonderful family. I love them. How much do you donate?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i will donate $750"
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow that is amazing. Would you donate that today?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No. how much u donate"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to raise $50 for Save the Children. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "very great. tell about u"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well I think it is great that you will donate $750"
+        }
+      ]
+    }
+  ]
+}

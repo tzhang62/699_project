@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180904-024226_703_live",
+  "persuadee": "user_1153",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 3.4,
+        "conscientious": 3.8,
+        "neurotic": 3,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 5.5,
+        "loyalty": 1,
+        "authority": 1.2,
+        "purity": 1,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 4,
+        "achievement": 6,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Atheist",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am fine. And you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not too bad :) Have you heard of Save The Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have, actually."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They do greeat work at least I think what about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm often skeptical of big charities like that. They sometimes don't put the money that is donated into the right projects."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know normally I am too but I was convinced to research them once by a very giving friend and I found that they do a lot of awesome work and a big majority if not all donations go back into the charity and lining someones pocket"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have just done some quick research and am inclined to donate when I have the opportunity. If a charity is doing good work to feed the hungry, I will give what I have to spare."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hehe, I meant rather then lining someones pocket....So do I have your commitment to donating some today at the end of the HIT?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't really have anything to give right now, but I will donate at another time when I have steady income."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They give you an option at the end of the HIT to donate even 0.01 would be very helpful....a penny couldn't hurt could it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I suppose not. I mean, a penny is nothing in the grand scheme of things. If I have a chance to donate when I'm a bit more financially stable, I will donate more. Right now, I think I can spare a penny. :)"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good, and I'll match and times it by five and now we'll have donated 0.06"
+        },
+        {
+          "role": "persuadee",
+          "text": "Alright. Will the penny be taken from my mturk account? That would be the most convenient thing for me."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes, it'l be taken from your bonus and you won't even notice it missing to be honest.... good karma.... maybe you'll be lucky today ;)"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, thank you for wishing me well. May your days be pleasant, as well."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how's the weather?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Warm and rainy here."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it's warm but not rainy that I know of"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hurricane season is upon us, so I'm keeping a really close eye on that."
+        }
+      ]
+    }
+  ]
+}

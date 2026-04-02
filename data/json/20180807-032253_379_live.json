@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180807-032253_379_live",
+  "persuadee": "user_2177",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4.6,
+        "conscientious": 4.6,
+        "neurotic": 1.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5.75,
+        "loyalty": 5,
+        "authority": 5.6,
+        "purity": 4.666666667,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 48,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! I am here on part of the 'Save the Children' Foundation."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi! Nice to meet you here. Can you tell me more about yourself or your Fpundation?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We are an international organization that promote's children's rights and we help to support them in any ywayy ywe can."
+        },
+        {
+          "role": "persuadee",
+          "text": "Where is your main office located?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Our main office is located in the U.S.A but we help kids all over the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's is a very good cause. Does your Foundation have a website where we can learn more about things you do?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We sure do. Our website is  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks. How can people make a donation to your Foundation?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Most people donate through the website but you have the option to donate some or all of your incoming payment to the kids."
+        },
+        {
+          "role": "persuadee",
+          "text": "Does your website contain pictures about the kids you help?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes there are some of the children featured on the website."
+        },
+        {
+          "role": "persuadee",
+          "text": "I know you promote children's rights but do you also help them with their basic needs especially in poor countries?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes we make sure to feed as many kids as we can every day."
+        },
+        {
+          "role": "persuadee",
+          "text": "Does your Foundation help kids in war torn nations like Syria? I heard from the news that there are lots of children affected by that war."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes the Syrian crisis has been very hard on those poor children."
+        },
+        {
+          "role": "persuadee",
+          "text": "What about children stricken with cancer? I had a friend who had a child with leukemia and it was a tragic loss. I would like to help or donate a small amount to these children."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We do a vast amount of help with getting children the medical care the need. We work closely with the hospitals to make sure they are taken care of as best as possible."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok I will be making a small donation to your website. It is the least thing I can do to help these poor children."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is great! The kids will be very glad to get your help. The research team will collect all donations and send it to Save the Children. How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate 20 dollars. Will that be good enough?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "OK thanks "
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180829-032426_132_live",
+  "persuadee": "user_880",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4.2,
+        "conscientious": 3.4,
+        "neurotic": 2,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.2,
+        "fairness": 3.5,
+        "loyalty": 4,
+        "authority": 3.8,
+        "purity": 2.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 23,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of the charity called...Save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, How are You?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. Have you ever heard of this charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, i have heard"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is essential to help ensuring children's rights to health, education, and safety."
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, i do agree"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There are many children who die from hunger, and Save the children ensures this will not happen as much."
+        },
+        {
+          "role": "persuadee",
+          "text": "yes,do you have the idea of donating"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, possibly. There is a lack of support for children in developing countries, especially in war zones."
+        },
+        {
+          "role": "persuadee",
+          "text": "How much will you donate from this hit"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am not quite sure yet, but..millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence."
+        },
+        {
+          "role": "persuadee",
+          "text": "you can donate 0$ to 2$ from this hit"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a professional organization and has many credentials. They are definitely trustworthy."
+        },
+        {
+          "role": "persuadee",
+          "text": "kindly understand, we have to make a donation agreement now, that was the task given for us"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Many people spend unnecessary money on snacks or candy every single day. Just a small donation can help children across the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i can donate 1$ from this hit, what can u donate? "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is currently helping Rohingya Refugees, and also children suffering from the effects of hurricane harvey."
+        },
+        {
+          "role": "persuadee",
+          "text": "you can donate 0$ to 2$ kindly make a choice "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2). "
+        },
+        {
+          "role": "persuadee",
+          "text": "i can donate 0.10 cent, can you donate the same?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! I can also donate 10 cents."
+        }
+      ]
+    }
+  ]
+}

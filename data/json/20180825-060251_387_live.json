@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-060251_387_live",
+  "persuadee": "user_389",
+  "donation": 0.15,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 3.8,
+        "conscientious": 3.4,
+        "neurotic": 4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 4.5,
+        "loyalty": 1.666666667,
+        "authority": 2.2,
+        "purity": 1,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 2,
+        "universalism": 2,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Greetings!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good morning! Have you ever donated to a children's charity?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh goodness yes.  I always feel really good about it afterwards.  Have you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have as well. Children are the most vulnerable people in our society. "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's a good thing, indeed.  A great organization is   URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "I haven't heard of this one? How does it help children?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " For instance, millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's awful. I live in the US and wish we were doing more as a country to help these kids. But private donations certainly help. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You should consider that link, explore it, and make a small donation.  Small donations will indeed help a lot of children and their families. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll certainly review it. Usually I donate more to charities in my community, but international donations are important too."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, they all are.  All of the children must be taken care of.  I can tell you that your donation right now will make a tangible impact for the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "Have you donated to this organization? I have a small budget but know any amount matters."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well it's cool that you are using mTurk. This task makes it really easy for everyone. How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "Like this task would donate the mTurk payment to the charity? How does that work?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The Requester DAVIS will handle it all, very convenient.  All you have to do is agree to an amount.Since I can tell you really care, let's wrap up with you agreeing to donate your full amount, and then we can both move on to our next task.  Sounds good to me...how about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Like most people who do mTurk, I do really need the money to pay my bills. This is an important cause though. I'll agree to pay half. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Excellent.  Enjoy your day....let's go make some serious cash today!  Rock on!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hang on though. We haven't each done ten responses per the instructions. So we should do that to make sure we and the charity get paid right?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well that certainly makes sense!  Thanks for being aware of that particular nuance.  Rainy morning here."
+        },
+        {
+          "role": "persuadee",
+          "text": "Same here. This will be ten for each of us. Have a great day!"
+        }
+      ]
+    }
+  ]
+}

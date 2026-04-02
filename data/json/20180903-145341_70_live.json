@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-145341_70_live",
+  "persuadee": "user_1816",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 4.6,
+        "conscientious": 4.6,
+        "neurotic": 3,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 4.75,
+        "loyalty": 2,
+        "authority": 2.4,
+        "purity": 1.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 5,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 22,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi how is your day?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi! It's going pretty well -- long weekend for Labor Day"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes I am enjoying as well. Have you heard of the charity Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yep! There are lots of representatives on my college campus"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's wonderful! They do so much good for children around the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah certainly seems like it from what I've heard. Were you thinking of donating our payment to them as per the task description?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes I feel every little bit can make a difference."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds good to me! That was easy hahaha"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " \"How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2).\""
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm good with the whole $2 if you are..."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is very generous of you. I'm sure it will help greatly."
+        },
+        {
+          "role": "persuadee",
+          "text": "So it looks like we have to keep chatting for four more turns each...how has your day been?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Very well thank you. If you ever want more info on the charity the website is  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks! And glad you're doing well. Do you have any special plans for the next few weeks?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Nothing too big. Just enjoying the rest of summer and going to the zoo."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ooh that sounds fun! What zoo do you usually go to?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The one in Philadelphia PA"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've heard it's quite large. Do you have a favorite exhibit?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes the tigers and other large cats"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, those are aways my favorites, too"
+        }
+      ]
+    }
+  ]
+}

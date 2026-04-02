@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180830-162916_957_live",
+  "persuadee": "user_380",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.4,
+        "conscientious": 4.4,
+        "neurotic": 1.2,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 4.25,
+        "loyalty": 3.666666667,
+        "authority": 4,
+        "purity": 5,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi do you want to donate some of your .30 reward to Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i could but i need more information about this charity organization."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a children's charity. You could actually donate up to 2$ that the research team will collect from us. "
+        },
+        {
+          "role": "persuadee",
+          "text": "seems good, do they actually help children? i am a little skeptic "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well they certainly do have sad commercials with children in them"
+        },
+        {
+          "role": "persuadee",
+          "text": "but do they help them? i want to know if i donate my money would go to a child and not to somebody pocked "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I guess we could google it. I remember Penelope Cruz was in one of their commercials holding a baby if that means anything"
+        },
+        {
+          "role": "persuadee",
+          "text": "if she was in a commercial this must be a legitimate charity, i heard that they are helping Hawaii now with food and other things. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I've heard of them from way back when I was a kid myself. "
+        },
+        {
+          "role": "persuadee",
+          "text": "you will donate in todays charity? or i just have to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would donate the hypothetical money. I'm supposed to also ask you to choose an amount I will match whatever you choose. "
+        },
+        {
+          "role": "persuadee",
+          "text": "how much are you donating and i will try to come up with the same amount ?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "1$ from the 2$ they mentioned?"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok for sure but i dont like to be like an idiot, so please dont lie to me. Do you ever give a charity to another organization?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I donate to this Ocean charity. To save the Gulf Coast. i swear I will donate here if you do."
+        },
+        {
+          "role": "persuadee",
+          "text": "ok i will donate $1 today. i have donated to a cancer research group."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay cool. I wonder when they will move us on from this screen."
+        },
+        {
+          "role": "persuadee",
+          "text": "we have to make 10 conversation each so we have to talk for 2 more rounds."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You have been paying good attention lol. Okay no worries lets keep conversing"
+        },
+        {
+          "role": "persuadee",
+          "text": "when you told me i counted because i usually see when the end conversation button hit."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Bye nice to have met you."
+        }
+      ]
+    }
+  ]
+}

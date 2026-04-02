@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-203212_312_live",
+  "persuadee": "user_122",
+  "donation": 0.4,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2,
+        "agreeable": 4,
+        "conscientious": 4.2,
+        "neurotic": 2.8,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 4.75,
+        "loyalty": 2.666666667,
+        "authority": 3.8,
+        "purity": 3.333333333,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 2,
+        "benevolence": 4,
+        "universalism": 3,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am well, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am well.  Have you ever heard of the charity Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I have not, can you tell me about it?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. Its a great organization that also provides food for hungry children."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like an amazing organization "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think so too.  I am going to make a thirty cent donation to Save the Children.  Would you like to match my donation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I can sure do that! "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow, that is awesome!  Thank you so much.  Hopefully our combined donation will make a difference in the life of a child. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope so, You are very welcome. Thank you for donating as well!"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It breaks my heart to think of children not having the things they need. I just cannot imagine how difficult it is for them and I am thankful for an organization like Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, children should not have to do without things they need. It is very sad. I am thankful Save the Children are doing what they can for them."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hope you have a good night.  Thank you again for your donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "Have a good night too! You are welcome, and Thank you for donating as well!"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You were so encouraging, I am going to increase my donation to forty cents."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will match the .40 cent as well"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow!  Thank you so much."
+        },
+        {
+          "role": "persuadee",
+          "text": "Of course anything to help the children!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you.  Good night."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, goodnight!"
+        }
+      ]
+    }
+  ]
+}

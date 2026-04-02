@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180808-061420_905_live",
+  "persuadee": "user_501",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 3.8,
+        "conscientious": 3.4,
+        "neurotic": 3.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 4,
+        "loyalty": 4.666666667,
+        "authority": 4.2,
+        "purity": 5,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 4,
+        "universalism": 3,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 5,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello there"
+        },
+        {
+          "role": "persuadee",
+          "text": "HI GOOD MORNING"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What do you think about charities that help children out?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I DONATE SO MANY CHARITIES FOR THE CHILDREN."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great to hear! Have you heard of the charity, Save The Children before? "
+        },
+        {
+          "role": "persuadee",
+          "text": "YES ,I KNOW THE CHARITY OF THE SAVE THE CHILDREN."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's a great  charity. It provides relief to children in bad situations. It provides education, health and safety. But currently it hasn't been receiving many donations. It's a little concerning"
+        },
+        {
+          "role": "persuadee",
+          "text": "OH, I DONATE A MONEY FOR THEM."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Unfortunately they are in need of their current donators to donate a little more often or else they will lose out on opportunities to achieve their goals in saving children in Syria. It would be great if you could donate today. It would help out displaced children facing troubles in Syria. "
+        },
+        {
+          "role": "persuadee",
+          "text": "OH, I AM SO SAD ABOUT THAT NEWS."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can choose any amount of your donation and will be directly deducted from this task payment. Even 1 cent goes a long way to help providing help for children in need. One cent can buy a pound of grain which could last for weeks for a small family."
+        },
+        {
+          "role": "persuadee",
+          "text": "OK, I GIVE 10 CENT TO THEM."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you. This donation of 10 cents will  be collected by the research team and sent directly to Save The Children. You will also be a part of a wall of honour, honouring those who donated their time. How does it make you feel to help out Save The Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I AM VERY HAPPY TO DONATE TO THE CHILDREN."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you want to know of anymore information concerning what we do? "
+        },
+        {
+          "role": "persuadee",
+          "text": "YES, TELL ME THE HOW MUCH MONEY YOU GIVE TO THE CHILDREN."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "From your donation, 10 cents will be given to the children, which is incredible. This can buy several families food that can last for weeks. It will also be used to provide materials for school. "
+        },
+        {
+          "role": "persuadee",
+          "text": "OK ITS VERY NICE OF DOING. I AM HAPPY FOR U."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks well I hope you have a nice day, and once again, thank you for your donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "OK, KEEP DONATING TO THE CHILDREN."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180831-120603_285_live",
+  "persuadee": "user_749",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.6,
+        "agreeable": 5,
+        "conscientious": 2.2,
+        "neurotic": 3.8,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 5,
+        "loyalty": 2.666666667,
+        "authority": 4.2,
+        "purity": 3.666666667,
+        "freedom": 2
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 6,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am doing good, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing good. Where are you from?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am from Baltimore, Maryland. Usa. How about you? Where are you from?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm in Seattle. How long have you been on MTurk?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, okay. Seattle seems pretty. I have been on MTurk for only a few months. How long have you been on MTurk and do you like it?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "A few days. I like it. What are you on Mturk for? I got injured and can't work."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am on Mturk to make some extra income. I work fulltime as well. If you don't mind me asking, how were you injured? "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I fell 50 feet and broke my wrist, toe, thumb, sternium, ribs, heel. I was climbing a mountain and had to do a mountain rescue. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh my goodness. That is very intense amount of injuries. Wow, mountain rescue? That sounds pretty exciting, also dangerous. How long had you been doing rescue?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sorry for the delay in responses. It's hard to type. About a year. I enjoy volunteering my time and services with my skills. I'm an avid rock climber and mountaineer and a few weeks ago I did a charity climb to raise money for the local childrens hospital. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That's definitely okay! The amount of injuries you sustained, I can't even believe you can type at all. That is really amazing. I like to volunteer my time (when I have it) at day shelters in Baltimore."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks. I'm happy not to be dead or paralyzed. What kind of shelters? Animal, children, homeless? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I imagine surviving an injury does put life into perspective. Oh, I forgot to mention. Homeless day shelters for humans."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh nice. I've helped with the climbing out of homelessness programs up here in Seattle. The shelters take homeless and addicts and put them through a program to climb mt rainier. It's all through donations. A lot of people are down on their luck, but there's also a lot of mental issues and addicts. It's quite sad, so I applaud you for helping. One thing I found out is you can donate partial mturk funds to a childrens foundation, did you know that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh wow. Yes a lot of people are down and out. I never knew that at all. I also didn't know mturk funds could be donated to a children's foundation. That is pretty nice."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, I try and donate a partial bit of my earnings. Even though I'm down on my luck I still have a roof over my head and food in the fridge. This organization helps with health, housing, and education for children. Would you like to help out too?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am down on my luck much of the time, but yes, I am able to donate a little bit of my mturk pay. It won't be alot right at this moment, but it will still be a donation."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sorry to hear that for you too. I feel it's better than nothing, so I try to donate a little. How much would you like to donate? Your donation would be directly deducted from this task. You can do anywhere between $0 and $2."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate 0.05 today. It's not much, but if I can do more jobs that generate pretty decently, I can donate more."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome, I hope your luck improves, and it was nice chatting with you."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you so much, I hope yours does as well. Have a good weekend and holiday weekend."
+        }
+      ]
+    }
+  ]
+}

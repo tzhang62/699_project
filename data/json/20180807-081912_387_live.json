@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180807-081912_387_live",
+  "persuadee": "user_200",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.6,
+        "agreeable": 5,
+        "conscientious": 3.2,
+        "neurotic": 1,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 2.8,
+        "fairness": 4.75,
+        "loyalty": 1.666666667,
+        "authority": 2,
+        "purity": 1,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 1,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 10,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "hello there"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "tell me what are you doing"
+        },
+        {
+          "role": "persuadee",
+          "text": "im thinking of donating money to children's charities..what are your feeling about that"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think it's a good work, I congratulate you"
+        },
+        {
+          "role": "persuadee",
+          "text": "do you have any suggestions for charities"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that perceive and move forward despite adversity, every good work has its reward"
+        },
+        {
+          "role": "persuadee",
+          "text": "what would you say is a fair amount to donate monthly to unicef  "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it varies according to the income of each person, in my case 200"
+        },
+        {
+          "role": "persuadee",
+          "text": "so you would contribute 200$ per month?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes, sure I would like to"
+        },
+        {
+          "role": "persuadee",
+          "text": "a generous amount,..thank you for that suggestion, now if I could only decide between unicef or children's hospital l ike shriners..any idea"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "children's hospital, those children need all the help possible"
+        },
+        {
+          "role": "persuadee",
+          "text": "makes sense..what are your feelings about helping globally or community or region, country?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I really like that idea"
+        },
+        {
+          "role": "persuadee",
+          "text": "i prefer  locally, since there is so much need..."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, of course, but we have to see the problem in general"
+        },
+        {
+          "role": "persuadee",
+          "text": "have you donated to charities in past?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes of course you like to do it"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, i prefer working with local charities..i believe 200$ per month is a fair amount, and thank you for the suggestion"
+        }
+      ]
+    }
+  ]
+}

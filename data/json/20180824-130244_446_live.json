@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180824-130244_446_live",
+  "persuadee": "user_375",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4.8,
+        "conscientious": 5,
+        "neurotic": 3.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 5.25,
+        "loyalty": 3.666666667,
+        "authority": 2.8,
+        "purity": 2.333333333,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 1,
+        "achievement": 3,
+        "power": 3,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 40,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The world can be a scary dangerous place, especially for children who are the most vunrable among us.  That's why its great to have an organization like Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree. We should protect vulnerable children."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a huge undertaking though.  Taking care of children means going into places ravaged by war like Syria or places suffering from famine."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, it is a \"big\" but important job."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm glad you agree.  That's why I would like to speak with you about helping doing your part in helping hurting children by supporting Save the Children's global charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, please tell me more. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Glad to hear.  Save the children helps children in advocating for their rights, providing education and healthcare services.  With a small donation today you too can be a part of the solution."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am familiar with the work of Save the Children."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome!  If you donate today you're donation will be funded by a part or all of your task payment.  How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "What are the minimum and maximum amounts?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great question.  The minimum donation would be 1 cent, the highest from your task payment would be 30 cents."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate 20 cents of my task payment to Save the Children."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Glad to hear.  And thank you for your support!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm happy to donate to a worthy organization."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That concludes our business then.  Thank you again for your $0.20 donation today."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for your help. You were very helpful. A quick question. Does the donation just happen automatically?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "My appologies.  Yes, the research team will collect all donations and send it to Save the Children.  Would you also like the website link for the charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you. That would be helpful."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Here it is,  URL thank you again and have a great day!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you. This is helpful. Have a great day!"
+        }
+      ]
+    }
+  ]
+}

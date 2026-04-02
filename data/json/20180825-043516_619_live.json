@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180825-043516_619_live",
+  "persuadee": "user_565",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 4.2,
+        "conscientious": 3.4,
+        "neurotic": 2.6,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5.5,
+        "loyalty": 3.666666667,
+        "authority": 5.4,
+        "purity": 3.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 2,
+        "benevolence": 2,
+        "universalism": 2,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 1,
+        "power": 1,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 53,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, I hope you are well today!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am how are you doing?  "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! I'm getting ready to spend the day volunteering for my favorite charity!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, so I think it is a good idea to donate to the childrens charity."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Same here! I am volunteering for the charity called Save the Children. Are you familiar with them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I am not. Can you tell me about it?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They promote children's rights and help support kids in developing countries. It takes so little money to help feed a starving child."
+        },
+        {
+          "role": "persuadee",
+          "text": "What can I do to help?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm so glad you asked! One thing you could do is agree to contribute what you make just from this one task we are doing right now. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok how much do you need?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If you pledge to contribute the reward from this task, that will feed a starving child for a full day! Isn't that amazing? "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is awesome but I need the money so I can't afford to give right now."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know what you mean, I need to make money too. But at the same time, here we are in front of our computers, and we can work all day to make up the small amount we will contribute. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I can't work all day.  I have to take care of my disable family member and I really can't afford it."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh I'm so sorry to hear that. I have problems too. But as little as $1 can feed a child for the whole day. I don't know about you, but I could find $1 in change just lying around the house. No matter how big our problems are, we are not going to starve for lack of a dollar..."
+        },
+        {
+          "role": "persuadee",
+          "text": "I have 10 cents I can give."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's awesome and generous! Thank you for doing this. I will also give money today. Believe it or not, 10 cents makes a difference in a child's life!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Wonderful.  I am so happy I can help."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you again. If you would like to learn more about Save the Children, check out their website. Have an awesome day and thank you again! "
+        },
+        {
+          "role": "persuadee",
+          "text": "What is the website for Save the Children?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The web address is  URL "
+        }
+      ]
+    }
+  ]
+}

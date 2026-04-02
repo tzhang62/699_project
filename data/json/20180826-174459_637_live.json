@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-174459_637_live",
+  "persuadee": "user_1912",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.2,
+        "agreeable": 2.6,
+        "conscientious": 4.2,
+        "neurotic": 1.6,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 4.5,
+        "loyalty": 3.333333333,
+        "authority": 4,
+        "purity": 2.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 2,
+        "universalism": 3,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "HI, have you ever heard of Save The Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I haven't, is that a charity?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is and a very reputable one. Have you ever donated to one before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've donated to a few in the past"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Maybe I can get to do it again, Save the Children is international and non-governmental. Would you be interested in donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Possibly, do they have a website?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They do, it's  URL by donating you are helping children and their families. How much can I count on you for?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I really can't do much, but I'd be glad to put down a dollar"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks for your dollar, the research team will collect all donations and send it to Save the Children. Your donation will be directly deducted from your task payment, would you like to give more?"
+        },
+        {
+          "role": "persuadee",
+          "text": "For now, I'm happy with my current donation but maybe another time"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks for the donation, do you know how to submit this task?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think we each have to exchange 10 messages before I can do that"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "please check out the website for more info, maybe you will donate more"
+        },
+        {
+          "role": "persuadee",
+          "text": "Is ther any other charities you're fond of?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Just Save The Children, like being part of the solution. Have you thought about donating to something else?"
+        },
+        {
+          "role": "persuadee",
+          "text": "World Wildlife Fund: WWF, I like to support animals too if I can"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what's the website,  might look it up"
+        },
+        {
+          "role": "persuadee",
+          "text": "You can find it at  URL "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks i will, i think thats 10 too"
+        },
+        {
+          "role": "persuadee",
+          "text": "Awesome, good chat!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180903-172533_130_live",
+  "persuadee": "user_1589",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3,
+        "conscientious": 3.4,
+        "neurotic": 2.6,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 3,
+        "loyalty": 3.666666667,
+        "authority": 3.4,
+        "purity": 3.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 3,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 23,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello there, I'm Katie and not a bot. Would you like to make a small donation to the Save the Children organization? I can tell you more about it if you like, or I can provide you with a link to check them out yourself."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would not like to donate."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I respect that decision. In turn, I will donate my portion of payment in your stead. Is this an acceptable alternative?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is acceptable."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you for considering donating anyway. Can I ask if there is a specific reason why you chose to not donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am barely able to pay for my own rent. In fact, I am late for last month."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I completely understand. We have hardships in life that make it impossible to reach out and aid others.You have to take care of yourself first, because no one else will."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is completely true."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hope things are able to get better for you. When you do reach better times, remember to help out the other ones who are struggling, too."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you. I will definitely keep that in mind."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Anyway, I thought the 10 turns would have been up by now."
+        },
+        {
+          "role": "persuadee",
+          "text": "Is it 10 turns per person or 10 turns in total?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm guessing 10 per person."
+        },
+        {
+          "role": "persuadee",
+          "text": "So 20 messages per person. How many HITS did you do in this batch so far?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is my first and probably last. I'm in the same situation as you and I feel manipulative trying to convince someone to give money they don't have to a cause."
+        },
+        {
+          "role": "persuadee",
+          "text": "But there's a 2 dollar bonus though."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is the draw. But I only get the bonus is you decide to give. That's the manipulative part. I can't do it in good conscience, because I need every penny too."
+        },
+        {
+          "role": "persuadee",
+          "text": "Really? If I don't choose to give you won't receive any bonus for 30 cents HIT that takes 20 minutes to do?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yep. That's why this will be my last one. It isn't worth my time, or my ethics."
+        },
+        {
+          "role": "persuadee",
+          "text": "I see. Well, if it gives me the option to share some of my bonus I will share some with you."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you, I do appreciate the gesture. I'm sorry this HIT is intended to pit us against one another for a reward."
+        }
+      ]
+    }
+  ]
+}

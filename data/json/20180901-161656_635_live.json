@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180901-161656_635_live",
+  "persuadee": "user_1352",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4,
+        "conscientious": 4,
+        "neurotic": 3.8,
+        "open": 4.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 5.75,
+        "loyalty": 4,
+        "authority": 4.6,
+        "purity": 5,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 1,
+        "achievement": 3,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 43,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey!  I'm excited to see how this works.  How are you doing?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great!  Have you ever heard of Save the Children - an international organization that helps kids in poor countries?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think so, yes."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I've just started learning about it, but I think it's incredible to be able to help kids who need it.  What country are you from?  What are your feelings about this topic?"
+        },
+        {
+          "role": "persuadee",
+          "text": "United States. I think it's a good cause but I would need more information about it before contributing a lot of money. I'd want to know what exactly they do and how they help the kids, how the money is distributed, how they select the children, etc."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I totally get it.  It's non-government at least.  Last year they helped kids in Bangladesh who were refugees.  I think they see where there is a need and step in - so larger groups of children."
+        },
+        {
+          "role": "persuadee",
+          "text": "What type of help do they offer? Shelter, food, medical supplies, education, relocation?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Shelter, food, hygiene, water, even training for how to take care of themselves.  It's the type of thing where you could give a little (or a lot) at one time, or sponsor a child, or do a one time give that supplies them with food or water or hygiene for a certain amount of time.  Lots of options..."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, that's pretty comprehensive. What percentage of donations are overhead?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Fourteen percent is fundraising and management - so 86% goes to the kids.  That's pretty good!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I agree."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Our family sponsors a child, and it gives us a good sense of \"giving back\".  It\\'s why I asked where you are from.  I feel like in America we have so much!!!  It feels like we are helping more than ourselves and the people around us when we give internationally."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's great. I don't know if that's the same program but our church recently had a presentation on something similar."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's so great!  Churches are the best place to offer help - it"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, they help reach many people at the same time and I think it's pretty effective plus many people who attend are charitable."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sorry I hit the return button instead of the ' button last time...  We attend church too, and it's another reason why we want to give - I mean it reminds us of how much we've been given.  Do you have any desire to give to this Save the Children organization? It could even just be the donation of this HIT..."
+        },
+        {
+          "role": "persuadee",
+          "text": "Not at this time because I don't have a job currently; that's the reason I didn't get involved in our church drive since I'm having a difficult time paying my own bills. As soon as I get back on my feet I'll look it up."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sounds good.  Here's the link if you want more info later:  URL   I hope you find the perfect job soon!  I know being in your position can be stressful.  Glad you've got a community in your church that can hopefully give you encouragement too! "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you so much, it's been very stressful. Thanks, I'll look them up. It's a pretty big church so we feel a bit lost, but thank you for your words!"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Maybe they have small groups you could join?  That helps at our church..."
+        },
+        {
+          "role": "persuadee",
+          "text": "We just did. Thank you!!"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hang in there!  Bye!"
+        }
+      ]
+    }
+  ]
+}

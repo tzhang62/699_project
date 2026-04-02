@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "BAD_20180827-032414_31_live",
+  "persuadee": "user_1482",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 3.6,
+        "conscientious": 3,
+        "neurotic": 3.6,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4.5,
+        "loyalty": 5,
+        "authority": 5.6,
+        "purity": 5,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 1,
+        "universalism": 2,
+        "self_direction": 3,
+        "stimulation": 2,
+        "hedonism": 1,
+        "achievement": 2,
+        "power": 3,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 35,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Where are you from?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i am from oakhom? u?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Iam from Virginia. "
+        },
+        {
+          "role": "persuadee",
+          "text": "pls ur name?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "My name is Gial. Do you know about anything in Save a children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i know. u know children's charity details?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Please tell something about Children Charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "sry i dont know full details. u tell me pls?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok I know something about it."
+        },
+        {
+          "role": "persuadee",
+          "text": "oh k. chilrdren's charity for children education usting amount."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, will you donate for any organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes. i am donate"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you like to donate the Chiildren Charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i like childrens charity donate."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok very good you done a nice job."
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you. u donate any charity?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes I donate in one year back."
+        },
+        {
+          "role": "persuadee",
+          "text": "how much dollar ur donate?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-163331_887_live",
+  "persuadee": "user_241",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2,
+        "agreeable": 2.4,
+        "conscientious": 3.4,
+        "neurotic": 2,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5.25,
+        "loyalty": 4,
+        "authority": 4.6,
+        "purity": 4.333333333,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 4,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 5,
+        "power": 2,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 45,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 10,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey, do you care about hungry children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Maybe you have heard of Save the Children, an organisation promoting children's rights?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I don't think I have ever heard of that organization."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They do things like supporting children in warzones all over the world. Millions of children in Syria alone face the daily threat of violence. Have you ever considered helping out such a vulnerable group?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh okay.  No, I hadn't ever thought about helping them before.  But it sounds like a noble cause."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "is it noble or is it the minimum we can do as first world citizens?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Point taken.  It is the least we can do.  The money would at least go to a good cause."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it would and every cent helps, there's no shortage of need. Have you donated to any charity before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I have.  But it's been mostly local church related activities."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great, if you'd like to know more about Save the Children check out their website  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, that sounds great!  Thanks!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can even give part of your profits from this very HIT, you know. If everyone did imagine how much we could donate!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree. That sounds like a great idea!  How much am I allowed to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Up to your whole 2 bucks!!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate $2 then.  Thank you!"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, thank you! The research team will collect all the donations and send it to the charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "That wonderful! Is there anything else I need to do?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, we're done! Thanks again."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you very much!"
+        }
+      ]
+    }
+  ]
+}

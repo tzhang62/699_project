@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-082635_438_live",
+  "persuadee": "user_1178",
+  "donation": 0.15,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3.4,
+        "conscientious": 3.4,
+        "neurotic": 2.4,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 5,
+        "loyalty": 3.666666667,
+        "authority": 3.6,
+        "purity": 2.333333333,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am so livid I just can't stand it right now. Parts of this world are so dark...how can we sit here and do nothing?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do nothing about what?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "These poor suffering children! Did you know that 5.6 million children die each year due to treatable AND preventable diseases?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's awful. Are you talking about around the world or in the states? "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Around the world! There is so much that could be done..between preventing the spread of aids, reducing the infant mortality rate with proper education and vaccinations, and ensuring access and aid to proper nutrition so many children could be saved."
+        },
+        {
+          "role": "persuadee",
+          "text": "I totally agree. There are people helping but its a drop in the bucket. The kids dying is really disturbing. They didn't choose that life. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are absolutely right. It is disturbing! And yes, it could seem like the aid is a drop in a bucket. However, if we can move the scale one iota and can consider that what that represents is one child having a week of meals or a healthy 3 months than wouldn't you agree that that would be worth any aid that we could provide?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Absolutely! I think every little bit helps but as a whole it's not enough. Have you ever donated? "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have! And it feels incredible knowing that I have been a part of something greater than myself. It really helps you shift your perspective about your own personal significance on this planet. You realize how infinitely important you are and yet at the same time how infinitely important another person is. When you have the ability to literally change another person's life with something so small...wow, it's life changing."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is great! you sound very passionate about this subject. I should do more to help."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You should! and you can! I recently have become acquainted with a charity that is actually doing everything we have discussed and is seeing some real results! They have managed to single handedly reduce the infant mortality rate by 62 percent, can you believe that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is an incredible figure!!! 62% is amazing. What is the charity? I may consider a donation."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The charity is called Save the Children! Pretty spot on with the name, right? What's really fascinating is that you can actually directly contribute your reward for this task directly to that charity. Pretty convenient."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is convenient!!! I will definitely do that. At least a portion of it. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Incredible! I'm so glad we can partner to provide some more light to this ever darkening world. How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I need to think about it. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hear that. It's definitely challenging when confronted with the reality of giving of ourselves as opposed to the hypothetical. But I would suggest that you make the leap. In reality, all this would cost is the time you've spent hear. But oh buddy, think about what you would gain? The peace of mind that comes with knowing that a baby girl in Uganda gets to live for another year or a little boy in Syria gets fed when he didn't think he would have another meal this week. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I hear ya! I will donate I'm just not sure how much."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Let your heart guide you! I'm really pleased to hear that. Thanks for having an open mind and doing what's right. I wish more people would."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you! you have been great."
+        }
+      ]
+    }
+  ]
+}

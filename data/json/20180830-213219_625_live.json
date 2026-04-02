@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180830-213219_625_live",
+  "persuadee": "user_298",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2,
+        "agreeable": 4.6,
+        "conscientious": 3.4,
+        "neurotic": 4.4,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 5.75,
+        "loyalty": 2,
+        "authority": 1.6,
+        "purity": 1.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 2,
+        "stimulation": 6,
+        "hedonism": 5,
+        "achievement": 6,
+        "power": 3,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 10,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello sir would you like to make a donation to save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Can you tell me more about what donation would do?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it would help the children and parents in africa syria and other low development places."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know how specifically it will help?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes sir it will provide children with food and shelter as well as parents. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks for the details but do you know how much if each dollar the irgaorganiza spends on these tjiy vs. overhead?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no sir you can head to  URL to learn more buy you can buy children some food plenty kids dont get enough food if any any amount will help save a life."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah maybe I will look into the website that is a good idea! Sorry about the poor typing by the way "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "its okay would you be willing to donate sir."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I can donate some . Why not "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "2$ would be fantastic and would make a kids day."
+        },
+        {
+          "role": "persuadee",
+          "text": "Pretty sure the instructions say we can donate up to $2 from our bonus money "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team will collect all donations and send it to save the children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you only get your bonus if I donate ?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no sir there is no bonus"
+        },
+        {
+          "role": "persuadee",
+          "text": "My instructions say o have a bonus amount of $2 which I can keep or donate any amount of "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "are you doing hits aswell?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Actually maybe these instructions were confusing I guess the base pay is included in the $2 total they gave "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "im not sure but if you would like to save a childs life you can donate 2$ and provide food for people in need"
+        },
+        {
+          "role": "persuadee",
+          "text": "  Are you donating all your pay for this hit?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yessir i have"
+        },
+        {
+          "role": "persuadee",
+          "text": "Have a.good nught"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "willing to donate"
+        }
+      ]
+    }
+  ]
+}

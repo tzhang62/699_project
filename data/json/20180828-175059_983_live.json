@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-175059_983_live",
+  "persuadee": "user_1691",
+  "donation": 0.3,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3.8,
+        "conscientious": 2.6,
+        "neurotic": 3.8,
+        "open": 2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 1.6,
+        "fairness": 2.75,
+        "loyalty": 3.333333333,
+        "authority": 3.4,
+        "purity": 2.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 2,
+        "benevolence": 2,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 5,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How important do you think it is to donate to charities? Especially charities that help children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I feel as if it is important to give back to society and help out charities when you can.  I think that children are an important aspect in our society as they are the future and will be the worlds next leaders.  Is there one particular one that you favor?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of Save the Children - They do really amazing work with kids locally and globally. I like that they don't just focus on one thing, they prioritize all aspects of improving a child's life"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not heard of them before.  Would you say they want to focus on the children and improving their lives as a whole?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah definitely. They work with hunger - helping to reduce the amount of children who die from malnutrition as well as helping to support kids in war zones from violence. They do a lot of disaster relief - After the flooding in Texas last year they did a ton of work to help kids there. They also support head start organizations, and provide backpacks and back to school supplies in under served communities "
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow that is really neat, it sounds like they are on par with some of the bigger organizations.  They must have a lot of resources.  Have you been involved with them in the past?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think they have a lot of support from donors big and small. They are one of the charities that I like to support when able. Do you feel like people who have the ability are usually pretty likely to donate to a charity like this?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do feel like that they are as it is an admirable non profit.  If you could dontate today with the payment how much woud you donate?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would donate the whole payment. I think sometimes we forget how much impact a microdonation can have. It seems like a small amount to us, but even that 0.30 can have an impact on someones life. What about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think that a microdonation is appropriate and would agree with you that a .30 cent donation would be appropriate.  No matter how little it is, it eventually adds up and can still impact someones life.  So can it be concluded that we could agree to donate .30?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I think so. .30 can add up quickly and stretch a lot further through an organization like this than one might think"
+        },
+        {
+          "role": "persuadee",
+          "text": "Agreed, despite how small it may be, I think they would greatly appreciate it.  I would feel comfortable making a microdonation to help them out no matter how small.  Are there any other non profits you normally are involved with?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I also really like March of Dimes and St Jude - I guess I have a soft spot for charities that help children as their primary goal"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not had too many encounters with them, are you familiar with Mission 22, a npo for veterans?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have not heard of that one. What does it do?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Its a non profit designed for veterans and mental health.  They work to provide mental health services for veterans suffering from PTSD and other mental health problems stemming from their time in the military."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is really awesome! I will have to look into that one further. I don't think there is enough support in that area. Thank you for sharing that one!"
+        },
+        {
+          "role": "persuadee",
+          "text": "It has been a great organization and its headed by many people as it has become a huge problem.  Despite that however, I think that for today we should commit .30 for the Save the Children for today. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree .30 is the right choice"
+        },
+        {
+          "role": "persuadee",
+          "text": "With that being said, thank you for working with me, I greatly appreciate it and I am glad we were able to both make a micro donation.  "
+        }
+      ]
+    }
+  ]
+}

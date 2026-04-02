@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180824-123946_581_live",
+  "persuadee": "user_1362",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4,
+        "conscientious": 3.6,
+        "neurotic": 2,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 5,
+        "loyalty": 3.666666667,
+        "authority": 3.8,
+        "purity": 3,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 2,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 4,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hey"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be interested in donating to Save the Children charity with your earnings from this task?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I wouldn't mind donating a percentage of it...."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok, what percentage are you thinking about?  They could really use our help!"
+        },
+        {
+          "role": "persuadee",
+          "text": "15% sounds about right..."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I like that you are wanting to donate but I think we should donate more than that"
+        },
+        {
+          "role": "persuadee",
+          "text": "Why is that? Im pretty sure that any amount is appreciated...."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, every little bit does help but I believe they deserve more than what you offer."
+        },
+        {
+          "role": "persuadee",
+          "text": "Like what amount?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I tell you what, if you would be willing to donate 50% of the earnings for this task, I will donate the same percentage.  That seems fair doesn't it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure why not"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good to hear"
+        },
+        {
+          "role": "persuadee",
+          "text": "Whats the next step?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team will collect all donations and send it to Save the Children. we have to go through ten turns of convo to advance"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh ok, so how many \"turns\" we got so far"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This will be our ninth"
+        },
+        {
+          "role": "persuadee",
+          "text": "So i guess this the last message.."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay so agree on half of our earnings will go to this charity"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes half it is...."
+        }
+      ]
+    }
+  ]
+}

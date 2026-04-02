@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180903-065008_728_live",
+  "persuadee": "user_1745",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.4,
+        "agreeable": 4.2,
+        "conscientious": 2.8,
+        "neurotic": 2,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 4,
+        "loyalty": 3.333333333,
+        "authority": 4.6,
+        "purity": 2.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 59,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good morning!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good morning"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Great thanks!  How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm good, thanks!  Today I am informing people about a charity called Save the Children.  Have you heard of them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't think so."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are an international organization who help protect children's rights as well as providing relief and support in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "I see.  A worthy cause indeed."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They definitely are!  They are also very transparent about where their donations go which is something I always like to see in a charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, that's a very important attribute."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "86% goes directly to program services, 9% to fundraising, and only 5% goes to management and general accounts"
+        },
+        {
+          "role": "persuadee",
+          "text": "Seems like a valid distribution."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How often do you donate to charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do not."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Let me ask you this then; how much money do you typically spend on coffee, tea, and/or soft drinks in a week?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't buy beverages when I'm out.  I do buy coffee to make at home and I do buy canned drinks for home/work use as well. I cannot afford to guy extraneous beverages."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be willing to forgo your canned drinks you purchase at the grocery store for a week and donate to help save a child's life?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I would not.  As it is, I've already cut back on cable, now I use over the air antenna, and just about all other expenses that I can think of."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow.  You will continue drink your coffee at home while there are children starving around the world and not think twice about it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, with absolutely no guilt.  I realize that there are people suffering but as I say, right now, any way I can eliminate an expense would go to paying off my debt.  Then, I would gladly look into donating to a worthwhile charity like yours."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You could very easily donate ANY portion of the $2.00 you will potentially make doing this right now, and not lose anything.  Is THAT something you would do?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I will donate $1.00."
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome.  Thank you so much!  That $1.00 will go further than you think in helping children."
+        }
+      ]
+    }
+  ]
+}

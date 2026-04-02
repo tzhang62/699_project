@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180824-131621_775_live",
+  "persuadee": "user_977",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 1,
+        "conscientious": 5,
+        "neurotic": 3.2,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 1.6,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 3,
+        "purity": 1,
+        "freedom": 2
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 1,
+        "benevolence": 1,
+        "universalism": 4,
+        "self_direction": 6,
+        "stimulation": 1,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 1,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 35,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Atheist",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello there!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes hello, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing really, really well today. It's so encouraging to be a part of something bigger than myself, ya know?"
+        },
+        {
+          "role": "persuadee",
+          "text": "To what larger thing are you referring?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, I\\'ve recently become aware of this organization called \"Save the Children\" that provide relief effort to children in developing countries and I\\'ve taken it upon myself to use my own resources to see that they get the support they need. It feels so good to do be doing good."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, I see. What sort of work does Save the Children do?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "well, they promote children's rights in countries that perhaps still have some work to do in that regard. Clothing the naked, feeding the hungry. That sort of thing. Would you be at all interested in experiencing this thing too?"
+        },
+        {
+          "role": "persuadee",
+          "text": "How do you mean, experiencing this thing too?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Experiencing the intangible and invaluable reward of helping someone less fortunate than ourselves."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, I see. I am already involved in a child related charity, to which I provide my charitable contributions."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's wonderful! I see that you have a good heart and that is so encouraging to me. I'm sure that charity truly appreciates you too. But those problems really have a way sticking around for longer than we would like, don't they? Who knows when the next hurricane, tsunami, drought, or otherwise unavoidable tragedy will take it's toll on an unsuspecting child in need?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, no one, as disasters are necessarily unpredictable."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exactly! Which is why I propose you donate a portion or all of your reward for this task to the Save the Children organization. It costed you a few minutes, but think about it grants the children! One extra meal, or one clean shirt. Hard to put a cost on another human being's comfort...ESPECIALLY a child. Do you think you could do this for them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh. No thank you, as I indicated in my previous response, I already have a charitable organization to which I provide money. Thank you for the time though."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, I really think you should reconsider. If not for them, than for you! I think I perhaps may be inclined to let the timer run on these responses if we can't come to an agreement. Now, how much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will stay with my previous response, I will donate $0."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, I see now that I have some work to do in my efforts to save these poor unfortunate souls. If only I could learn to truly highlight the atrocities these suffering youths experience every hour. For instance, In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. How tragic! Please, I beg of you, aid me in my endeavor and strengthen my will to continue fighting the good fight. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I appreciate your position, but as I already have a charitable organization to which I contribute money, I'm afraid I'll have to stay firm with my response; there is no persuasive technique you could use which will change my mind on this issue."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What's a little more, thoughtful stranger? Do you not feel the stirring in your soul? Have you become so enamored by the shine of gold and silver that you have deafened your ear to the call of this growing need? Rise up! The time is now to respond, when the sky is darkest. Be the sun the warms the hearts and bodies of the ever burdened!"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is a good pitch, but unfortunately I must stay with my previous response. Good luck with future efforts to seek contributions."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So you will not offer a portion more?"
+        }
+      ]
+    }
+  ]
+}

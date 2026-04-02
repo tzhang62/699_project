@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-191231_142_live",
+  "persuadee": "user_1314",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.8,
+        "agreeable": 5,
+        "conscientious": 4.6,
+        "neurotic": 1.2,
+        "open": 4.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 5,
+        "loyalty": 2.666666667,
+        "authority": 1.8,
+        "purity": 1,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello would you be interested in make a donation from a portion of your earnings from this hit?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I might be interested, but I would like some more information!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is for a charity called Save the Children   URL that is the website."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am looking at the website now! Do you recommend this charity?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Highly recommend it! In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence.  This helps those children heal"
+        },
+        {
+          "role": "persuadee",
+          "text": "Would you donate if you were me?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of course!  I already donated 2 dollars which is a typical amount."
+        },
+        {
+          "role": "persuadee",
+          "text": "Will I know where my donation is going?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are renowned for having one of the lowest administrative costs of all charities. Aside from the cause itself it is one of the main reasons I donated myself."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds great, thank you for your information. I would like to donate $1.00."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is fantastic!  I\\'m so glad to hear that.  I don\\'t want to be overbearing but typically people will donate $2.  That extra dollar means so much more to them than you or I.  Like Neil Young said, \\'it doesn\\'t mean that much to me to mean that much to you\""
+        },
+        {
+          "role": "persuadee",
+          "text": "I usually like more time to research charities before I commit a lot of money to them! This seems like a reputable charity from what I can see, but at this time I would only like to donate $1.00."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I completely understand that and since you aren't comfortable with the 2 dollar donation I can just put you down for a 1.75.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "That's all right! $1.00 will work for me today, but thank you."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Alright I completely understand, but for less than what you can even buy a soda for, five additional children could eat for an entire day with a donation of 1.50. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I will be happy to donate further once I have a chance to further research! I hope that my $1.00 will be helpful. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your dollar will be  extraordinarily helpful, and your donation will help several children.  I'm sure you'd like to be apart of keeping at least a few more alive?  Your donation is all set at 1.30"
+        },
+        {
+          "role": "persuadee",
+          "text": "Perhaps we can compromise at $1.25, but that's all I can really do today!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "1.25 is great!  I'm sure it will go a long way with helping the children.  I make sure your donation is set at 1.25.  Do you have any other questions?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I don't think so, and thank you for your help!"
+        }
+      ]
+    }
+  ]
+}

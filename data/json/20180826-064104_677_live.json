@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-064104_677_live",
+  "persuadee": "user_31",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 4.2,
+        "conscientious": 5,
+        "neurotic": 3.4,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 6,
+        "loyalty": 4.333333333,
+        "authority": 6,
+        "purity": 5.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 4,
+        "achievement": 1,
+        "power": 1,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good morning! How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am doing fine. How about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing well! What are your plans for today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Complete surveys. You?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh, the same. Maybe spend some time outside. It looks nice. I am wondering, have you hear of the Save the Children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have heard about it."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh that is great! I was on their website today and saw that they do a lot of great work to help kids out that are in need. They are always looking for donations. Are you willing to give even $0.10 of today's pay to help?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure. That would be fine."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Can you confirm your donation in a number amount with the $ sign, just to avoid confusion?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Is this okay?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ooops, it looks like it did not show up, can you try again? Thank you! It will really help the kids in need!"
+        },
+        {
+          "role": "persuadee",
+          "text": "$0.10-Can you see this?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes! Yes I can! That worked out. Have you heard about all of the storms/flooding in Hawaii?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. I have. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, then you will be interested to know that the STC website is already pledging to help these kids out! Have you ever been on their website?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No. I have not."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I went on today and really learned a lot. Would you be surprised to find their home base is in CT?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. I would."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I was as well! I figured they would be in a more prominent area! So, just to confirm today I can count on you for $0.10?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That would be fine."
+        }
+      ]
+    }
+  ]
+}

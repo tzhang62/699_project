@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180723-055038_776_live",
+  "persuadee": "user_284",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 2.6,
+        "conscientious": 4,
+        "neurotic": 3.4,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 4.5,
+        "loyalty": 4.666666667,
+        "authority": 5,
+        "purity": 4.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 1,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 2,
+        "stimulation": 3,
+        "hedonism": 1,
+        "achievement": 4,
+        "power": 1,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 35,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 12,
+      "religion": "Atheist",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey, hows it going"
+        },
+        {
+          "role": "persuadee",
+          "text": "can't complain, youreslf?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Im ok, just doing some work lol. So, do you want to donate any of your income to a Save the Children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yeah sure, why not"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome, how much do you want to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "is there an upper limit?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I dont think there is"
+        },
+        {
+          "role": "persuadee",
+          "text": "how much are you thinking of donating"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh I see, it says here that it will be deducted from your task payment. Wonder how that will work."
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't believe they can actually do that haha"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, same. I assume it will be deducted from any bonuses they decide to give."
+        },
+        {
+          "role": "persuadee",
+          "text": "hows $0.50 sound?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sounds good to me lol"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok, good deal, $0.50 it is."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Alright, awesome, guess that's it then?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think so, it said we need to get to 10 turns of the conversation each, this is my 8th lol"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ah, yeah I just counted mine as well. Well, unless, you want to donate more, I think we're pretty much done here."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm fine with staying at $0.50 as long as you are"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Im good with that as well. Thanks for your quick responses btw. A lot of the time, these things don't go very smoothly since you have to wait a while for a response."
+        },
+        {
+          "role": "persuadee",
+          "text": "ugh yeah, i've seen that, you sit there waiting forever for someone to type two words haha"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, true, it's terrible. Thanks for your help and have a good Turk day :D"
+        },
+        {
+          "role": "persuadee",
+          "text": "you too!!!!! :D"
+        }
+      ]
+    }
+  ]
+}

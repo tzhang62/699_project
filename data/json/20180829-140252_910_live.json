@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180829-140252_910_live",
+  "persuadee": "user_1644",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.8,
+        "agreeable": 2.4,
+        "conscientious": 2.8,
+        "neurotic": 4,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 2.8,
+        "fairness": 3,
+        "loyalty": 3,
+        "authority": 3,
+        "purity": 3,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 2,
+        "benevolence": 2,
+        "universalism": 2,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 2,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 44,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi how are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "hello.  I am good so far.  How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "not too bad here. i'm just messaging to see if you would like to donate to an important charity Save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Can you tell me about it?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure! Save the children is an international non-government agency that collects donations to help promote chidren's rights, and provides relief and support to helping children in need all around the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "sounds like a good program"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "absolutely. its a great organization. if you would like to donate today, you can give the charity anywhere from 0-2 dollars from your bonus payment for this task\\\\"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate 2 dollars"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "okay that sounds great. Thank you very much. do you have any further questions?"
+        },
+        {
+          "role": "persuadee",
+          "text": "none thank you"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "okay. it was great talking to you today and have a good night!"
+        },
+        {
+          "role": "persuadee",
+          "text": "how to finiah?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ok sorry i guess i have to talk a little bit further to be able to submit your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am just wondering how to finish the hit"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yeah absolutely. to finish the hit, i have to go back a absolutely. to finish the hit, i have to go back and forth 10 times. so where are you from?  "
+        },
+        {
+          "role": "persuadee",
+          "text": "virginia and you?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "minnesota. not too bad here but its a little chilly. have you donated to any causes like this before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no but it sounds like a good cause"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yeah absolutely it does! just bear with me and i should be able to end this chat thing shortly"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok.  sounds good"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ok the chat window is done. thanks again for your donation. have a wonderful day!"
+        }
+      ]
+    }
+  ]
+}

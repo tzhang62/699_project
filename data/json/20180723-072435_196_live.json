@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180723-072435_196_live",
+  "persuadee": "user_60",
+  "donation": 0.01,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 3.6,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 6,
+        "loyalty": 4,
+        "authority": 5.2,
+        "purity": 6,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 6,
+        "hedonism": 5,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey, how are you doing?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, i'm doing great! how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Doing ok here. Glad to hear your day is great. Do you have a moment to talk about children causes?"
+        },
+        {
+          "role": "persuadee",
+          "text": "sure! I would like to"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of the charity, Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no, but i would like to know more about it"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "that's great. Do you have any more information about it?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yea. Have you heard of children getting separated from their family at the US-Mexico border?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, it's so heartbreaking1"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children are helping to reunite them with their family."
+        },
+        {
+          "role": "persuadee",
+          "text": "that's really good to hear! I can't imagine not being able to see my son! "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Children shouldn't be separated from their families. It is very heartbreaking to hear, and I'm glad Save the Children stepped in."
+        },
+        {
+          "role": "persuadee",
+          "text": "So what exactly do they do to help these kids to reunite with their parents?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They identify the parents who were deported back to their countries of origin, while their children remain separated and detained in the U.S. As these parents are identified, they work to help them locate and safely reunite with their children, and from there, support them in getting access to essential services they need to re-establish themselves."
+        },
+        {
+          "role": "persuadee",
+          "text": "awesome! I'm so gonna support it! Children should be with their parents!!"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you like to help and donate to them? Your donation will be directly deducted from your task payment. You can choose any amount from $0.50 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I can't donate less than 0.50?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure. What amount would you feel comfortable donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i'm not sure. I'm in a tough financial situation right now so i really need money but i would like to donate."
+        }
+      ]
+    }
+  ]
+}

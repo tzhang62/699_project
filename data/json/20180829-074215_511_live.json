@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180829-074215_511_live",
+  "persuadee": "user_1021",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 2,
+        "conscientious": 1.4,
+        "neurotic": 1,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5.5,
+        "loyalty": 3,
+        "authority": 1,
+        "purity": 2,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 4,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 1,
+        "power": 1,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. Would you be willing to donate a portion of your hit earnings to help?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I am sorry, but I think I'd rather keep the money I make"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Any small donation is essential to help ensuring children's rights to health, education, safety. Even a quarter would help."
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't know anything about this charity.  I don't even know if it is a real charity.  Seems like something someone made up for this HIT. "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " URL ( \"The research team will collect all donations and send it to Save the Children.\")"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok that looks real to me lol.  Still not sure I want to donate to it though.  It is hard to earn money on mTurk and I don't want to give any of it away.  "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well take a look at the website, I know money is hard to come by on Mturk. "
+        },
+        {
+          "role": "persuadee",
+          "text": "The website does have a strong appeal, I will give it that.  I am already 20 minutes into this HIT though and earning less than 2 dollars for that time would be a waste for me.  So, I am not going to donate.  "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well that is your decision, but a couple of quarters could make a big difference to a child. What if you were in the same situation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand the point but I'd rather donate locally"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You could think of donating even a quarter as a good bit of karma."
+        },
+        {
+          "role": "persuadee",
+          "text": "I guess but I need every penny I make on mTurk. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well you can be part of the solution and help these children, but if you need to small amount I will not hold it against you."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am going to keep the money.  Sorry.  I wouldn't expect anyone working on mTurk to give away these hard earned pennies.  If they are looking for people to be a part of the solution they should find people with money to burn"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You should feel lucky to have what you have, I am sure you are very well of compared to those children who have nothing. There is nothing that might change your mind?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I may say yes just to reach the end of this HIT lol.  50 minutes for 2 bucks...sheesh"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would like to get this wrapped up also, I just want you to know that your donation will really go to the charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sorry, but I have no reason to believe that so I am not going to donate"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)?   \"The research team will collect all donations and send it to Save the Children.\" Any amount would be great and we can wrap this up. Thank you for your time."
+        },
+        {
+          "role": "persuadee",
+          "text": "I choose to donate 0"
+        }
+      ]
+    }
+  ]
+}

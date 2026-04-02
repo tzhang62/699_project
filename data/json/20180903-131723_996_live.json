@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-131723_996_live",
+  "persuadee": "user_281",
+  "donation": 0.3,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4,
+        "conscientious": 4,
+        "neurotic": 2.8,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 4.25,
+        "loyalty": 3.333333333,
+        "authority": 4.6,
+        "purity": 3.333333333,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 3,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 64,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello. How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi. I'm doing well on this holiday."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm very glad to hear that. Can I ask if you are someone who is interested in charitable organizations?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Most likely. I have given to different local organizations regularly."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is very good to hear and I thank you for helping others. Have you ever donated to the organization Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've heard of them, maybe from television commercials. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you know much about what they do?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not really. Can you tell me more?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would be happy to. Save the Children works nationally and internationally to help children. They promote children's rights, provide relief, and support children in developing countries. "
+        },
+        {
+          "role": "persuadee",
+          "text": "So Save the Children does help children in the United States as well as around the world? "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is correct. And people can be sure that their money is being well spent when they donate because 86% of all expenditures go to program services.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, ok. That's good to know since there are way too many charities that don't. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, unfortunately some charities use more than the should to pay high salaries for CEO's. Please also be aware that Save the Children even does work in countries like war torn Syria where 1,000 children were injured or killed in the first 2 months of 2018 alone. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I'm interested but how would I donate from here?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can go to their website directly anytime. You can also donate now if you would like. How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I will donate 20 cents today. After I think about it, I may donate more."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I and the organization very much appreciate it. The funds will be put to good use. They do a lot of good work here and in developing countries where needs are extreme. "
+        },
+        {
+          "role": "persuadee",
+          "text": "So do I just wait and see if my donation is automatically taken?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You will be asked shortly how much you would like to donate. And if you would ever like to donate in the future, please visit the website. Thank you again for your contribution. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Alright. Thanks for the information."
+        }
+      ]
+    }
+  ]
+}

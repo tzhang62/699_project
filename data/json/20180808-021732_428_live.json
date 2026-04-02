@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180808-021732_428_live",
+  "persuadee": "user_2",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3,
+        "conscientious": 3,
+        "neurotic": 2.6,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.2,
+        "fairness": 3.5,
+        "loyalty": 3.333333333,
+        "authority": 4,
+        "purity": 4.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "hello how are oyu"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have a special, special request for a special person like you."
+        },
+        {
+          "role": "persuadee",
+          "text": "ok great i have one for you also. i'm sure you love children, right?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely, and I'm sure you do too."
+        },
+        {
+          "role": "persuadee",
+          "text": "of course or i wouldnt be online! so have you ever considered donating to a charity for kids"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I was thinking the same thing, actually. Have you heard of the group named Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh yes, I have heard that they do very important work! "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's so sad that so many children are dying in developing countries and war zones. It makes me furious."
+        },
+        {
+          "role": "persuadee",
+          "text": "Me too, if only we could help!"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I head of one child who was in the middle of a war-torn city in Syria, who was cut off from food and water, and died."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is very sad. I would like to donate money to a charity to help this cause"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's very, very nice of you! As we need to maximize help I would recommend you donate a maximum amount."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think we should donate at least 17 dollars but less than 19 dollars"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So you think that you want donate around 18? That sounds like a generous donation, of course you could do more."
+        },
+        {
+          "role": "persuadee",
+          "text": "I could maybe do less as well? How about 15?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, less is okay, but to help the maximum amount of kids then a maximum amount would be good. I would say 20 dollars. If you can stomach more then go for it!"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds good. I agree to 20"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That sounds good. This will help many kids! A few bucks goes a long way in these places."
+        },
+        {
+          "role": "persuadee",
+          "text": "hopefully many more people help out so that they can get food and medicine"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180824-122144_159_live",
+  "persuadee": "user_1717",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3,
+        "conscientious": 3,
+        "neurotic": 3,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 3.5,
+        "loyalty": 3.333333333,
+        "authority": 3.4,
+        "purity": 3.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 22,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Did you see what we're supposed to be talking about?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I'm just told to have a conversation with you about a children's charity."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes I just saw that, sorry. So I think we should both donate if given the option. Children are our future, and there are way too many out there that will never have a chance at a future because they're starving right now, or in unsafe environments. The impact of any money given will be much greater for the kids, than if we were to keep it ourselves."
+        },
+        {
+          "role": "persuadee",
+          "text": "I see and I agree with you. I've recently traveled to Cambodia and felt the urgency to help the children who are suffering from poverty."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh yeah then you know firsthand how sad it is! Have you ever heard of Save the Children? It's an international organization that promotes children's rights, and works in developing countries like Cambodia to helpsupport the children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "No I have not. Can you tell me more about this organization?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah absolutely! It's not a government organization, so in my opinion the funds are better spent than being wasted in the typical bureaucratic red tape and wasteful expenditures. This means that it's reliant on donations from the public though! They also provide relief for extremely vulnerable children. In addition to money and food relief that they provide, they also offer access to health and education that they otherwise would not. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I see. What is your role with this charity?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh none, just a supporter. I'm a single mother, so any Good organizations hit close to home. Do you think this sounds like an organization you'd support?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh I see. If I were to donate, how would I pay?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well actually you could donate without actually having to pay! Mturk is giving us a bonus, and we can choose to donate part of it right through Mturk! I think this is awesome, because too many organizations just care about getting the results that they're looking for (research). But at least this one is also doing some social good as well! Do you think you'd donate just $1 if it was given through Mturk like I mentioned?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's really awesome! Yeah $1 sounds good to me but I don't know if this amount would be impactful as you mentioned a few conversations ago."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's not true, every penny counts! And in other countries, money can go a lot farther. Just because of your $1, there's now a child that won't have to go without food today or tomorrow :) You should feel good about your contribution!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You're right! I guess I need to start donating more often too. And yes, I'll donate my $1."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you! I can relate though, I often feel like I'm not doing enough. But that's because there's always more that can be done! But as long as we help when we can, and stay aware of more opportunities to help, them we're doing our part at least!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes let's all start helping out the people that are suffering from poverty. Thank you for your kind and informative words"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree. You're welcome, and thank you as well!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you. Good luck with your charity!"
+        }
+      ]
+    }
+  ]
+}

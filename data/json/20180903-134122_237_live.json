@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-134122_237_live",
+  "persuadee": "user_91",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 5,
+        "conscientious": 4.4,
+        "neurotic": 2.2,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 3.25,
+        "loyalty": 4,
+        "authority": 5.6,
+        "purity": 6,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 5,
+        "universalism": 2,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 9,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Donate to Save the Children, please. Think about those poor kids."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well tell me a little bit more about the charity."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's really all in the name. You have a moral responsibility."
+        },
+        {
+          "role": "persuadee",
+          "text": "A lot of charities are just a name and they don't do what they promise. How do I know my money will go where it supposed to?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They're a world-famous trustworthy charity. If they were fraudulent or misallocating funds, surely there'd have been a scandal."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. So why do they deserve my money as opposed to other charities like St Judes or the Red Cross>"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of course you can donate to other charities. It's not necessarily a zero-sum game. I can tell you, however, that Save the Children is, in a way, more immediate in helping people (as opposed to fighting disease like St Jude's) and delivers services similar to the Red Cross, but directed toward children. So, please: think of the children!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they help kids in the US? I like to help people that are close to home."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Their assistance is directed toward children in developing countries, where, unlike most of the US, children are totally deprived of opportunity and basic services. Though you, being the generous person you are, like helping those at home, is there a reason not to help children abroad?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't mind helping those abroad. But there are a lot kids here in the US who deal with poverty.  So it's not that I don't care about the children elsewhere, just want to help those at home first."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So we'll agree then: you can do both!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well how do i make a donation to them?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can refer to Save the Children's website to gather more information if you like to: http:// URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "well if you aren't going to help me out with information and make it easy on me by helping with info, i'm not sure if you really care"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of course I care. Let me get that information for you now..."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks I would appreciate your help. People are more likely to donate when they are comfortable and feel like it is good organization."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "On the Save the Children Website, there\\'s a \"Donate Now!\" button, as well as large swaths of information regarding their activity, that is, how they use the money!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok thank you. Yes I believe I will donate. I do think it is a good cause."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you. You're helping a lot of good kids who really, really need it."
+        },
+        {
+          "role": "persuadee",
+          "text": "You are welcome.  Even though I can't donate much, at least it will do some good."
+        }
+      ]
+    }
+  ]
+}

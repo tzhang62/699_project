@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180828-190347_623_live",
+  "persuadee": "user_797",
+  "donation": 1.25,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4.2,
+        "conscientious": 4.4,
+        "neurotic": 2.4,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 5.25,
+        "loyalty": 5.333333333,
+        "authority": 5.2,
+        "purity": 5.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 2,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 22,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello. How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm doing good, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing great, thanks. So are you aware of the charity Save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not, what is that all about?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the children is a well established charity. It helps children around the world who are in need. For example, it helps children in Syria. In the first 2 months of this year, 1000 children were killed because of violence. So the charity helps address issues like that."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh that sounds interesting, is there any way to know if they're a legitimate charity that really help people for real?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure. You can go to  URL and read all about it. But I can tell you that they have an A rating from American Institute of Philanthropy and are one of the largest 50 charities, as ranked by Forbes."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh cool well that's good to know, that sounds trust worthy. I think donating sounds like a good idea. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree. It's an amazing cause. Do you have children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I have three sons and I can't imagine them having to deal with the issues that some kids around the world deal with. Do you have any?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have a daughter who is 10. I can't imagine it either. It's so sad to see some of the things on the news that are happening. I'm sure you've seen some of it recently as well."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh yeah, I do l look into that news a lot and it's tough to witness. I try to donate when I can but it is tough to find a reliable charity."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is tough. You want to find one that is well established. Save the children has been around for almost 100 years actually. So it's helped a lot of kids so far"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well that sounds good I want to read more about it later but it seems reliable enough to donate for this HIT, at least. I think I'll probably donate $1 or $1.25 "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That would be great. Any amount that you can give will really help a child out there who needs it. In this task, the research team will collect all the donations and send them directly to Save the children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "So is this how we reach a donation agreement?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I believe so. So you said you're looking to donate around 1.25 to Save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah I think I will probably donate that much. I want to donate a lot but still make this HIT a decent pay. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's understandable. Well if 1.25 works for you, that amount will be deducted and sent to Save the children. So that sounds good?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes that sounds good to me. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay. 1.25 it is. They'll appreciate the donation. Have a wonderful night"
+        }
+      ]
+    }
+  ]
+}

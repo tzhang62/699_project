@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-195304_313_live",
+  "persuadee": "user_498",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 3,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5.75,
+        "loyalty": 4.333333333,
+        "authority": 4.4,
+        "purity": 2,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 4,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 60,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "HI THERE!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Very well. I understand you have funds that can be donated to our children's charity"
+        },
+        {
+          "role": "persuadee",
+          "text": "my my! I might just have some funds. What do  you think is a good donation?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "well, i wouldn't want to put a number on it, i'd rather encourage you to be as generous as you can"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. Am I correct that we must each \"speak\" 10 times to get paid by MT?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i do believe that is correct. would you like to know more about our charity and who we serve?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure. I have been thinking about what I can donate. Tell me more."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We serve children here in the US and internationally."
+        },
+        {
+          "role": "persuadee",
+          "text": "How do you serve them and how much of my donation will actually go to the childrens care"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We provide healthcare, education, and vocational services to children to provide an life full of opportunity and happiness. We pride ourselves in the fact that 89 cents of every dollar is spent DIRECTLY on these services. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow. That is impressive. I was given $2. I am willing to donate 35 cents to your charity'"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "With just $1, we can provide food and clean water to a child for half a year."
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand. However I am sure i am not the only person donating to  your charity. My 35 cents with other peoples donations will add up"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There are children all over the globe that need the kindness and generosity of strangers. Without greater overall support, these children may never get the chance to grow up and change the world. We take so many of our day to day things for granted, these children have little to nothing. Please, can you spare no more?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I just don't see why my donation is not enough! I feel that the small contribution of many will add up to a very generous amount. I will go up to 40 cents and not one penny more. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We need your help. Please join our cause in donating $1, one measly dollar, to our cause, it could mean the difference between life and death for a child."
+        },
+        {
+          "role": "persuadee",
+          "text": "I feel cornered and annoyed! I am sure there are other charities that would be glad to get my 35 cents. Now are you willing to accept the 40 cents or should I just find another charity?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We're happy to accept any and all donations!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You sound way more gracious that before. I will be happy to donate my 40 cents to your chairity"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "dialogue_id": "20180831-222729_66_live",
+  "persuadee": "user_1487",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3,
+        "conscientious": 3,
+        "neurotic": 2.6,
+        "open": 2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 4.5,
+        "loyalty": 4.333333333,
+        "authority": 4.2,
+        "purity": 4,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 3,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 2,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, Have you ever donated to a charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "A few times, yes. "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ow was your experience?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It was ok. I didn't really think much of it. Most of the time its just a dollar or two."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you donate all te time?h"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not so much."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have yu heard of \\\\Save the children? It is pretty well known around the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think so."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What do you think that they do?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Give money to child. Support efforts in war torn countries. Healthcare. All that stuff."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "eah, pretty much and it gives you the good feels kowing that you have helped to change a childs life"
+        },
+        {
+          "role": "persuadee",
+          "text": "You could say that."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I plan to make a sizeable donation today as a mattter of fact and wondering if you would like to join me so that the doatiowould go eve further than if just one person doates?nn nn"
+        },
+        {
+          "role": "persuadee",
+          "text": "Maybe. I am not sure yet."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What concerns do you have about the charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Where the money goes. Lots of charities have massive ''administration'' cost."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, i don't have all of the exact details but i can honestly tell you that it will be sent directly to the charity so that they can dispurse it accordingly."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hm. I see."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Plus, just like all other charities it takes a lot of faith to send money and Save the Children is the type that relys on faith since they have been around for many years. This experience is what makes me continue to donate to them. So would you like to donate? If you would, how much would you like to donate with me?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, that depends what you are going to donate."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I plan to donate 50 cents"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds like a plan."
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Nice So we will each donate 50 cents, right?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes 50 cents"
+        }
+      ]
+    },
+    {
+      "turn": 12,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great!@ Thanks so much and God bless you!"
+        }
+      ]
+    }
+  ]
+}

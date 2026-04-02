@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-190151_488_live",
+  "persuadee": "user_1955",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4.8,
+        "conscientious": 4.2,
+        "neurotic": 3.8,
+        "open": 4.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.75,
+        "loyalty": 4.666666667,
+        "authority": 4.6,
+        "purity": 3.666666667,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 4,
+        "self_direction": 2,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 1,
+        "power": 2,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 10,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! How are you tonight?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm doing very well. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am good thank you.  Have you heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I have! Is it a charity that you are interested in?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Children are our future and I believe in charities helping children.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "So do I. Do you regularly donate your time or money to Save the Children?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do donate to Save the children a lot.  Do you make donations?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I haven't yet, but I am thinking about doing so in the future. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Check out  URL   It is a great site and you can also make donations on their website."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks for the information. What are your donations used for?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The donations I make go for what ever childrens funding needed.  Would you care to donate at the end of the task?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure. would be happy to donate."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thats great! Thank you. How much will you be donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I will donate about 20 dollars."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your an awesome individual. The world needs more people like  yourself.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank  you! You are pretty awesome yourself!"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you do any volunteering?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. Every now and then I volunteer within my community."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thats fantastic.  I take in children in need who would otherwise do without.  Right now I have 3 extra kids."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is amazing! You are really helping our country's children."
+        }
+      ]
+    }
+  ]
+}

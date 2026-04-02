@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180808-032545_201_live",
+  "persuadee": "user_1027",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.6,
+        "agreeable": 1.4,
+        "conscientious": 5,
+        "neurotic": 4,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 4.75,
+        "loyalty": 2.666666667,
+        "authority": 4.8,
+        "purity": 3.666666667,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 2,
+        "benevolence": 3,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 6,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "HI GOOD MORNING"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good morning. How are you today?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "FINE,SAVE THE CHILDREN , HOW DO YOU THINK ABOUT THE DONATION THE SAVE THE CHILD."
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't usually donate to charities. Is that something that you personally do?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "NO BUT, ITS A INTERNATIONAL NON-GOVERNMENTAL ORGANIZATION TO THE CHILD "
+        },
+        {
+          "role": "persuadee",
+          "text": "I like the fact that it's an international organization. What kinds of things do children's charities do?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "SAVE THE CHILDREN , FOR YOUR CLARIFICATION YOU GO AND CHECK THE  URL WEBSITE.ITS VERY HELPFUL TO THE ORGANIZATION. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I took a look at the website. So it looks like the money goes toward health and education? Things like that?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YES, SO HOW MUCH DO YOU LIKE TO DONATE TO THE CHARITY NOW?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm still not sure. I worry that my money won't actually go to the children, that it'll just be paying for someone's job at the charity."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YOU CAN TRUST OUR  ORGANIZATION, YOU DONATE THE CHILDREN IS VERY HELPFUL TO THEY OF EDUCATION , HEALTH AND SAFETY. ETC.,"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know how much of the donation goes to the children? I heard that, with some organizations, only 10% of the money goes to the recipient!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "NO, WE CAN PUT 100% TO THE CHILDREN USE ONLY, SO YOU CAN TRUST OUR ORGANIZATION."
+        },
+        {
+          "role": "persuadee",
+          "text": "That makes me feel much better. Does your organization provide receipts, for tax purposes?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "NO TAX AND HOW MUCH DO YOU LIKE TO DONATE TO THE CHARITY NOW?"
+        },
+        {
+          "role": "persuadee",
+          "text": "How does a person go about making a donation? On the website?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " URL YOU GO AND DONATE TO THE WEBSITE."
+        },
+        {
+          "role": "persuadee",
+          "text": "What kind of payments do you take? Do you take credit cards?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YES SURE, "
+        },
+        {
+          "role": "persuadee",
+          "text": "I think that you convinced me. I'll definitely go and make a donation today."
+        }
+      ]
+    }
+  ]
+}

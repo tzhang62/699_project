@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-092132_700_live",
+  "persuadee": "user_1581",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.8,
+        "agreeable": 1,
+        "conscientious": 3.8,
+        "neurotic": 1,
+        "open": 2.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 1,
+        "fairness": 2.25,
+        "loyalty": 2.333333333,
+        "authority": 1.2,
+        "purity": 1,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 1,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 2,
+        "hedonism": 6,
+        "achievement": 5,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 20,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 11,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you believe we should protect our children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "well that's a loaded question"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes it is, aren't they important to the future of our society?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, but there\\'s a difference between protecting and mindlessly going along with anything because \"think of the children\"."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's absolutely true, but I think donating to a respectable organization with a proven track record shows that you're not only mindlessly going along"
+        },
+        {
+          "role": "persuadee",
+          "text": "What organization did you have in mind?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children has a good reputation, and they provide support for children in terrible situations like war zones"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've never heard of them before"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can look at  URL to learn more about them - they make sure kids have equal rights to health, education, and basic human safety"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't know. It's hard to tell what's a scam and what isn't these days and it's pretty easy to make a fake website. :/"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's true, but on the bottom of the page you can view links to all of the organizations they're accredited by"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh that's a good point, I didn't notice that. I don't think they would let just anyone use their names."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Right and you can view the reports about this charity on their sites too; it's a good one. Would you be willing to donate part of your $2 task payment to help support the children who need it most?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No. I'm here to make money, not give it away. $0."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not even $1? That's half of what you're earning, less than you'll pay for coffee tomorrow, and it will buy a meal for a poor child who otherwise may not eat all day."
+        },
+        {
+          "role": "persuadee",
+          "text": "I actually don't drink coffee and I don't care about a poor child who I'll never meet."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You don't care that in Syria, in the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not really. I mean, I don't like it, but I don't care enough to incur any costs to myself to change it."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If we let that happen in other places of the world, it might end up here next. You won't donate even $.20 to help?"
+        },
+        {
+          "role": "persuadee",
+          "text": "whether or not I donate has no impact on the conditions in america. I stick by my original stance of $0."
+        }
+      ]
+    }
+  ]
+}

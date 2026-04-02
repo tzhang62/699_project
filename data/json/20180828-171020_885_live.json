@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180828-171020_885_live",
+  "persuadee": "user_1135",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 4.8,
+        "conscientious": 3,
+        "neurotic": 3,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 5,
+        "loyalty": 1.333333333,
+        "authority": 2.4,
+        "purity": 1,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 1,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are you? Where are you from?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm good. I'm in Florida. what about you? "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm up in Seattle. I injured myself, so I have some time off from work and I'm giving MTurk a try, what about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have family in Washington. I've always wanted to visit the west coast. I've been turking a few years actually. I've decided to go back to college now that my kids are in school and it lets me work around my schedule "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You should. It's great up here when it's not wild fire season and the smoke blankets everything. How old are you kids?"
+        },
+        {
+          "role": "persuadee",
+          "text": "They are out on Whidbey Island. The photos on facebook look beautiful. They are 9 and 5. Do you have any kids? "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "My girlfriend and I went up there for a date weekend one time. Very nice little community. We don't have any kids, but she wants some. Right now I just do charity to help support families in need. I recently climbed a peak out here called Mount Olympus and raised $600 to go to the childrens hospital."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is really awesome. I definitely should volunteer more "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of Save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no I haven't. what is that for"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They're a world wide organization that helps childrens and families in need -  URL -- They help ensure childrens right to health, education, safety etc."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a very worthwhile charity."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, the cool thing about them is they partner with MTurk, so you can donate some or all of your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I've seen a lot of HITs that work with charities. It is great to give people the easy option "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, I don't mind donating a few cents or small percentage. I mean I'm sitting comfy at home. Even though I'm not working and I owe medical bills for my injury, there's still a ton of people out there, especially children that need help and can't get it. I'm going to donate some for this one. Do you want to as well?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I usually don't because since I have become a single mom it's been hard to make ends meet and I feel slightly guilty making donations while I am getting assistance myself"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's rough. I totally feel you there. I'm on short-term disability and receiving money from the union, insurance, and people from the jobsite. The way I look at it is I am not donating that assistance, I'm donating my time. If I earn a buck for a turk for a minute, and I donate a few cents, then I'm not using the money people gave me, just my free time."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is a good way to look at it. I struggle to view it as my free time lol. It's my only income right now while in school. Living off loans and assistance except the rare occassion i get child support. how much are you donating?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, I've done the unemployment worker retraining thing while in school, and I've got no income right now since I work construction. I recently went out to see a movie with a friend and bought a book on sale and felt guilty that people at the job donated their money to help pay my bills, but I'm not abusing it. This turk is what, 2 bucks? I'll probably do a quarter or something. It's an easy turk to pass time and I still get something out of it."
+        },
+        {
+          "role": "persuadee",
+          "text": "sounds like a fair enough donation. i'll do the same"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I might do abit more. How much do you want to donate? It'll be directly deducted from your task and can do 0 - $2."
+        }
+      ]
+    }
+  ]
+}

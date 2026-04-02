@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-231226_976_live",
+  "persuadee": "user_2191",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 1.8,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 6,
+        "authority": 6,
+        "purity": 6,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 25,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " Hi, my name is Robert."
+        },
+        {
+          "role": "persuadee",
+          "text": "hi, my name is danh"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " I will like a few minutes of your time to tell you about \" Save The Children Foundation\"."
+        },
+        {
+          "role": "persuadee",
+          "text": "ok please do"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it's important for us to be more aware of the difficulty children are facing every single day in term of parental support, and lack of love."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, you are right, save the children is what you are saying also Your donation will make a tangible impact for the world such as help ensuring children's rights to health, education and safety."
+        },
+        {
+          "role": "persuadee",
+          "text": "what are you suggesting?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am asking for a small donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "right now I just started this online job and this is my first conversation to make money. can I take a raincheck ?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If you can a donation of .01 to $2.00 will be great, but first bear with me a little longer."
+        },
+        {
+          "role": "persuadee",
+          "text": "can you speed up the conversation?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can donate to an individual child or a group of children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Can you be more specific?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If you can donate 5 cents that will be great."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm willing to donate 5 cents."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation will be directly deducted from your task payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. I'm authorizing you to deduct 5 cents from my task payment."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you very much."
+        },
+        {
+          "role": "persuadee",
+          "text": "is there anything else I can do for you?"
+        }
+      ]
+    }
+  ]
+}

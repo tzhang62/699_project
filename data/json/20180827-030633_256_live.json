@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-030633_256_live",
+  "persuadee": "user_2187",
+  "donation": 10.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 3.6,
+        "conscientious": 3.2,
+        "neurotic": 3.4,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 4.5,
+        "loyalty": 4.666666667,
+        "authority": 4.8,
+        "purity": 5.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello how are you"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi i am fine.."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what do you know about the non-for-profit organization save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "they really doing a great job.."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " they are real missionaries and humans, provide help to help many children around the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "absolutely i will support them.  "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "tell about your life"
+        },
+        {
+          "role": "persuadee",
+          "text": "my life is going good."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " I'm glad for you, you are giving financial help"
+        },
+        {
+          "role": "persuadee",
+          "text": "its my pleasure"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i donate every Christmas "
+        },
+        {
+          "role": "persuadee",
+          "text": "i donate every six months"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "very very good "
+        },
+        {
+          "role": "persuadee",
+          "text": "you also done a great job"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " the happiness of others is a special sadisfaxion"
+        },
+        {
+          "role": "persuadee",
+          "text": "we can see our happiness on other faces while helping for them"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes is the most beautiful life "
+        },
+        {
+          "role": "persuadee",
+          "text": "yes it is."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you for this conversation"
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you very much"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-052222_969_live",
+  "persuadee": "user_1814",
+  "donation": 0.3,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4.6,
+        "conscientious": 4.6,
+        "neurotic": 3.4,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 6,
+        "loyalty": 3.333333333,
+        "authority": 3,
+        "purity": 1.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing great, I hope all is well. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks.  We're here to talk about a children's charity, is that right?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "T hat is correct, I hope you are interested in donating today. How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "What is the charity?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children, it is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "I've heard of them.  It's a good charity."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is I have personally been involved with this charity after finding out that millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone 1,000 children were reportedly killed or injured in intensifying violence"
+        },
+        {
+          "role": "persuadee",
+          "text": "The violence in Syria is one of the saddest things happening in the world today, as far as I know.  I heard a really heartbreaking interview with a Syrian child who lost his dad on NPR the other day."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "My husband had family in syria when the attacks where happening and I can tell you that not being able to do anything was the worst feeling in the world, but knowing that charities like save the children exist was a relief  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm really sorry.  Does Save the Children help find a place for refugees?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes Save the Children does in fact help find places for refugees, if you would like more info you can visit  URL s/what-we-do/emergency-response/refugee-children-crisis  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks.  I don't have a lot of money, but I'll ask my family and friends to donate to them for my birthday.  For today I would like to donate $.30"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you for your donation. Have a blessed day "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks, you too.  I hope you're able to raise a lot of donations."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "As long as there are good people like you in the world I am sure we will be able to raise enough "
+        },
+        {
+          "role": "persuadee",
+          "text": "Is there anything else you can think of that we could do?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "besides donate and visit  URL for more information "
+        },
+        {
+          "role": "persuadee",
+          "text": "I will.  Good luck to you"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180824-015542_821_live",
+  "persuadee": "user_649",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.8,
+        "agreeable": 4.6,
+        "conscientious": 4.2,
+        "neurotic": 2.2,
+        "open": 4.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 4.75,
+        "loyalty": 4.333333333,
+        "authority": 4.6,
+        "purity": 3.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 6,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 6,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i'm ready to continue"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello we will be discussing a children's charity today"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i'm ready "
+        },
+        {
+          "role": "persuadee",
+          "text": "we need to come up with an amount that we agree upon "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i come up with an amount 500"
+        },
+        {
+          "role": "persuadee",
+          "text": "thats a good amount but we could also do 250"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok i'll definitely do 250"
+        },
+        {
+          "role": "persuadee",
+          "text": "do you think that is too low"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes,we need to save many childrens "
+        },
+        {
+          "role": "persuadee",
+          "text": "i think 1000 is too much, you?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i'm also think so. But 1000 is much helpful for childrens"
+        },
+        {
+          "role": "persuadee",
+          "text": "i agree i want to help the kids also, between 500 and 250 which one do you like"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i agree with 500"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok 500 sounds good that should help the children, how many do u think that will help"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "maximum number that will help"
+        },
+        {
+          "role": "persuadee",
+          "text": "i am hoping for at least 10 or so, any other number you are thinking about "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i think about with 15"
+        },
+        {
+          "role": "persuadee",
+          "text": "so 500 is the agreed upon amount"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i agree with that"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am good with that number also"
+        }
+      ]
+    }
+  ]
+}

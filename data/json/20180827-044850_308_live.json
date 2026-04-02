@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-044850_308_live",
+  "persuadee": "user_858",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4,
+        "conscientious": 4,
+        "neurotic": 2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.4,
+        "fairness": 3.5,
+        "loyalty": 3.666666667,
+        "authority": 3.4,
+        "purity": 3,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 3,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am good, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm great, have you heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "A little bit"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are a children's charity, they do a lot for kids."
+        },
+        {
+          "role": "persuadee",
+          "text": "I do believe in helping the children"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Me too, I've been donating to them regularly over the past few years."
+        },
+        {
+          "role": "persuadee",
+          "text": "Same, I try to give what I can, but it's hard when you are broke"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Agreed, we make extra money here for a reason!"
+        },
+        {
+          "role": "persuadee",
+          "text": "exactly! I feel selfish when I can't donate, but the small stuff adds up"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm glad you and I think the same. One cent definetely helps them out."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah that is true"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, I plan on donating one cent today. Are you planning to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I could do at least 1 cent "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Perfect! We could match each other then."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'd rather volunteer if I could"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand that, if we could volunteer through this interface instead I probably would as well."
+        },
+        {
+          "role": "persuadee",
+          "text": "Same, I also like to donate used good too. OLd clothes and stuff"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I try to do that as well, there's a Goodwill near me that I donate to."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, i definitely want to help the kids"
+        }
+      ]
+    }
+  ]
+}

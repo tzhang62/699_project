@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180808-042339_620_live",
+  "persuadee": "user_2",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3,
+        "conscientious": 3,
+        "neurotic": 2.6,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.2,
+        "fairness": 3.5,
+        "loyalty": 3.333333333,
+        "authority": 4,
+        "purity": 4.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "save the children is a non profit organization helping children around the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "wow that is neat"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "for just a small amount you can help a child starving in Africa, and other children who are homeless"
+        },
+        {
+          "role": "persuadee",
+          "text": "that sounds expensive"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "just a few dollars, while lyou can donate as much as you like, every little bit means a better life for these children"
+        },
+        {
+          "role": "persuadee",
+          "text": "how much do you give"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "2=3 dollars a month"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok how ill give that much"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You will be helping to feed hundreds of chldren for just pennies on the dollar"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok great im in"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how much would you like to donat to the charity now?"
+        },
+        {
+          "role": "persuadee",
+          "text": "about thousand dollars at least"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "as your donation will be directly deducted from you task payment, I would ask that you keep the amount confined to that amount"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok ill give that"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "and how much of that would you like to donate to the charity right now"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh at least a thousand"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "well if your making that much off one hit on mechanical turk, I need to switch professions"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, in fact ill most likely give ten thousand"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation would make a real impact on many children, who have no acess to medical care, clothing, or education"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh thats good"
+        }
+      ]
+    }
+  ]
+}

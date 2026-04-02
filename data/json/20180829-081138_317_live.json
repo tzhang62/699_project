@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180829-081138_317_live",
+  "persuadee": "user_36",
+  "donation": 0.02,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.4,
+        "conscientious": 4.8,
+        "neurotic": 4,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 5,
+        "loyalty": 3.666666667,
+        "authority": 5,
+        "purity": 3.666666667,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 1,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 3,
+        "power": 2,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 51,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi I'm wondering if you might possibly be willing to donate some of your earnings to a charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I really don't want to do that. I sort of didn't come here to perform charity. "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's a great charity though. It's for Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh...I know that charity. Seriously, is it for Save the Children?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes it's for Save the Children. You don't even have to donate all of your earnings. You could if you choose donate part of your earnings. It's up to you."
+        },
+        {
+          "role": "persuadee",
+          "text": "Killing me here.  Okay, but I'm really not in the sharing mood right now. Okay. I will donate 35 cents."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know you didn't want to donate but doesn't it make you feel good at the same time. Thank you."
+        },
+        {
+          "role": "persuadee",
+          "text": "No, actually it makes me feel like I gave in when I didn't want to."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't want you to feel like you're having to make a donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think that is how most people feel about giving to charity, lol."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a great cause and even the most minimal amount can help a lot!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I know but sometimes you wonder you know. My daughter \"adopted\" a child from one of those programs and the kid had video games. My daughter didn\\'t even have video games at the time. We were like: what?!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This charity is not like that at all."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, there is the 35 cents."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "And how much would you personally miss that 35 cents."
+        },
+        {
+          "role": "persuadee",
+          "text": "Two dollars is a very small amount to begin with. Take 35 cents out of that and proportionally you miss it a lot. I did consider a nickel you know."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well I think you made the right choice in saying you'd donate the 35 cents. I know sometimes its hard to part with money. Trust me I've been there myself many times."
+        },
+        {
+          "role": "persuadee",
+          "text": "How much did you give? Just curious..."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm donating all of it. Thank you though for donating what you did."
+        },
+        {
+          "role": "persuadee",
+          "text": "I wouldn't have done that, ever.  No need to thank me; ultimately my choice."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is true. You take care."
+        }
+      ]
+    }
+  ]
+}

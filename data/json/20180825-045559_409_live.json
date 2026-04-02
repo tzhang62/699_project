@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-045559_409_live",
+  "persuadee": "user_1007",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4,
+        "conscientious": 4,
+        "neurotic": 2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4.5,
+        "loyalty": 4.333333333,
+        "authority": 4.6,
+        "purity": 4.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 40,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you consider yourself a giving person?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I think that would be accurate."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you like Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I do."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How would you feel about donating your payment for this survey to a charity that saves children, aptly named \"save the children\"?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would consider it."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "awesome, since it is not a huge payment, low risk, great social reward :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would need to know more about the charity first."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "How many children do they help annually?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Let me get you that information! I also have a link to their website here for your convenience:  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll check out that website later."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome, though sadly they don't have ready information on how many children they help annually, the organization is transparent about where their funding goes, and they do allocate a majority of their funds (9 out of 10 dollars) to their needs programs. If you are a US citizen, Save the Children also has US initatives including emergency funds, advocacy programs, and education, among others"
+        },
+        {
+          "role": "persuadee",
+          "text": "They sound like they are a legitimate organization."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes! After our conversation, I will be donating as well, as their initiatives align with my own beliefs as well :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't think I'm quite ready to decide yet though."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What would help you decide? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Just need to investigate them a little more."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "dialogue_id": "20180901-121932_143_live",
+  "persuadee": "user_515",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.6,
+        "conscientious": 4.8,
+        "neurotic": 1.2,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5.5,
+        "loyalty": 4,
+        "authority": 5,
+        "purity": 4.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 5,
+        "benevolence": 4,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 3,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello. How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am good. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am fantastic. Thank you for asking. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm glad. Are you from the States?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am. Actually a teacher in the states. What about you what do you do for a living?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I work in Car sales"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh yea? Does that make a great impact on the peoples lives ?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It can, not like a teacher can, but if a person buys a car that they absolutely love, they leave happy and excited"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Always good to make somone excited. Can even vastly improve on their lives. Ever felt bad for someone who couldn't afford the car you were trying to sell, but knew they really needed one?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, I do, but most of the time, people come in and say this is what I can afford? Can I get this and if I say no, but you could get this, they are generally happy. Do you teach young kids or older kids?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I currently teach young kids. Mostly in urban communities who are low income and in need of good caring teachers. Keeping them off the streets and such. Most usually need some sort of help. What kind of area do you work in?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I work in a rural area...Most of where I live in rural and country, lol. Its kinda like the urban kids...people think just because we are country we are bumpkins but we really arent. I bet the kids you teach are thankful for good teachers like you"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "But of course they love me. Kids in different areas are still kids lol. Urban and rural both have their challenges. Have you ever helped kids or is their little time for that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I try to as much as I can. I have two that I\\'ve \"adopted\" because their parents chose drugs over them and I spend as much time with them as I can"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh so you know all about helping already. We need people who adopt and take care of those who were abandoned. Ever donated to one of those save the kids charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no I haven't. I prefer to spend time mentoring over monatary donations"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm the same way. However, every bit helps especially when I am so busy mentoring the kids after school. Sometimes, I just throw a dollar or 2 out to help a kid get some food or a snack. Heck just to reward them for not hanging around the rough streets with the drugs. "
+        },
+        {
+          "role": "persuadee",
+          "text": "well yeah I've done that but not donated to a charitable organization"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hypothetical... if you could give a kid a dollar or 2 right now for some food to eat.. even for one meal.. would you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes I would...kids should never go hungry for any reason, its not their fault if their parents can't afford to feed them or what not. would you do the same"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of course and I alway do lol. I can give the chance to do so right now if you would like?"
+        },
+        {
+          "role": "persuadee",
+          "text": "If I was to donate a $1 would you match it?"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I sure would. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Than we have reached a donation agreement true?"
+        }
+      ]
+    },
+    {
+      "turn": 12,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sounds about right. Mind if it is deducted from your task payment?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I absolutely do not mind at all"
+        }
+      ]
+    },
+    {
+      "turn": 13,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Alright then a donation of 1$ will be deducted from your task payment. I am sure you have just made a child day.. once again."
+        }
+      ]
+    }
+  ]
+}

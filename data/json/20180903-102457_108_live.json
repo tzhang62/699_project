@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180903-102457_108_live",
+  "persuadee": "user_504",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 3.6,
+        "conscientious": 4,
+        "neurotic": 3,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 4.75,
+        "loyalty": 2,
+        "authority": 2.8,
+        "purity": 1.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 64,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, there! Are you knowledgeable of what our chat is about? I am not, so far."
+        },
+        {
+          "role": "persuadee",
+          "text": "No, no subject has been shown"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am reading my role right now. This is fun."
+        },
+        {
+          "role": "persuadee",
+          "text": "What is your role and why do you think it's fun?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's my first time doing this type of assignment here."
+        },
+        {
+          "role": "persuadee",
+          "text": "I've never done anything like this either."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Tell me, do you usually get involved with organizations that you trust and try to make a difference in the world by cooperating with the service these organizations offer?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I do a pretty good amount of volunteer work. I mostly offer my time and services as opposed to money."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh, just like me!"
+        },
+        {
+          "role": "persuadee",
+          "text": "What types of organizations are you involved in?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Mostly the ones that help children. I think offering time instead of money is the best thing to do. Giving money sounds like the easiest way to go and it doesn't require too much dedication or involvement. But when the organization is located far from where I live, I donate money. How about you? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't like to donate money unless I know exactly where the money is going. I don't want to pay for administrative bonuses and vacations or things like that. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of Save the Children? They are a trustful organization, they publish all the financial information on their website for all to see, and they make sure that the donations are used in the most cost-effective ways possible. Would you be willing to donate to this organization your compensation on this task?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is a charitable organization I have heard a lot about. The compensation for this is only $2.00 and, I guess, I can afford to donate that. I can only hope that even this small amount of money will DIRECTLY help children and no line some the pocket of some unscrupulous person."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I took a look in their annual report and I like what I see. I am convinced they make sure the money goes directly to the kids needs. And they have been helping 157 million children in 120 countries --not a small task. And I am sure they can appreciate even $2.00, for any penny can make a difference. I am willing to donate too. So, do you agree to donate? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I will give my $2.00 payment to Save The Children and take the gamble that it helps someone."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's the first time I hear from them, but just by looking their website I can tell they are trustworthy. Have you seen the website?  URL s/about-us/resource-library/annual-report "
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I wouldn't do that type of research on line because, again, it's hard to know what to trust. It could be a fake website or it could be a real website with fax statistics. That is why I usually prefer to give money directly to the cause of my choice."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am happy to see that they help children all over the world, being 12% of the donations directed to children in the US."
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope all that information is true."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It was a pleasure talking to you. Have a good day."
+        }
+      ]
+    }
+  ]
+}

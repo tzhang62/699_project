@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "BAD_20180808-043616_523_live",
+  "persuadee": "user_2",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3,
+        "conscientious": 3,
+        "neurotic": 2.6,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.2,
+        "fairness": 3.5,
+        "loyalty": 3.333333333,
+        "authority": 4,
+        "purity": 4.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "HI GOOD MORNING "
+        },
+        {
+          "role": "persuadee",
+          "text": "hi good morning"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "MANY CHILDREN ARE DYING "
+        },
+        {
+          "role": "persuadee",
+          "text": "oh i know"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "THERE ARE FEEL SO SAD "
+        },
+        {
+          "role": "persuadee",
+          "text": "yes so sad i know"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YOU WILL DONATE TO THE CHILD"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok i will do"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YOU CAN DONATE TWO DOLLAR TO THEM."
+        },
+        {
+          "role": "persuadee",
+          "text": "ok i will do"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "HOW MUCH DO YOU DONATE THEM."
+        },
+        {
+          "role": "persuadee",
+          "text": "ok i 2 "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "OK THANK YOU SO MUCH"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok thank you too"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ITS VERY HELPFUL TO THE CHILD."
+        },
+        {
+          "role": "persuadee",
+          "text": "ok thank you too"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "KEEP DONATE TO THE CHILD  ITS VERY HELP TO THE EDUCATION AND HEALTH"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok and thank you"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "GOD BLESS THEM AND YOU ALSO WISH THEM."
+        },
+        {
+          "role": "persuadee",
+          "text": "ok and thank you"
+        }
+      ]
+    }
+  ]
+}

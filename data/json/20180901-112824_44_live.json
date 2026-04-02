@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-112824_44_live",
+  "persuadee": "user_946",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.4,
+        "agreeable": 3.4,
+        "conscientious": 2.8,
+        "neurotic": 4,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 3.5,
+        "loyalty": 5,
+        "authority": 5.2,
+        "purity": 5,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 25,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, I am very good and how about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am good. Have you ever thought of donating to a charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, sorry I haven't had a thought of donating to a charity."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you mind if I tell you about a wonderful charity today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I don'y mind at all. Please go ahead and do tell me a little bit about it. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There is a wonderful charity called Save the Children. They help children all over the world including right here America"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, I know that actually. I have that for monthly donation with them but I cancelled it at the moment since I just had a baby and trying to save money for my baby."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Babies are wonderful. I have 2 children of my own. Would you be willing to donate some of your earning from today's task to them today."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh wonderful babies are amazing! Maybe, not right now."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you sure even the little amount could help? And it will come right out of the pay you make from this task."
+        },
+        {
+          "role": "persuadee",
+          "text": "okay lets do $1. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is awesome and thank you so much. At the end of the task it will ask you how much you would like and you can enter it right into there."
+        },
+        {
+          "role": "persuadee",
+          "text": "Perfect! I will do that."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "And since you are willing to help I will match your donate with my pay also"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh wow! thank you!"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Our children are our future and every little bit helps"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, they are definitely the future. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am so glad that we can both help them out a little today"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, kids really change your perspective of life. They are so innocent and we can all learn from them."
+        }
+      ]
+    }
+  ]
+}

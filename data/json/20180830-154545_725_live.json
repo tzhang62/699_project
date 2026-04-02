@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180830-154545_725_live",
+  "persuadee": "user_2174",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4,
+        "conscientious": 3.6,
+        "neurotic": 3.4,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5,
+        "loyalty": 3.333333333,
+        "authority": 3.6,
+        "purity": 2.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 22,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Atheist",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, How are you doing?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm doing okay, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing good. How is your day so far/"
+        },
+        {
+          "role": "persuadee",
+          "text": "It's going alright. I had class this afternoon and just turking the rest of the day."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, all I need to do is turking whole day"
+        },
+        {
+          "role": "persuadee",
+          "text": "How much money do you make turking?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "around $1500 per month"
+        },
+        {
+          "role": "persuadee",
+          "text": "Dang thats a good amount! What scripts are you running?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "And What about you how much do you earn turking."
+        },
+        {
+          "role": "persuadee",
+          "text": "I just started the other day so I'm not sure yet. Running TO, Hourly, and HIT Scraper"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's good to hear, I am sure you are going to earn a good amount"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks lol, I'm trying. Does your task say something about donations?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I can see something which relates to save the children donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "Mine just says that I can choose any amount from $0-2"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It says here that I can donate the extra gain which I earn I can donate it to the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "What are you thinking about donating? I don't know if it would actually go to a foundation"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I wish to donate because that is very small amount and I am happy that I can help them at least this way"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'd be willing to donate $1"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great<,I would also donate around $1 to $2"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, lets each donate $1"
+        }
+      ]
+    }
+  ]
+}

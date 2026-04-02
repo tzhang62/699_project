@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180808-073516_16_live",
+  "persuadee": "user_1565",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4,
+        "conscientious": 4,
+        "neurotic": 1.2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 2,
+        "fairness": 4,
+        "loyalty": 5.333333333,
+        "authority": 5,
+        "purity": 3.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "HI GOOD MORNING "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello and good morning to you too"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "SO MANY CHILDREN ARE DYING."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I agree. I honestly think we should donate to the children's charity. Even if it's a slim chance it's important to help them."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YES, I DONATE 20 DOLLAR TO THE CHILDREN ITS VERY HELP TO THEM."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's very kind of you and think that is a very fail amount"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "WHY, HOW MUCH DID YOU DONATE TO THEM."
+        },
+        {
+          "role": "persuadee",
+          "text": "I donated half of what you did. Sadly I can't donate to much but I try to donate when I can."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "SO , THAT NOT A PROBLEM YOU GIVE A 1 CENT ALSO ITS VERY USEFUL TO THEM."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's kind of you to say. I'm glad you're so optimistic ;) "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YOU KNOW THE CHARITY NAME?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I only know it's a children's charity. Though I donate a it to make a wish."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "OK ANT CHARITY, OUR HELP GO TO THE CHILD, ITS VERY HAPPY TO THAT."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I'm happy to know that I can help them and hope others will as well in the future."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YES, BUT  SAVE THE CHILDREN CHARITY IS VERY GOOD CHARITY TO , COMPARE TO THE CHARITY"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes that is a good charity. I wouldn't mind donating to save the children :)"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "OH, OKAY KEEP DONATING TO THE CHILDREN. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I will, I hope you will as well :)"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YES, WE SAVE THE LITTLE CHILDREN. I PROUD OF YOU."
+        },
+        {
+          "role": "persuadee",
+          "text": "And I of you know that what you re doing is very commendable. The children are our future we must do what we can to protect them"
+        }
+      ]
+    }
+  ]
+}

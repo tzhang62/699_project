@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-160644_703_live",
+  "persuadee": "user_1086",
+  "donation": 0.3,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4,
+        "conscientious": 3.4,
+        "neurotic": 1.8,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5.25,
+        "loyalty": 2.666666667,
+        "authority": 3.8,
+        "purity": 4.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there. Have you heard about Save the Children? It is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have heard of this organization.  "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Fantastic! Have you made a donation to them previously?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I haven't.  I have made donations to other children's charities though."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you care to donate $1? A donation would help ensure children's rights to health, education, safety, etc."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would be happy to donate $1.  I think it's a good cause. I'd like to hear more about some specific projects but I'll donate anyway."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wonderful! I'd be happy to share more information with you. Do you have any specific questions?"
+        },
+        {
+          "role": "persuadee",
+          "text": "What countries do they work in primarily?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great question! Save the Children works worldwide but primarily provides support in developing countries, especially in war zones."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they work with refugees?  "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, working with refugees is one of Save the Children's many priorities!"
+        },
+        {
+          "role": "persuadee",
+          "text": "How much of the donations they receive go to the work on the ground vs overhead costs, do you know?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good question. In fiscal year 2017, 86% of all expenditures went to program services."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh wow!  That's quite good.  Do they train local staff or send people in?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes! Only 14% is spent on management and fundraising. As far as staff, we have global advocates who provide services but also make sure to provide local staff that is familiar with the locations needs."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do people who make donations get info on the specific project their money went to or any type of update like that?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely! We want to be completely transparent. Save the Children has long-standing credentials and international impact."
+        },
+        {
+          "role": "persuadee",
+          "text": "Where is the organization based out of?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We are in Fairfield, CT!"
+        },
+        {
+          "role": "persuadee",
+          "text": "approximately how many kids were helped last year?"
+        }
+      ]
+    }
+  ]
+}

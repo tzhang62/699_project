@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180824-130121_505_live",
+  "persuadee": "user_1376",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 5,
+        "conscientious": 4,
+        "neurotic": 1.8,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 5.25,
+        "loyalty": 3.666666667,
+        "authority": 4.6,
+        "purity": 5.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 55,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hey"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi there."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hellow person_2 do you know why you are here?"
+        },
+        {
+          "role": "persuadee",
+          "text": "We are here to talk about a childrens charity.  I don't know which one and presumably talk about a donation to said charity."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yea, that's correct!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Jude's Hospital In Memphis, TN is an amazing children's charity"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "have you also heard about  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "No but I just copied the link and am going to look at it now."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "their charity will take any amount of payment, if you are interested"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't have much money at all.  I'm lucky to feed myself and my children, but I believe I could probably manage to send $5"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that will be great, and make a lot of people happy"
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope so.  So are we agreeing to send $5 to save the children?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "lets save the children,yea"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay.  So what do we do now?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "first we will have to wait a couple a minutes"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think that what is happening with Save The Children is a good idea.  I especially like the Send A Girl To School program."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i love that idea too! now everyone has an opportunity."
+        },
+        {
+          "role": "persuadee",
+          "text": "Exactly.  Often time little girls are left behind in third world countries.  Very, very sad."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "indeed, it\\'s very sad many children have to endure these conditions, just as a friendly reminder \"How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment.\""
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate 25 cents of the 75 cents of this task."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok Great!  \"The research team will collect all donations and send it to Save the Children.\""
+        }
+      ]
+    }
+  ]
+}

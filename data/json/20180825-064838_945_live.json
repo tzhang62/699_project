@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-064838_945_live",
+  "persuadee": "user_1284",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 3.6,
+        "conscientious": 2.6,
+        "neurotic": 1.8,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 4.5,
+        "loyalty": 4,
+        "authority": 3.6,
+        "purity": 4,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 24,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi!"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am well, thank you"
+        },
+        {
+          "role": "persuadee",
+          "text": "I guess we're supposed to be talking about a children's charity..?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes, do you donate to charities often?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, not really. Do you?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I try to do what I can, but its hard sometimes"
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree. What would motivate you to donate to a children's charity?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think save our children is incredibly important, becuase children are the ones who need it most. "
+        },
+        {
+          "role": "persuadee",
+          "text": "You're right, it is very important. Would you prefer to donate clothes, food, money, or something else?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "With save the children, money is most important, since they can use it to get all of the necessary needs for children met."
+        },
+        {
+          "role": "persuadee",
+          "text": "That makes sense. We should donate money then."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I completely agree. One of the kids you could be helping could be the next president or osmething!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Very true! It's important to give every child an opportunity to succeed."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree. Think about all the children in war torn areas and all of the physical and emotional support they need. Its devistating"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, it is really heartbreaking. If you could donate some money today, how much would you donate?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think we should give all that we can"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay. I can donate $20."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow that is very generous!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ha ha. I am just very concerned for the children."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-080306_985_live",
+  "persuadee": "user_120",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.2,
+        "agreeable": 3.2,
+        "conscientious": 3.4,
+        "neurotic": 2.8,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.4,
+        "fairness": 3.25,
+        "loyalty": 3,
+        "authority": 3,
+        "purity": 3.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how's your morning so far? "
+        },
+        {
+          "role": "persuadee",
+          "text": "nice and you"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "great. Thanks for asking. :)"
+        },
+        {
+          "role": "persuadee",
+          "text": " Tell me about you"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm great just new to this community of great opportunity. Would you like to donate some or all of your incoming payment for this task to a children's charity called Save the Children? "
+        },
+        {
+          "role": "persuadee",
+          "text": " Tell me about that organization"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a foundation to help children with rights to health, education, safety and so much more. I believe your donation may be able to give a child a better future, a good outcome and also hope for tomorrow. "
+        },
+        {
+          "role": "persuadee",
+          "text": " ah I would like to collaborate"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes!!! PLEASE there are thousands of children who are harmed, homeless and every dollar or cent could bless them. We don't want another child to go hungry! "
+        },
+        {
+          "role": "persuadee",
+          "text": " I could collaborate with $ 0.20 with pleasure"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)."
+        },
+        {
+          "role": "persuadee",
+          "text": " I could collaborate with $ 0.20 with pleasure"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! That will help in so many ways! "
+        },
+        {
+          "role": "persuadee",
+          "text": " I hope that my donation will be useful as I do it with a lot of encouragement"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes it will and please make sure you check out the official website  URL for more information. "
+        },
+        {
+          "role": "persuadee",
+          "text": " I'll check the page I hope you have a lot of success"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you. God bless you! "
+        },
+        {
+          "role": "persuadee",
+          "text": " God bless you all happy day"
+        }
+      ]
+    }
+  ]
+}

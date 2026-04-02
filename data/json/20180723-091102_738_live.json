@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180723-091102_738_live",
+  "persuadee": "user_1438",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 3.4,
+        "conscientious": 4.4,
+        "neurotic": 3,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 5,
+        "authority": 5,
+        "purity": 6,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 3,
+        "benevolence": 2,
+        "universalism": 2,
+        "self_direction": 1,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 1,
+        "power": 2,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello chat partner!"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi there! how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Doing alright.. I have a fridge full of food and a roof over my head so I can't complain.. "
+        },
+        {
+          "role": "persuadee",
+          "text": "same here! Not everyone has it so it's good that you appreciate it"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yeah.. I do.. my parents were always in a good situation to be able to raise me well. but there are a lot of kids in the world who arent so fortunate"
+        },
+        {
+          "role": "persuadee",
+          "text": "i know. it's so heartbreaking"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "im working for this organization right now Save the Children, do you know of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no, i've never heard about it"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "its an NGO that helps children around the world. kind of like those cheesy commercials you used to see on TV, but these guys actually do some really good work "
+        },
+        {
+          "role": "persuadee",
+          "text": "really? I would like to learn more about this organization. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yah? have you ever thought about volunteering for something like this?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i actually did but never had a chance to do so"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Volunteering is so rewarding. You get to feel good about yourself and do a good thing at the same time. But the thing is not everyone has the time to do so cause of work and stuff.. so here is where you can still make an impact with your donations.."
+        },
+        {
+          "role": "persuadee",
+          "text": "i do like to donate to charities and this one sounds good because i want to help children but how do i know they are legit?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "well you can't know entirely that they are legit until you come and volunteer, but save the children has a different kind of structure hierarchy, the director takes a minimum salary etc and all the spending is quite transparent, if you wanna check out the website"
+        },
+        {
+          "role": "persuadee",
+          "text": "sure, what's the website?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " URL check it out"
+        },
+        {
+          "role": "persuadee",
+          "text": "give me a minute , let me see"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "if you go to resource library, click on annual support and scroll down"
+        },
+        {
+          "role": "persuadee",
+          "text": "okay, it looks great. I see they are top rated charity"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "okay great. so we usually suggest a monthly donation of $5"
+        }
+      ]
+    }
+  ]
+}

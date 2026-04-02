@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180904-032932_423_live",
+  "persuadee": "user_1169",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.8,
+        "conscientious": 5,
+        "neurotic": 3.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 4.5,
+        "loyalty": 3.666666667,
+        "authority": 5,
+        "purity": 5.333333333,
+        "freedom": 2
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 2,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 53,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello.  Would you like to donate a portion of your reward to a charity called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I would be willing to donate a portion."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Excellent!  Would you like to know more about the charity first?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, that was going to be my next question."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children promotes children's rights, and helps children from developing countries.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "What types of children's rights?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation would help ensure children's rights to health, education, and safety.  Many of these children live in developing or war-torn areas where these basic necessities are hard to come by. "
+        },
+        {
+          "role": "persuadee",
+          "text": "What type of people or who manages this fund?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children has excellent credentials and is managed by a board of commercial CEOs and business leaders without any government or religious affiliation. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Does Save the Children help children in the United States?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes!  Since 1932, Save the Children has been on the ground providing support to the most isolated and underserved children in rural America.  Many of these children don't have the same opportunities as others and live in very difficult conditions."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is awesome. I work hard to help children as well."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great!  It is a worthwhile cause and every penny has a significant impact on these children's lives.  Even a small donation can have a large impact in impoverished areas."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am curious why you chose the words \"rural America\"?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of course.  I chose those words because across the United States, one in five children grows up in poverty and, of the counties with the highest poverty rates, 90% are rural. Because of circumstances beyond their control, millions of kids never reach their full potential."
+        },
+        {
+          "role": "persuadee",
+          "text": "mmmm that is interesting, I did not know that statistic.  I work with children more in an \"urban\" setting that are incredibly in bad circumstances."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree that children in both settings need help and commend you for your efforts.  Admittedly, Save the Children may also have urban programs, but I drew the above information from their website, which you can find at  URL   Are you still interested in donating a portion of your reward?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am interested. I am curious if I can state if money goes to children in this country though?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, you should be able to specify that.  The researchers will use this chat to determine how much of your reward to donate and will see that you have earmarked it for Save the Children's US efforts. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is awesome then I will donate $1.  I feel very strongly about \"our own children\" !!"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Excellent!  Thank you very much for your generous donation!"
+        }
+      ]
+    }
+  ]
+}

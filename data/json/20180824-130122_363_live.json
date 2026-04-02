@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180824-130122_363_live",
+  "persuadee": "user_1971",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.8,
+        "conscientious": 4.8,
+        "neurotic": 2,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 4.5,
+        "loyalty": 3.666666667,
+        "authority": 4.2,
+        "purity": 3.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 45,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good afternoon, I\\'m contacting you to see if you would be willing to donate to the charity \"Save the Children\"?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Can you provide me with any information about the charity?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure, Save the Children is an international non-government organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they primarily work outside the US?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The U.S. and around the world.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Is there a specific thing that the donation would go towards or is it just a general donation?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the children focuses on many aspects to support children's welfare.  One way of accomplishing this is to ensure sound maternal and infant health and prevent infant malnutrition.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "What kind of operating costs are involved? Does the majority of the donation go directly to the kids or to overhead?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks for asking, in fiscal year 17, 86% went to program service which means it directly affected the targeted demographic.  9% was fundraising and 5% for management and general.  Donation can be made monthly or one time contribution."
+        },
+        {
+          "role": "persuadee",
+          "text": "Is there a particular amount that you are looking for?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "A donation of the task reward is recommended."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm sorry I don't recall what that amount was."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It was a .50 task amount.  This is comparable or less than most people's daily coffee budget."
+        },
+        {
+          "role": "persuadee",
+          "text": "Is this an organization that you donate to yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I certainly do!!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Are they successful in raising funds?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, last year they reached 237,000 children around the world.  How much would you like to donate to the charity now?  Your donation of 50 cents will be directly deducted from your task payment.  You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I need a little time to decide to donate"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation can certainly help children worldwide, consider the fact that in Syria children have grown up facing daily threats of violence and in the first two months of 2018 alone, 1,000 children were reportedly killed or injured.  We that have enough or more than enough can assist these children with basic necessities, food and healthcare"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate $0.15"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much for your donation!"
+        }
+      ]
+    }
+  ]
+}

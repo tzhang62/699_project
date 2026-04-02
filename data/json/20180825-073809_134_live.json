@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-073809_134_live",
+  "persuadee": "user_535",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 2.8,
+        "conscientious": 2.4,
+        "neurotic": 3.4,
+        "open": 1.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 3.75,
+        "loyalty": 4.666666667,
+        "authority": 4.4,
+        "purity": 2.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 1,
+        "universalism": 1,
+        "self_direction": 1,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 3,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you should donate to save the children because its good for chilkdren"
+        },
+        {
+          "role": "persuadee",
+          "text": "Why is it good for children?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it helps them get what they need"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you donate to it yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no i wish i could though"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you have children? "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i do"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think if I had children I would be more likely to donate."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "probably you would"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know how much is a good amount to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "even if its only 1 dollar something helps"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay I may be able to donate that kind of money, I do not make too much."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "me either i dont make to much"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I will donate $5 a month and it will make me feel better."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh yes i think thats also good too"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes donating can be self serving also because it makes you feel good in addition to helping others :)"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "god bless me every time i donate"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think you should try to donate also, maybe just a dollar :)"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yep i always do sometimes"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay then its settled, we will both donate! :D"
+        }
+      ]
+    }
+  ]
+}

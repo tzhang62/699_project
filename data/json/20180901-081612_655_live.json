@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-081612_655_live",
+  "persuadee": "user_1506",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.4,
+        "agreeable": 4,
+        "conscientious": 4.2,
+        "neurotic": 1.8,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 4.75,
+        "loyalty": 2.333333333,
+        "authority": 2.2,
+        "purity": 3.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 6,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Fine thank you "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you interested in donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I am. "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you frequently donate? what about children's charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I do a few times per year."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Nice, have you ever heard of organization called\" Save the Children\"?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have. It is a good organization."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes,It's an international organization working in 120 countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have heard that. They do much good."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, they are also very clear with their financial report which make me trust."
+        },
+        {
+          "role": "persuadee",
+          "text": "Me too. I will donate 1 dollar to the charity."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you for your help. It is nice how a little help of us can make a big difference"
+        },
+        {
+          "role": "persuadee",
+          "text": "You are welcome."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will share their website with you, You can get extra information if you like:  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you. I will look it up."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There are also a few big companies that cooperate with them like IKEA, Disney and etc."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is very interesting and good to know. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know you already agreed on donating but i have to ask this, How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2). Thank you for your time and attention"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate 1 dollar"
+        }
+      ]
+    }
+  ]
+}

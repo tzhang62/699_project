@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180902-230929_507_live",
+  "persuadee": "user_866",
+  "donation": 0.19,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 2.6,
+        "conscientious": 2.4,
+        "neurotic": 3,
+        "open": 2.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 2,
+        "fairness": 2.25,
+        "loyalty": 2.333333333,
+        "authority": 3.6,
+        "purity": 2.666666667,
+        "freedom": 2
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 4,
+        "achievement": 6,
+        "power": 5,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 1,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 25,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! Hope you are doing good today. I want to talk with you about Save the Children if that's okay"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes , sure "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a charity that works with refugee children around the world, Today the researchers are setting it up so we can send part of our earnings from the task to the charity. Is that something that you would be interested in? i can give you more information about what they do"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes , i love children , and i care about them "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome! right now The donations are going to Rohingya Refugees. "
+        },
+        {
+          "role": "persuadee",
+          "text": "what state ??"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Rohingya is actually part of Tibet. But the charity is also helping families in Southeast USA with the aftermath of hurricane harvey"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh great "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are surely doing a lot! How much would you like to donate to the charity? The donation will be directly deducted from your task payment, and you can choose any amount up to the full payment of $2?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i just start this job 4 days ago , so i just have 0,92 c in my account "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Don't worry, it's not related to your earnings from previous tasks! this would just be donating part of the payment you would be receiving for this task!"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok , i want donate 0.19  $ from this task "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you for donating! do you have any other questions about Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no thank you so much for all the informations  "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of course! Always happy to help. Are you sure you wouldn't like to donate a round number today? The payment is upto $2.00 and donating $0.19 will give you an odd penny"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes im sure , thank you "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So to confirm you would like to donate $0.19 from your payment today ? With Your donation being directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2). Sorry to be so repetitive i just want to make sure i have everything clear and in the right verbage. thank you"
+        },
+        {
+          "role": "persuadee",
+          "text": "i choose 2 $"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you for your increased donation! the children will really appreciate it. "
+        },
+        {
+          "role": "persuadee",
+          "text": "how much is the payement for this task"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180807-114219_318_live",
+  "persuadee": "user_1915",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4,
+        "conscientious": 3.8,
+        "neurotic": 1.8,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5.25,
+        "loyalty": 2.333333333,
+        "authority": 2.6,
+        "purity": 1.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 5,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi? how are you doing today?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "im great! how are you"
+        },
+        {
+          "role": "persuadee",
+          "text": "doing well, i'm not really sure what the task at hand is though!"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "me neither, still reading it"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't think I missed any instructions but what I've noticed is that I'm supposed to start a conversation about a children's charity and there is supposed to be a donation agreement..."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yeah thats what i read too"
+        },
+        {
+          "role": "persuadee",
+          "text": "Are you also in the \"communicator role\""
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "a persuader. no idea if i can tell you that? it doesnt say not to"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well given the limited instructions after the survey, at least we're trying to honestly figure out how to complete this task. That's how I see it anyways."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i'm supposed to get you to donate to the charity"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know what charity?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, I don't know if I'm just supposed to donate theoretical dollars or what? I mean why wouldn't I donate to save the children? ha idk this is pretty damn vague"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yeah, it doesnt really say. and i dont see how we are supposed to finish and submit the hit??"
+        },
+        {
+          "role": "persuadee",
+          "text": "It's telling us not to game the task but I kinda think we're getting gamed"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yeah im confused."
+        },
+        {
+          "role": "persuadee",
+          "text": "well i know we need to communicate 10 times and this would be number 9 so hopefully something will pop up after one more message each, how much should I \"donate\\'?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i think any amount you want? like a buck or something is usual for hits on mturk"
+        },
+        {
+          "role": "persuadee",
+          "text": "I was thinking I'd donate 1 million theoretical dollars, but lets just say 1 dollar to be safe, fingers crossed we can submit after this"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "a dollar sounds great!"
+        },
+        {
+          "role": "persuadee",
+          "text": "we did  it! 1 dollar it is!"
+        }
+      ]
+    }
+  ]
+}

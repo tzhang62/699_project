@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-073753_874_live",
+  "persuadee": "user_752",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2,
+        "agreeable": 4.6,
+        "conscientious": 2.8,
+        "neurotic": 3.8,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5.25,
+        "loyalty": 1.333333333,
+        "authority": 1.8,
+        "purity": 1.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 5,
+        "benevolence": 1,
+        "universalism": 1,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 3,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 44,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good morning! I am in hopes you will share your earning as I have to a charity close to me heart called Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Goodmorning! I would love to hear more about Save The Children"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Many details are here on this web site.  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, I will look. Can you tell me how much the donations goes toward the charity?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "It sounds like a great charity! I am reading a bit about it now."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a great thing for children! Each donation is essential to help ensuring children's rights to health, education and safety. I plan to donate my payment for this task as every little bit helps."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it's important that children's rights are protected. So many times they are forgotten. I would also be willing to donate as well. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Each donation will go to a trust-able fund for the children which makes me trust and know my donation is going to the right place and for the right reason."
+        },
+        {
+          "role": "persuadee",
+          "text": "that's great. I'm weary of certain charities but this one sounds legitimate "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I too am weary of such charities but this one has all the information and facts are checked to ensure it is the real deal."
+        },
+        {
+          "role": "persuadee",
+          "text": "Great. I want donations to actually get to those who need them"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exactly my thoughts!!  Small donations will indeed help a lot of children and their families"
+        },
+        {
+          "role": "persuadee",
+          "text": "and looking at the website- even the small donations help a great deal"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes they do!! I think about how I have not given much thought to when I buy a bag of candy or a snack but the small amount I spend could mean big help for them."
+        },
+        {
+          "role": "persuadee",
+          "text": "Exactly, the money I spend on coffee or other non-essentials could be put to much better use"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am glad you too see the benefit of small change to make a huge change for the children!! I am going to donate my payment from this task, how much do you think you would be willing to donate from this task?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am willing to donate the entire amount I would have recieved from the task"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is truly awesome!! Together we are going to help make small change into something bigger!!"
+        },
+        {
+          "role": "persuadee",
+          "text": "It's a good way to start the day :)"
+        }
+      ]
+    }
+  ]
+}

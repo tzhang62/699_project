@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180902-082304_216_live",
+  "persuadee": "user_1709",
+  "donation": 0.25,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 4.4,
+        "conscientious": 3.4,
+        "neurotic": 3.8,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5,
+        "loyalty": 3.333333333,
+        "authority": 5.2,
+        "purity": 5.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 57,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much would you like to donate to the save the children carity"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate .50,"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you that's very generous of you"
+        },
+        {
+          "role": "persuadee",
+          "text": "It's not as generous as I'd like; but times are tough."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah i can relate to that"
+        },
+        {
+          "role": "persuadee",
+          "text": "My husband recently quit his retirement job. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh is that good or bad?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not good; that was 2000.00 a month that was helping to pay on bills. Now I have to try to make it up delivering for Amazon."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sorry to hear that and i wish i could help out but i'm in the same situation with just a part time job with two kids in college"
+        },
+        {
+          "role": "persuadee",
+          "text": "I totally understand. It"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah living paycheck to paycheck is really hard"
+        },
+        {
+          "role": "persuadee",
+          "text": "It's heck to get old... Life changes."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yeah you're so right"
+        },
+        {
+          "role": "persuadee",
+          "text": "I work for Nabisco and Trident for a third party; drive for amazon and do uber eats. Oh and Turk.. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's a lot"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am 57. But perfectly healthy."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's good to hear i'm 39"
+        },
+        {
+          "role": "persuadee",
+          "text": "My husband is 69 and just left a job working in a metal and steel plant. Hard work for an old man."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes i think that's too much at his age"
+        },
+        {
+          "role": "persuadee",
+          "text": "Especially in the Texas heat."
+        }
+      ]
+    }
+  ]
+}

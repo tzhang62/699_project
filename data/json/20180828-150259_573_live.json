@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-150259_573_live",
+  "persuadee": "user_1872",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4,
+        "conscientious": 4,
+        "neurotic": 3,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 5.25,
+        "loyalty": 2.333333333,
+        "authority": 3.2,
+        "purity": 2.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello. This survey is supporting a charitable cause. Do you believe that children's causes are worth while?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi.  I do believe that children's causes are worthwhile.  I think it's important to help people in need.  How about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree. I am generally a giving person, however I am cautious and generally donate to local, legitimate causes. Have you ever heard of Save The Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Is that the one that used to be on TV all the time, with pictures of starving children from Africa?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not sure, I don't think it is. The survey really doesn't say much about it. Do you think it is legitimate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think they might be legitimate.  I've definitely heard the name before. I think I've actually seen a billboard before with a picture of a staving child."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Interesting. I am considering donating part of my pay to them, do you think that is a good idea?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you mean like your paycheck from work or your pay from your HIT?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, just part of the pay I get from this hit."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, I see. How exactly would you even do that?  Is there a link or something?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't see a link yet but the instructions state I can donate after the chat."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hmm. Mine only says that I can donate if I am asked.  I haven't been asked yet by anybody.  It says that I can donate 0 to 2 dollars. But it doesn't say how."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Odd. I have donated to similar hits in the past, most of the time a donate 50% of the hit, but this time I think I will only donate 0.05. Would you be willing to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you think it will do any good?  Such a small amount?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, I think it will. I've been doing hits like these for a while that are only worth a few cents but over the course of a month it really adds up."
+        },
+        {
+          "role": "persuadee",
+          "text": "I guess you're right.  I guess a little bit of money goes a long way if other people are doing it as well.  Ok. You know what?  I'll match you for .05.  That way we do it together."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is great. I'm hoping this charity is legitimate. I am going to google them afterwards, if they are I will most likely donate more."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, I agree.  There are some websites that rank charities in terms of trustworthiness so maybe we could look there."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Excellent. Well nice chatting with you and good luck to you!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you. Good luck to you as well!"
+        }
+      ]
+    }
+  ]
+}

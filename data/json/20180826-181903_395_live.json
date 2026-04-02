@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-181903_395_live",
+  "persuadee": "user_9",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3.8,
+        "conscientious": 3.4,
+        "neurotic": 3.6,
+        "open": 2.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5.75,
+        "loyalty": 3.333333333,
+        "authority": 4.2,
+        "purity": 5,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 2,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 66,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi have you ever done a task like this before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "What is the best organizations and charities for children?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well I really like Save the Children. It's international and nongovernmental, plus it helps many children and their families. Have you heeard of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I have heard of it.  Children really need people to help them.  Oh, in answer to your first question I have not done a task like this before."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes children really need your help. There are children in war zones and under developed countries just begging for help. Would you like to offer some help?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would if I could.  I would like to go to some of the countries and help in person too. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That would be great. Would you like to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I wouldb but I don't have any money right now."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation will be directly deducted from your task payment. You can choose from $0 to all your payment. How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I could donate 10 cents.  I wish I could more but I am trying to pay my bills with what I make here."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The children will thank you, do you think you can do a little more?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I could give 5 more cents but that is all for now.  "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So you are donating $0.15, correct?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, and I am sure they will appreciate and need it."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes they will. Thanks, have you ben to their site yet?  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "I just went there.  They have a lot of information there."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks for your donation. The research team will collect all donations and send it to Save the Children.\" Aren\\'t you glad you helped today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes.  Some of them are in school too.  They could use some of that money for school supplies."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes they can, thanks again"
+        },
+        {
+          "role": "persuadee",
+          "text": "You are welcome.  I might go back to the website to learn more."
+        }
+      ]
+    }
+  ]
+}

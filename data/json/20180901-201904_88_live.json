@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-201904_88_live",
+  "persuadee": "user_2027",
+  "donation": 0.25,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 2.8,
+        "conscientious": 2.8,
+        "neurotic": 2.4,
+        "open": 2.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 2.6,
+        "fairness": 2.5,
+        "loyalty": 2.333333333,
+        "authority": 2.4,
+        "purity": 2.666666667,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "im good how about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of the causes, Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i have, i have donated quite a few times"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Just to remind you of the causes, Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "would you be interested in donating money"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of course I will be, but I think the situation here is that your role is the donator and mine is persuader?"
+        },
+        {
+          "role": "persuadee",
+          "text": "well could you tell me some of the benefits of donating"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure. As a matter of fact, the world has made great progress for children. More children are alive and thriving today than ever before. But here's the problem. Millions of children in the U.S. and around the world still aren't getting what they deserve. We're talking about children in need. Dying, when the world knows how to save them. Vulnerable children in poverty. Denied an education. Forced to flee violence. Orphaned, abused, abandoned. Children with no reason to smile. No hope for the future.  The world's children deserve better."
+        },
+        {
+          "role": "persuadee",
+          "text": "is there any cons to donating"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "For donor, there is no direct cons to donating. However, through the power of Sponsorship, you help ensure a child in need has the best chance for success _ with a healthy start, the opportunity to learn and protection from harm. Our innovative Sponsorship programs address the unique needs of children where they live."
+        },
+        {
+          "role": "persuadee",
+          "text": "is there a minimum amount that i must donate "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, there isn't. It all depends on your generosity and financial ability. So would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes as a matter of fact i wish i could donate my whole life savings but that is not the case but i can donate  $0.25"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is indeed very kind of you for making this donating decision. The cause and organization deeply thank you for your donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "you are so very welcome and i hope this will help at least a little bit"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Once again I would like to thank you for your donation and I assure you your donation will be used to help out those needy children."
+        },
+        {
+          "role": "persuadee",
+          "text": "well i am thankful that we started talking otherwise i may have not been able to donate"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Alright then, you have a nice day ahead."
+        },
+        {
+          "role": "persuadee",
+          "text": "i hope have a very great day!"
+        }
+      ]
+    }
+  ]
+}

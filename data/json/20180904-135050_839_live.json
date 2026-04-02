@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180904-135050_839_live",
+  "persuadee": "user_1589",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3,
+        "conscientious": 3.4,
+        "neurotic": 2.6,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 3,
+        "loyalty": 3.666666667,
+        "authority": 3.4,
+        "purity": 3.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 3,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 23,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey there! "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am well, and yourself?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am well as well."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So have you ever heard of the charity Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not. What is it?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a charity that is dedicated to 'saving the children' through the use of all sorts of programs ranging from healthcare to education to safety. Currently they are in 120 different countries, and are one of the leading organizations out there today trying to bring focus and help to those who really need it."
+        },
+        {
+          "role": "persuadee",
+          "text": "I see. That is very interesting."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are there any issues when it comes to helping others that are particularly personal/important to you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I like helping people in need."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do too. One of the things that I worry about though, is does my money really go towards the cause..."
+        },
+        {
+          "role": "persuadee",
+          "text": "Why do you question that?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There has been a lot of negative press the last few years with some charities where it has been exposed that they aren't using the funds for the cause to their maximum potential. But I did my research with Save the Children, and almost all of the money donated goes right towards the cause. Very minimal funds go towards the actual organization and administration efforts."
+        },
+        {
+          "role": "persuadee",
+          "text": "I see. Then I guess they are genuine."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do agree! Would you be willing to donate anything today towards this cause? .77 cents a day can actually put a refugee family in a home for a day...even just a little can go a long way!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would be willing to do just that."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you! That 77 cents makes a big difference, and hopefully we can convince others to keep the positive energy moving forward for causes like this!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Indeed I agree wholeheartedly."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are there any other questions you have about the charity that I can answeR?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't think so."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, thank you for your time!!"
+        }
+      ]
+    }
+  ]
+}

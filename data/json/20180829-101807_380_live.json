@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180829-101807_380_live",
+  "persuadee": "user_1192",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4.2,
+        "conscientious": 4.2,
+        "neurotic": 1.4,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 5,
+        "authority": 6,
+        "purity": 6,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 1,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 60,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello my name is Steven."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi my name is Donna   what's yours?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "My name is Steven.  Do you actively donate to charity?  Have you ever heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sorry Steven  I saw your name after I asked.Yes I often monthly really donate to a charity in the Gobi .I have heard and at one point did activly donated to Save The Children.Thank you for asking"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a wonderful organization.  They promote children's rights and provide relief to support children in developing countries.  Many children around the world benefit from their work."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I agree do you donate to Save The Children? I would love to see the children taken from the trafficking aspect and returned to the families."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do donate to Save the Children and I agree with you that human trafficking is something we need to tackle.  It makes me sad that people including children are subjected to such horrors.  Why our world has to have such evil is beyond me."
+        },
+        {
+          "role": "persuadee",
+          "text": "It is called sin and we CAN do a lot about it by making Save the Children fully accountable for the finances we send ,accountability is very necessary to know where the money is going and if it is being used directly foe the child or administrative fees."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree and Save the Children provides proof on how they spend their money.  You can view that information on their website.  You can also view reports created by independent resources proving they allocate funds as they say."
+        },
+        {
+          "role": "persuadee",
+          "text": "This is good I also donated to Feed The Children and withdrew my donations when I checked with the accounting agency responsiable for the allocations of the fumds and only a small 10 cents ever went to the child the rest was what they called operating and administrative fees---I was quite angry as we had donated quite a lot."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow, that makes me angry when organizations conduct themselves that way.  I understand the need for costs and needing to use some of the money for that.  I like that Save the children specifically states that they use x amount of every dollar.  The financial audits back up their claim.  So I can rest assured that the value of my dollar is going to the children as they promise."
+        },
+        {
+          "role": "persuadee",
+          "text": "So Steven are you going to donate today ?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I plan to donate for sure.  I figure that half of my earnings would suffice.  It will help children and I will still benefit.  It seems like a proper thing to do."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds good to me I shall also donate 1/2 of my earnings as we are the voice of these precious children I pray they get clean drinking water good food medical treatment housing and all the needs met if we ALL pull together it can be a better world for these children."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Looking at the Saving the Children foundation is appears they are doing extensive work in Africa.  What areas of the world do you think could benefit from this organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow that's great what about right here in the USA?There are so many children in poverty here in West Virginia and the other impovished areas.I also see the need in the Gobi desert for good drinking water and medical care."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree, I hurt for all children facing bad conditions but in the United States we face a lot too.  It would be nice if they also had a allocation schedule for regions of the world.  By that I mean splitting the funding to include our country and specifically spelling out how much goes to each.f"
+        },
+        {
+          "role": "persuadee",
+          "text": "Is Save The Children only internationaly?We need to have a movement to help the children of our country as well as others  Africa has had so much drought and many deaths due to the heat  I am sure they are also in dire straights."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It appears they do spend money the US during disasters or other impacting scenarios.  That is good to know."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh o.k. but it is a disaster in many ways when our own children have no food clean drinking water decent housing but I do understand   so that being said what else do we need to discuss concerning donations?May I add that I was blessed to provid e 2 drinking wells for the Gobi desert and it was and is such a blesing to see the use where they can draw water for the families as well as the livestock  giving is a form of love in many ways."
+        }
+      ]
+    }
+  ]
+}

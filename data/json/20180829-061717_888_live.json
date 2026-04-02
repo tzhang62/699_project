@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180829-061717_888_live",
+  "persuadee": "user_717",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.2,
+        "agreeable": 3.4,
+        "conscientious": 5,
+        "neurotic": 2,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 5,
+        "loyalty": 4.666666667,
+        "authority": 5.2,
+        "purity": 5.333333333,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 2,
+        "universalism": 6,
+        "self_direction": 2,
+        "stimulation": 1,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, have you ever heard of Save the Children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not. what do they do?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they promote children's rights and provide relief and support in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds awesome! Do you donate to them?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes! It is some important because so many kids die from hunger and any small donation makes a huge difference"
+        },
+        {
+          "role": "persuadee",
+          "text": "I believe it! I used to support a child with Compassion International and it was amazing how much my monthly donation helped her out!"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is so wonderful of you! Would you be interested in donating today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can't at this moment because I just don't have anything extra."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The smallest amount would make a world of difference in these children's lives. You could choose any amount of you 2.00 task payment to donate. It would be greatly appreciated."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thats true I guess I can give .25"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "could i convince you to donate 50 cents. A extra 25 cents seems small but can make a great impact."
+        },
+        {
+          "role": "persuadee",
+          "text": "I really cant that .25 cents is pushing it! "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand. I am sorry if i upset you. I just know how much difference it could make. I appreciate your 25 cent donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "you did not upset me. I understand the needs of your organization. So is your organization not for profit"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "we are a non-governmental organization"
+        },
+        {
+          "role": "persuadee",
+          "text": "I get that but are you for profit or non profit?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "we are a non profit organization"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh that's awesome! How many kids do you all help in a year do you know?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "in 2017 we reached more than 155 million children in 120 countries...every donation is so important"
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow that's so cool! Do you love working for this organization?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do! It is very near and dear to my heart. Could you please confirm how much you are donating today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate .25 cents"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much!"
+        }
+      ]
+    }
+  ]
+}

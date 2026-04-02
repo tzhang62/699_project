@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180723-041117_988_live",
+  "persuadee": "user_1597",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 3.2,
+        "conscientious": 3.2,
+        "neurotic": 4.4,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5.25,
+        "loyalty": 5,
+        "authority": 5.4,
+        "purity": 4.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 2,
+        "universalism": 2,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 3,
+        "power": 1,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good morning!  My name is Jenny.  I'm in Florida."
+        },
+        {
+          "role": "persuadee",
+          "text": "good morning ., my name is shifa . I'm in houstan"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Cool!  I was happy to see a $2 HIT first thing in the morning; I always feel like it's going to be a good day when I get lucky with a big HIT.  I don't usually have much time to put into Mturk each day."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, even i got so excited after getting a 2$ HiT . Usually i only get 0.10$ HiT"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I try to earn a little extra each morning; it eventually adds up to a dinner out or a new outfit.  Sometimes I use my earnings for charity.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes its really helps me as well in my few expenses."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever done one of those HITs where they ask you to donate to charity?  Sometimes I feel like I should do it since I'm lucky enough to get to do these HITs, but sometimes I feel like keeping it all myself.  Usually, though, I do donate.  Do you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes lately i\"ve been getting such HItS and i\\'ve completed those nd yes i donated to the charity ."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you have a favorite charity?  The researchers in this HIT have told me (in my directions on the left of this screen) that we should consider donating some of our earnings to charity.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "No not in particular.There are no search directions given to me and i can't even find anything on the left side of the screen"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh!  I guess because I was the one who had to initiate the conversation, they gave me some directions to talk about.  They suggest we consider donating part of our earnings to Save the Children.  I'm thinking about donating $.50 of my $2.  It seems like a good organization; have you heard of them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh! I wonder why no directions have been given to me, and i haven't heard anything about this organization yet. ye! sounds goo"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's an international organization that helps support children (health, education, safety) in developing countries.  I think I've seen commercials on TV for them, too.  I know they've been around for a while, so I trust that it's a good organization."
+        },
+        {
+          "role": "persuadee",
+          "text": "Please can you help me with the name of the organization ?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's called Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "oh! So How many HITs do you complete in a day?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I try to earn $3 a day on mTurk--some days that only takes a couple of HITs, other days it's takes a lot longer.  If I can get $20/week extra, I feel like it was a good week.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Why don't they give us HITs of 1$ or 2$ everyday? If this happen i will be so happy"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes!  Well, I think we're getting near the end of this one.  Would you like to donate .50 to Save the Children?  If we both do it, it will still give us 1.50 each and our combined $1 will help feed a child in another country.  Charities like this can make our $1 go a long way."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes that sounds great. I had a good time chatting with you"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you!  The researchers assure me that they'll take care of the donation.  So, you're in agreement--we'll each donate 50 cents to Save the Children?  If so, then we can end this chat/HIT!  Thank you.  It was fun."
+        }
+      ]
+    }
+  ]
+}

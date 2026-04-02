@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180828-180205_798_live",
+  "persuadee": "user_532",
+  "donation": 0.3,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4.4,
+        "conscientious": 4.2,
+        "neurotic": 1.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5,
+        "loyalty": 5.666666667,
+        "authority": 5.8,
+        "purity": 5.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 6,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 61,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Please consider donating a portion of your payment to the Save the Children charity "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, Yes, I am considering donating a small portion of my payment to Save the Children."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children helps to ensure the health and safety of children around the world "
+        },
+        {
+          "role": "persuadee",
+          "text": "Is it a legitimate organization that uses payments for the good of children?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes it is! It's an international organization that promotes children's rights in developing countries "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, If I give a donation of 0.30 cents will that be good?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think .30 would be a good donation "
+        },
+        {
+          "role": "persuadee",
+          "text": "ok that is how much I am considering to donate."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you like to hear some more info on the charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "sure, i like to know as much as possible."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They focus on developing countries, especially ones in war zones "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, they help children from around the world. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes! They help with education, health and safety "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I would like to make a donation of 0.30 cents to the organization."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can check out more information at  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "I believe that helping children from all over is the main goal that all of us should have."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation will be deducted directly from your task payment "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok that is fine. I want to make a difference in children's lives."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! You can choose any amount from $0 to $2 to donate."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, I decided that 0.30 cents is the amount that I would like to do."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you for your donation! Since you decided on an amount I will end our conversation."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, It was nice talking with you."
+        }
+      ]
+    }
+  ]
+}

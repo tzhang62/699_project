@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-044048_639_live",
+  "persuadee": "user_1590",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4,
+        "conscientious": 3.6,
+        "neurotic": 1.6,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 5.75,
+        "loyalty": 5,
+        "authority": 4.6,
+        "purity": 5.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey you wanna donate some money today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "what is the donation for?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children!  It's an awesome charity!  Promotes childrens rights and supports them in developing countries!"
+        },
+        {
+          "role": "persuadee",
+          "text": "i would love to donate for childrens' cause"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can help out A LOT by donating!  Today you can donate up to .30 cents. "
+        },
+        {
+          "role": "persuadee",
+          "text": "i would love to donate .30 for sure"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That would be awesome!  Do you have any kids?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, i do. i have three kids. do you?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't have any personally therefore I spend my free time helping other kids by taking donations and such. It's awesome to see the smiles on their faces!"
+        },
+        {
+          "role": "persuadee",
+          "text": "without a doubt, every kid on this planet deserves the best. therefore we should do our best to make that happen"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is so true!  If you have any questions about where your donation goes or anything, you can go do  URL and follow up on your donation"
+        },
+        {
+          "role": "persuadee",
+          "text": "okey. thank you so much for offering your help for childrens' donation"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are very welcome and thank you for being so generous!  It helps out so much!"
+        },
+        {
+          "role": "persuadee",
+          "text": "bye now. you take care"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you buddy.  You take care also! :D"
+        },
+        {
+          "role": "persuadee",
+          "text": "i really hope this will somehow help to enhance the current situation of kids who are in need of money"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I wonder why this chat won't end"
+        },
+        {
+          "role": "persuadee",
+          "text": "i wish everybody could fight to make lives better of the kids"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah.  How much did you say you wanted to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i am donating .30 cents for your organization."
+        }
+      ]
+    }
+  ]
+}

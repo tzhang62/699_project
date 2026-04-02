@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180829-055223_138_live",
+  "persuadee": "user_1323",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 2.4,
+        "conscientious": 3.2,
+        "neurotic": 2.8,
+        "open": 2.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 1.8,
+        "fairness": 1.5,
+        "loyalty": 2.666666667,
+        "authority": 2.2,
+        "purity": 2,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 2,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of a charity called save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have. How do you feel about them?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm very much a supporter of them, It's something important to me "
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you support that particular charity? What other charities are important to you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is one of the few i specifically support, yes. Have you donated to a charity recently?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "did you know that in 2018 alone, there were 1000 reported deaths of children in syria. all based around high levels of violence and war crime?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I did not, that sounds terrible though. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be willing the donate to save the children today? you can use 0-2 dollars of your task reward "
+        },
+        {
+          "role": "persuadee",
+          "text": "I would not, 0$"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you don't feel any sort of want, to help these children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it's terrible, however donations wont directly fix the problems of this country. The governments involved need to come a peaceful resolution before this type of thing stops happening, and if their own government doesnt care enough to fix it how is my money suppose to change that "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "the donations to the correct people would help them rebuild things and rebuild lives"
+        },
+        {
+          "role": "persuadee",
+          "text": "Lives that would surely be displaced again by the terrible violence going on there"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "and with the donations you are helping people relocate as well "
+        },
+        {
+          "role": "persuadee",
+          "text": "I still would choose not to donate, as of currently while tragic the tradgey of the situation being dire may be what needs to occur for the governments involved need to work towards peace instead of war"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So you would prefer that no aid goes to these suffering? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I think different types of aid is needed in this situation "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "and you do not think money would be helpful here? what about for food and rations"
+        },
+        {
+          "role": "persuadee",
+          "text": "I dont, I personally believe it's time countries start solving their own issues."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i'm sorry you feel that way. more people need to care about others. "
+        }
+      ]
+    }
+  ]
+}

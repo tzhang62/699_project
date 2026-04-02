@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-174933_275_live",
+  "persuadee": "user_1493",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 3.4,
+        "conscientious": 4,
+        "neurotic": 3.4,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5.5,
+        "loyalty": 5.333333333,
+        "authority": 4,
+        "purity": 3.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 3,
+        "self_direction": 3,
+        "stimulation": 2,
+        "hedonism": 6,
+        "achievement": 3,
+        "power": 2,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am well, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am good do you have any children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I have two. And you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have two also but mine are grown and gone now "
+        },
+        {
+          "role": "persuadee",
+          "text": "That's nice. How old are they?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "32 and 29 a boy and a girl and 4 grand kids 3 girls and 1 boy ages 6 to 14. Unfortunately they all live far away. And you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh my! That's nice. My kids are 4 and 7. Boy and girl. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That was a hectic but really fun time for me and my kids. Have you ever heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not. What is the charity and what do they do?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am not an expert but I believe they help children in war torn areas to get to safety and make food and medical supplies available"
+        },
+        {
+          "role": "persuadee",
+          "text": "That seems like a really noble cause. I have an affinity for children. I donate a lot of money to battered wives and their children. I spend a lot of time in the shelter for them too. Seems like a great cause!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be willing to donate something to this cause?"
+        },
+        {
+          "role": "persuadee",
+          "text": "With the commitment I made to the shelter, I would not donate at this time."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I can understand that I donate regularly to St Judes Childrens hospital myself. I appreciate your commitment to your cause and it is an important one."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for your recognition. St Judes is such a great cause too. I have donated a few times to them too."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yours is so much more hands on and personal i really admire your dedication because you also donate your time and yourself and it sets a good example for your children to Kudos to you."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you. do you do any volunteer work?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not officially I am kind of the one that even strangers come up to and talk to when something is going wrong in their life and I try to encourage and comfort them and point them to a helping hand if I know of one. Like a shelter or a free counseling place or a food bank."
+        },
+        {
+          "role": "persuadee",
+          "text": "That serves a purpose too! I work with my local goverment in policy development and people like you really make a great impression on the policy that is created. Great job!"
+        }
+      ]
+    }
+  ]
+}

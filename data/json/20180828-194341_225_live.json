@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-194341_225_live",
+  "persuadee": "user_476",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.6,
+        "agreeable": 4.2,
+        "conscientious": 2.8,
+        "neurotic": 4.4,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 4,
+        "loyalty": 3.666666667,
+        "authority": 4.6,
+        "purity": 2.333333333,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, would you be willing to donate a portion of your task proceedings to the charity Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, sorry."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Anything would be welcome and helpful, the charity is essential to ensuring children's rights to healthcare, education, safety, and more. Even something as little as 10 cents would be beneficial to helping a child in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I apologize.  "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Can I ask why you are hesitant to make a donation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I already make numerous donations throughout the year."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's wonderful to hear, however there is no limit to charitable acts. A small amount goes a long way, this donation would most likely go to helping the 1 million Rohingya refugees that are fleeing for their lives in Myanmar and Bangladesh. "
+        },
+        {
+          "role": "persuadee",
+          "text": "No, thank you for asking though."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I wouldn't keep asking if it was not for the importance of the situation. I believe that each of us is part of the solution, and your donation would serve to help those in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think its great you are fundraising, however, my answer is still no."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Millions of Syrian children have grown up facing the daily threat of violence that would greatly benefit from any sort of help. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. A small donation of mere cents can address these deadly problems."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is unfortunate.  I've already given my answer of no and do not appreciate you being so pushy. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I apologize for my pushiness, however I still urge you to think about your position in relation to those in need. If you are not able or willing to make a small donation, would you be willing to learn more about the organization and its work?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I believe you have given quite a bit of information already. I unfortunately will not be donating to your cause. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No need to donate if you are not willing. May I give you our website for you to explore in your free time if you feel inclined?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, thank you."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you for listening, just to reiterate, our group is called Save the Children and I am grateful that you were willing to listen to our organization. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Have you personally donated to this cause?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes I have, and I will actually be donating a portion of my task reward today. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is nice of you."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180723-100855_385_live",
+  "persuadee": "user_61",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 2.8,
+        "conscientious": 3.6,
+        "neurotic": 3.6,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 4.75,
+        "loyalty": 5.333333333,
+        "authority": 4.4,
+        "purity": 5,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 2,
+        "benevolence": 3,
+        "universalism": 2,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 1,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 20,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi...how are you today? The research team is helping an organization called 'Save the Children'. Have you heard of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "im doing well! How about you? I have heard about it but would love to learn more about it"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Im fine thank you. Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow! Thats awesome! "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children has a proven track record of using donations efficiently and effectively. There are several children around us who are below poverty line and needed a helping hand. It would be great if you can make a contribution from your side for this venture."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would love to help in anyway I can. I wish everyone was equally ok and I know that everybit counts"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a great relief that there are people like you who still cares. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh yeah! Many people should be like that"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it may be little as the price of a candy. But it still makes the ripple effect in many lives. "
+        },
+        {
+          "role": "persuadee",
+          "text": "How many people are currently donating?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "42% of their funding is from US.National, State & Local Govs, 20% from UN & Other Multi-Lateral Funding Institutions, 19% from Individuals like you and me, 11% from corporations, 7% from Foundations and 1% from other sources. You can get further details from  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh OK! I will look into that. So what do I need to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok cool! It's nice to know that people are donating to such a great cause"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? The research team will collect all donations and send it to Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Unfortunately I can't donate anything right now"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ohh that is really sad to hear. You can donate as little as you want. But it will make a huge difference for those in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will keep that in mind. When I get my next paycheck I will go to the website and donate. Thank you for filling me in on information regarding the charity"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is very thoughtful of you. Appreciate your consideration of doing such an act for a greater course. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Of course! Hope you have an amazing rest of the day"
+        }
+      ]
+    }
+  ]
+}

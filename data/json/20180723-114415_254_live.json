@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180723-114415_254_live",
+  "persuadee": "user_1908",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 3.8,
+        "conscientious": 3.6,
+        "neurotic": 3,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 4.25,
+        "loyalty": 5,
+        "authority": 4.2,
+        "purity": 6,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 2,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 2,
+        "power": 2,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 75,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever donated before?>"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, For child care."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you aware of Save The Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, It's an is an international non-governmental organisation that promotes children's rights, provides relief and helps support children in developing countries."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great, have you ever donated to this organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I have donated a year before."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "which year was this, was it previously?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have donated on 2017."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much did you donated?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have donated $100"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be willing to donate to this organization again?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, Definitely i will donate this year"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much are you planning to this year?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i will donate more than $100"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great, how soon are you planning to?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate within 3 months"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "would you consider sooner, if it was in increments?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, As soon as i get enough money"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you donate today, even a small portion?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, but i will definitely donate within next two months"
+        }
+      ]
+    }
+  ]
+}

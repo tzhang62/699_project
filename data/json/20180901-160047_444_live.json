@@ -1,0 +1,219 @@
+{
+  "dialogue_id": "20180901-160047_444_live",
+  "persuadee": "user_1563",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 4,
+        "conscientious": 4.6,
+        "neurotic": 3,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5.5,
+        "loyalty": 2,
+        "authority": 3,
+        "purity": 2,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 1,
+        "achievement": 2,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 53,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi. My name is MJ."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, I'm BM"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Nice to meet you. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Nice to meet you too. Interested in how this is going to work."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, I'm here to talk about Save the Children. It's a charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "OK. What exactly does the charity do to save children?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's an international, nongovernmental agency that promotes children's rights in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "So it's not an aid-type of charity, but more like legal work?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No. It helps with education and food, especially for kids in war-torn countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "So it sends food and books to these countries?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. It has great credentials. That's something that's important to me, especially as I have limited amounts to donate."
+        },
+        {
+          "role": "persuadee",
+          "text": "So Charity Navigator gives it a good rating? Don't want to support one that spends a lot on administrative or fundraising costs."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree with you! It doesn't spend a lot on administrative costs. I'm very particular about that, too."
+        },
+        {
+          "role": "persuadee",
+          "text": "What percentage of donations go to the actual countries then?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm going to have to look that up. Give me a sec."
+        },
+        {
+          "role": "persuadee",
+          "text": "No problem. Also curious how much they gave out in past year or so."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "86% goes to program services. I'm going to donate $1 of my earnings on this HIT. It's less than the cost of a cup of coffee these days."
+        },
+        {
+          "role": "persuadee",
+          "text": "What countries have they given money too?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Syria is a big one. There are kids that are under the daily threat of violence. Mainly developing countries in war zones."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll probably look in to the charity a little more before deciding to donate."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Think about donating a little bit of your HIT.  50 cents?"
+        },
+        {
+          "role": "persuadee",
+          "text": "50 cents isn't going to help much, but I like to make sure any money I give is well spent."
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I assure you it is. I know it isn't much. I can't afford to give a whole lot either, but the cause matters to me."
+        },
+        {
+          "role": "persuadee",
+          "text": "Like I said, I might donate something down the road. There are a lot of causes out there."
+        }
+      ]
+    }
+  ]
+}

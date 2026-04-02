@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180807-034917_827_live",
+  "persuadee": "user_1605",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2,
+        "agreeable": 1.6,
+        "conscientious": 4.6,
+        "neurotic": 2,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4,
+        "loyalty": 3.666666667,
+        "authority": 2.2,
+        "purity": 2.666666667,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 6,
+        "power": 4,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, Save the Children looks like an interesting organization."
+        },
+        {
+          "role": "persuadee",
+          "text": "i would like to know more about it"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "and do they have a website ?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They do, it is  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "thanks i will definitely check it out"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They also promote children's rights and provide relief when needed."
+        },
+        {
+          "role": "persuadee",
+          "text": "and where does the money go if i do donate ? Straight to the organization ?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it goes straight to the organization, where it can be used to help many children."
+        },
+        {
+          "role": "persuadee",
+          "text": "because some organizations do not divide the money properly"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This organization has been checked by some groups, and they divide the money properly. There's nothing bad about donating to this organization."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will certainly consider it"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have read about children dying from hunger, and the donations made to this group have saved many others like them."
+        },
+        {
+          "role": "persuadee",
+          "text": "that is just wonderful, i love hearing stories like this"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah me too, children in Syria have to grow up facing threat of violence everyday, in the first two months of 2018 there were 1,000 children who were killed or injured."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh man i was not aware of this"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah it's pretty bad, and the donations can make a big difference, just think about all the snack food you buy, you could skip a week or two and make a donation from that."
+        },
+        {
+          "role": "persuadee",
+          "text": "i hardly eat snacks but you have a point"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hope you make a really good donation as the donations will go to a trusted fund where it will help many children."
+        },
+        {
+          "role": "persuadee",
+          "text": "i sure will "
+        }
+      ]
+    }
+  ]
+}

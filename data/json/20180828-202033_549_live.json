@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180828-202033_549_live",
+  "persuadee": "user_891",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.6,
+        "conscientious": 3.4,
+        "neurotic": 5,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 4.75,
+        "loyalty": 2.333333333,
+        "authority": 2.4,
+        "purity": 3.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 3,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 12,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi I am in need of donations for Save the children how much would you like to donate now?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi. I can donate $2."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great. Your donation will get to the save the children foundation by the research team."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's great. Thank you. "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Just for reference the reason we do this is because millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Can you tell me if my $2 donation will be able to cover a specific item or service for a Syrian child? "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do know that it goes towards children's rights to health, education, safety, etc."
+        },
+        {
+          "role": "persuadee",
+          "text": "who is the research team?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can find out that information at  URL there is an email there as well as other information on where your donations goes and for what it is applied too."
+        },
+        {
+          "role": "persuadee",
+          "text": "okay. thanks for that information. I don't see any other explicit directions here in the task description and am a little perplexed about next steps."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think we have to take 10 chat turns each. "
+        },
+        {
+          "role": "persuadee",
+          "text": "okie doke. aquarius. 39. democrat. suburbs. artist. mother. you?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not sure what all those words meant im assuming morse code..lol me.38.mom.warehouse.demo.suburbstoo"
+        },
+        {
+          "role": "persuadee",
+          "text": "lololol, it was like, all about me in one-word sentences. :D to expand, i'm an artsy fartsy lefty almost 40 year old with toddlers and I get stoned and do this for extra cash after they go to bed at night. you?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "A little of the same i guess. No stoner though.my son is autistic so all my attention goes to him. lol"
+        },
+        {
+          "role": "persuadee",
+          "text": "mine is four and  SPD and definitely neuroatypical and has pragmatic language delays. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Its crazy how many children these days have some sort of learning disability. They say its not something in vaccines or this gmo food that everything is made of but i beg to differ. somethings up because back in our day it was seldom a kid with a disability. they are everywhere now"
+        },
+        {
+          "role": "persuadee",
+          "text": "I know. It's really strange and scary. And I feel like sometimes maybe it was our fault. Like, I remember all the time eating microwave foods with the plastic wrap all over them, and microwaving tupperware. Our moms were doing god knows what with Pine Sol and Palmolive and Johnson's Baby Powder....!!!!!!!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Girl yes. I agree. Its alot of everything. all the technology,radiation,unhealthy habits. our generation went through change of everything. from no cell phone to cell phones as small as pens. from 8 tracks to mp3 and ipod. from no internet to survive you have to have internet. i was thinking about how we have seen it all in our lifetime."
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, yes. we are the ones who went from analog to digital! like, we didn't have car seats growing up, we just tumbled around in back! like, it's a miracle we are even here! we really have. we saw the end of apartheid and the fall of the berlin wall, my god"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yep i know thats right. Well it was nice talking to you. I hope you have a good night message me if you want helpforbraylen at gmail dot com"
+        },
+        {
+          "role": "persuadee",
+          "text": "bless you! you take care of yourself!! <3"
+        }
+      ]
+    }
+  ]
+}

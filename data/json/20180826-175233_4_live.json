@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-175233_4_live",
+  "persuadee": "user_1120",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 5,
+        "conscientious": 4.6,
+        "neurotic": 1.6,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5.25,
+        "loyalty": 3,
+        "authority": 5,
+        "purity": 4,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 3,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 3,
+        "power": 6,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 35,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm great. How about yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing great, thanks. Do you donate at all?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do donate sometimes, yes."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that's great, have you ever donated to save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have donated a couple of times; like for the St Jude's Hospital, red nose day and March of Dimes.I do what I can to give back."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is really great. I know how hard it can be to give, but it's amazing how a small amount can make such a big difference"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is very true. If more people gave, even it's a small amount, it truly adds up and can make a difference. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are very right. And the children are the ones who need it the most!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Absolutely, they are the future generation and it's imperative that they are nurtured and looked after."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I completely agree! And save the children really focuses on ensuring the children get the money that is donated"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's great. Could you tell me more about this charity?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is an organization that helps children from all over the world, such as the millilns of syrian children living through war"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds amazing. How are the proceeds distributed?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they are credible and ensure the money they get goes to the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "How would you go about donating to this cause?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can go to the website  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Awesome, I'll head over there right now and support it thank you."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "great! how much do uou want to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can donate a dollar for now since I don't have much right but I feel obligated to at least donate something."
+        }
+      ]
+    }
+  ]
+}

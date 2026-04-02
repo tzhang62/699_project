@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-071757_571_live",
+  "persuadee": "user_1178",
+  "donation": 0.15,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3.4,
+        "conscientious": 3.4,
+        "neurotic": 2.4,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 5,
+        "loyalty": 3.666666667,
+        "authority": 3.6,
+        "purity": 2.333333333,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello. There?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi there. I have been seeing those St Judes commercials lately.  "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's nice. Have you ever donated to any charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have I have never given money though because I'm broke lol. I give blood regularly. What about yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I regularly donate some money or things to children's charity"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's awesome! I hate seeing kids going through that stuff. Its terrible. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. But we have to help them to support their lives"
+        },
+        {
+          "role": "persuadee",
+          "text": "Very true! Ever since I had my daughter It really saddens me to see kids hurting. The charity does such great work though. We have a children's hospital where I live and there is a guy that dresses up like batman for the kids.."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Haha. So the kids will enjoy seeing him.  And i too see some people who helps the children and children's charity everyday"
+        },
+        {
+          "role": "persuadee",
+          "text": "He has the full get up. Bat mobile and everything. Do you have kids?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have two sons. They are married. What is your daughter doing.?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh nice I always wanted a son. My daughter is in the living room reading. She is six."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's nice. You always make her to help some children and children's charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you have any grand kids?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. I have. They have helping tendency."
+        },
+        {
+          "role": "persuadee",
+          "text": "How do they help you?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They help for children's charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh that's amazing! I need to get mine to do more things like that. What do they do to help? Maybe I can get mine to do the same."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You try to help someone through website. But be aware, there might be some fraudulent "
+        },
+        {
+          "role": "persuadee",
+          "text": "I am sure there are some frauds out there. Well that's good that they help. My daughter is in girl scouts and they called the bingo numbers for a nursing home. "
+        }
+      ]
+    }
+  ]
+}

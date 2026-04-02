@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180829-090546_237_live",
+  "persuadee": "user_1349",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.6,
+        "agreeable": 4.4,
+        "conscientious": 4.4,
+        "neurotic": 1.2,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5,
+        "loyalty": 4.333333333,
+        "authority": 4.2,
+        "purity": 4.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi There"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am doing good. How about you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing well, thank you for asking."
+        },
+        {
+          "role": "persuadee",
+          "text": "What do you think about the donation task?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think it's very interesting.  I've never been a part of a task like this before.  You?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Me neither and the incentive is good as well"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree! What are your thoughts...would you be willing to donate some of your payment for this towards Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes definitely, I think it is a very good cause."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's awesome!  I feel exactly the same. I think I'll donate at least $1 towards it.  How much will you donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't mind donating $1 either"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's really great!  It's wonderful to know that there are other people out there who care about causes like this =)"
+        },
+        {
+          "role": "persuadee",
+          "text": "Definitely. It is a small step but hopefully it will encourage others to think about donating as well."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree.  Small steps are always needed to produce big results.  Every little bit helps in these cases.  I think sometimes people forget that.  I certainly hope it will help motivate others to donate as well!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. So do you participate in other charity activities as well?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do! I participate in a kidney walk and an alzheimer's walk in my area, I also donate food, blankets and toys to a local animal hospital a few times per year. I look for small ways to make a difference as well such as shopping Amazon Smile so that a percentage of my purchases goes to the charity of my choice.  How about yourself?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thats commendable. I have volunteered at a local animal shelter in the past and am currently helping a few immigrants from my country translate so that they can communicate."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's wonderful!  You're providing such an important service for people, I'm really happy to hear that!  I know that those you help are incredibly grateful for it."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well I have gone through some tough times when I moved to the country so am trying to make it a little easy for others."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's so lovely!  Even though many have found themselves in similar circumstances, not all are as motivated as you are to help.  So, it's really commendable that you choose to do so.  I hope that contiunes to go wellf or you and that you are able to help many people through your generosity =)"
+        },
+        {
+          "role": "persuadee",
+          "text": "So do we agree on both of us donating a $1"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I certainly agree to that =)"
+        }
+      ]
+    }
+  ]
+}

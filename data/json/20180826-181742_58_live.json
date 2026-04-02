@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180826-181742_58_live",
+  "persuadee": "user_1784",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 3.4,
+        "conscientious": 2.8,
+        "neurotic": 3.4,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5,
+        "loyalty": 4.666666667,
+        "authority": 5,
+        "purity": 4.666666667,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 5,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 25,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello, are you interested in charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i am are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "of course i am, do you know save the children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no can you tell me a little about it"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "of course, save the children is a non-profit organization that helps the children all over the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "that sounds great. i feel like i need to do something like that"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "are you interested in helpin childrens?"
+        },
+        {
+          "role": "persuadee",
+          "text": "how can i help them?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you can help them by donating, do you want to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "how long have you been donating for?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "several years now, different organizations. do you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "what other organizations? i donate sometimes."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "when i see or when they ask me i help, are you willing to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i need a little more information, if thats not too much to ask?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no of course, what you need to know?"
+        },
+        {
+          "role": "persuadee",
+          "text": "what exactly does the charity do for children?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they feed them , buy clothes, cure them, and take them to schools. "
+        },
+        {
+          "role": "persuadee",
+          "text": "how much can i donate?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "every amount is desirable, you heart would know."
+        },
+        {
+          "role": "persuadee",
+          "text": "is 20 dollars okay?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes of course, are you willing to donate such money?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i am"
+        }
+      ]
+    }
+  ]
+}

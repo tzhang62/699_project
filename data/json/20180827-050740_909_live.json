@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-050740_909_live",
+  "persuadee": "user_2225",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 3.8,
+        "conscientious": 2.2,
+        "neurotic": 1.8,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 1,
+        "purity": 2,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 1,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 76,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Feeling great.  Just got back from the gym"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "nice! I would like talk to you about a charity today. Do you donate at all?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm pretty poor.  If I have money I try to donate to charities that I like."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am in the same boat. Have you heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No.  I don't believe I have."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's an organization that raises money for children all over the world in need, such as children from war torn countries like syria"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would not be interested in a charity that only targets children."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "See, I believe that the children are our future. If we don't help them now, they won't have the life they deserve. One could be the next president or something!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've lived for 76 years and have only experienced two reasonably good presidents.  The way things are going I don't expect to experience any thing close to that again."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ha, well maybe not the best example currently...but a few cents can go a long way"
+        },
+        {
+          "role": "persuadee",
+          "text": "My few cents would never go toward a children's charity.  If I have anything it will go to homeless shelters, food pantries and environmental causes."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do agree the money should go more towrads the whole family, but some children have lost their families, and have been left with nothing. They may end up being homeless and going to food pantries. Maybe we could prevent that from happening"
+        },
+        {
+          "role": "persuadee",
+          "text": "That would be real low on my list of priorities.  People that demand perfect victims can donate to children's charities; I don't do that."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well i hear you. I think that any donation to anyone is helpful in this world. It should be specialized"
+        },
+        {
+          "role": "persuadee",
+          "text": "I prefer to prioritize charities where lots of people don't like the victims.  Most people (unlike me) seem to like children so those charities don't have any trouble."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You make a very good point, sir, but what if everyone felt that way! then the children would get nothing!"
+        },
+        {
+          "role": "persuadee",
+          "text": "That really wouldn't bother me at all."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "well like I said, any donation is a good donation. thank you for donating"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not donating to your children's charity.  How much are you donating?"
+        }
+      ]
+    }
+  ]
+}

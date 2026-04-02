@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180828-194258_519_live",
+  "persuadee": "user_2053",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.2,
+        "conscientious": 5,
+        "neurotic": 3.6,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 4.5,
+        "loyalty": 2,
+        "authority": 3,
+        "purity": 3,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 2,
+        "benevolence": 3,
+        "universalism": 3,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello....how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, how's it going? I'm not bad, tired though"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I feel the same. It's been a long day."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah... so what are we supposed to talk about, as far as social issues?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, there is a charity called Save The Children that is desperate for donations no matter how small to help children in war torn and third world countries. How do you feel about that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've heard about the organization. I guess I would be willing to make a small donation towards the org, but I wish the process of how the money gets to these countries was more transparent"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know what you mean but I'm willing to donate a little. I keep thinking that if everyone just gave $1 how that could add up to really help some poor kids. I was lucky to have everything I needed when I was growing up. I would like to try to help someone else."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, I grew up pretty poor, not third world poor, but I know what it\\'s like to go hungry. It\\'s terrible and there really is enough wealth in the world to \"solve\" poverty. Honestly governments and corporations could work together to do this, but yeah, every person donating say $1 a day of course makes a difference too"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much would you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment which is $2."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll donate $0.10."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok, thanks! The research team will collect all donations and send them to Save The Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Awesome, thanks for chatting."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks, have a nice day!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You too. Bye!"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think we have to chat a bit longer. I think we're supposed to each do 10 chats and we've only done 7."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh ok, it says to go until a donation agreement is reached. How much will you donate? "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm willing to donate $1."
+        },
+        {
+          "role": "persuadee",
+          "text": "You're very generous. 1/2 your payment. Going by the tithing rule (10%), I should have donated $0.20. :)"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I just feel that I like to share since it is money I didn't expect to make in the first place. There's always someone out there who has it worse than I do by far and if $1 helps it will make me feel good to help even just a little."
+        },
+        {
+          "role": "persuadee",
+          "text": "True, true, that makes sense. I guess I'm more pragmatic. Sure, there are people out there who have it relatively worse than us, but it's still a struggle, and I can't justify giving up half my earnings. I mean, for me, this is my side income (Mturk). Anyway, hope we're close to 10 chats"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We finally did the 10 chats! Thanks for your donation! Every little bit does help. Goodbye!"
+        }
+      ]
+    }
+  ]
+}

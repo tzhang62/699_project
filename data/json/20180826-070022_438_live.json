@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-070022_438_live",
+  "persuadee": "user_198",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 5,
+        "conscientious": 2.8,
+        "neurotic": 1,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 6,
+        "loyalty": 4,
+        "authority": 3.8,
+        "purity": 4,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 1,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "HI.Do you know about Save the Childre organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've heard of them but other then that no not much how about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have.They help children in need"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, that's a noble cause don't you think"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of course.I have seen kids dying of hunger in those countries at war.It breaks my heart"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can imagine, that is horrible..... to not be able to eat, or drink, and worry about being sick all the time"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are children.They did not ask fot this."
+        },
+        {
+          "role": "persuadee",
+          "text": "well, I can't imagine anyone would much less a child...."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much money do you spend on candy?"
+        },
+        {
+          "role": "persuadee",
+          "text": "not much maybe a couple dollars every few months"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well that can make a difference in a children life"
+        },
+        {
+          "role": "persuadee",
+          "text": "I donate sometimes well, to other charities"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This one ensure that children get the money"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's always good, it's not good to donate somewhere that they don't give to what they're supposed to be donating to"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of course not.Many children in war zones are struggling "
+        },
+        {
+          "role": "persuadee",
+          "text": "Horrible, I know..... war is like adults acting like children but worse because they know they're not showing regard to the people suffering"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you commit to the cause?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Of course I'll donate something"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how much are you willing to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll donate $0.05"
+        }
+      ]
+    }
+  ]
+}

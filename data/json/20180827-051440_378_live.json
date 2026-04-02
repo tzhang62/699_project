@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180827-051440_378_live",
+  "persuadee": "user_855",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 3.2,
+        "conscientious": 3.4,
+        "neurotic": 3,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 3,
+        "loyalty": 4.333333333,
+        "authority": 4.4,
+        "purity": 3.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 3,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 7,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello there! How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi..."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Fine...what about you..?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Doing well myself. But am upset about something I just learned"
+        },
+        {
+          "role": "persuadee",
+          "text": "Why....What's happen and which think do you get upset...?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In the first two months of 2018 alone over 1,000 Syrian children died or were injured due to intensifying violence and war. This makes me so anger and sad! That innocent children are being harmed over something they have no control over!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yea...I am also feel bad that incident..."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I fell so bad about it also. That is why I am going to donate a small amount to the Save The Childrten charity. Did you know they are actively providing shelter and food to these children in active war zones? Its a wonderful charity. And can help these poor children in such a big way. Would you also like to donate a very small amount?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok ....what kind of charity to provide a donation...?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Its called Save The Children. Here is their website  URL       How much of your payment today (.30) would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yea...I was donate the charity of save the children....."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation will be directly deducted from your task payment. You can choose any amount from .01 to all your payment today. How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "If did they amount was 0.."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "your payment today is .30 cnets. how much of that would you be willing to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I was donate the amount of 10 cents......"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wonderful! I am also going to donate .15 cents. So that will be a total of .25 being donated in this conversation alone. It will help these children in a big way."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yea...It was feel good...what's about you...?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I feel very good donating to this charity. I hope someday these children will be free from all of this violence"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yea..It's nice too hear...."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have a nice day!"
+        }
+      ]
+    }
+  ]
+}

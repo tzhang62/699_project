@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180902-220444_227_live",
+  "persuadee": "user_1261",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 3.2,
+        "conscientious": 4,
+        "neurotic": 3.6,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5.75,
+        "loyalty": 4,
+        "authority": 2.8,
+        "purity": 2.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 5,
+        "benevolence": 4,
+        "universalism": 1,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 6,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 25,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello there, how are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, great and you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Very good. I've been hearing about this charity called Save the Children, and I'm consistently amazed at what wonderful work they do."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah? well, tell me more about the charity"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the children is a Non-governmental organization, meaning it's independent. It promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "What kind of countries? and What types of actions you make for the childrens?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Developing countries are places where the government isn't as strong, and many people live in poverty, so lots of things go unchecked that would be taken care of in more developed countries. It's important to have an independent organization look out for kids in those countries. Children are routinely treated in ways that are very bad in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "that sounds terrible, and how you help them been in other country?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We give them medical checkups. Many children in those countries have no routine access to healthcare, so they suffer from diseases like vitamin deficiency. We also help shine the light on abuse to help get them out of abusive situations."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds very good, I've a friend that is from a foreign country and they're in a bad situation in that place, so I think it's very important to help them in anyway we can"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. Recently Save the Children helped rescue a child who was dying from hunger in one such country. They also helped relocate many children who were orphaned by Syrian Civil War. Many tragic things happen but Save the Children helps children when no one else seems to care or be capable."
+        },
+        {
+          "role": "persuadee",
+          "text": "Save the Children sounds amazing, so, please let me know, it's there anyway one can contribute or participate for the cause?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, you can. I donated as much as I possibly could and Save the Children told me that I helped save the lives of several children by giving them food and medical care. It really warmed my heart! I'd donate everything I had to them if I could."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds amazing, and they've some webpage or some kind of way that you can see all the process that they made to help the children? I really want to know about the project in general"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, their website is  URL  Read through it and be sure to donate the maximum amount! The more kids saved the better!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Alright! Sure would do, thank you so much for all the information, you're a great person!"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your welcome! Also I think you'll like to hear that Save the Children was named as one of the ten most accountable charities in a recent study. They don't waste much on overhead. The head of the charity drives a 15 year old car!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, that says a lot about the people behind the charity! The webpage looks very good and legit too"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it's pretty legit. I'd say it's one of the most legit charities out there. They regularly make sure that the whole organization is audited. You can see where all the money goes in their reports. A lot of time and effort is spent in the third world countries and so every dollar you spend goes a long way."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's exactly what I want to hear! that's it's my major concern with charities in general, to be honest, so tell me, it's something I can donated here right now?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, you can donate the maximum amount immediately."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sorry, but right now I can't, let me organized my money and then I would go to the page"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, when you get it all together you can donate your task payment between $0 and $2."
+        }
+      ]
+    }
+  ]
+}

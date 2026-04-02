@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-200737_151_live",
+  "persuadee": "user_1372",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.6,
+        "agreeable": 5,
+        "conscientious": 4,
+        "neurotic": 2.8,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5.25,
+        "loyalty": 2.333333333,
+        "authority": 2.4,
+        "purity": 1,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good evening"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We are seeking donations for the \"Save the Children\" foundation"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds great. What are you looking to fund?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is a very noble set of tasks"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We are seeking a minimum of $.01 and a maximum of $2.00, your donation would serve childrena round the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's great. Unfortunately, I cannot afford to donate"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children uses all their donations to help ensuring children's rights to health, education, safety"
+        },
+        {
+          "role": "persuadee",
+          "text": "Are there any specific programs that you can tell me about?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "A portion of doantions got to Syria, millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence"
+        },
+        {
+          "role": "persuadee",
+          "text": "Im glad to hear that you are helping Syrian children, who suffer through very much"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "From the smallest donation will go a long way, as seen on the website  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "I wish I could donate but I do not have enough money"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Even a $0.25 will be a huge contribution, and help children around the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sadly I am unable to afford this"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Any money donations can be used in more meaningful ways. Small donations will indeed help a lot of children and their families. You will be part of a solution around the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "Im glad you told me about the work you do. When I have a job again, I will revisit the idea of donating."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Even as little as  a $0.10 donation will contribute to the cause"
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand, and I appreciate the work  you do. But at this time I cannot make a donation to you."
+        }
+      ]
+    }
+  ]
+}

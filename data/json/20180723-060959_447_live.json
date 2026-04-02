@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180723-060959_447_live",
+  "persuadee": "user_254",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 3.2,
+        "conscientious": 3.6,
+        "neurotic": 3.8,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 5.25,
+        "loyalty": 5.333333333,
+        "authority": 5.4,
+        "purity": 5.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 1,
+        "benevolence": 2,
+        "universalism": 1,
+        "self_direction": 2,
+        "stimulation": 1,
+        "hedonism": 2,
+        "achievement": 1,
+        "power": 2,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 26,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 9,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are you doing this morning?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I AM GOING TO WORK"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm about to do the same. Would you like to donate some or all of your payment to a charity called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "YES. I  WILL DONATE THE CHARITY FOR THE CHILDREN."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great to hear! I bet you'd like to hear some information about the charity wouldn't you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "WHAT ARE DOING ABOUT"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Almost 5.6 million children die each year due to malnutrition and other preventable causes, Save the Children provides health and nutrition for these kids to keep them healthy."
+        },
+        {
+          "role": "persuadee",
+          "text": "YES. I WILL TRY TO MY BEST OF THE CHILDREN LIFE TO SAFE."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much! How much of your payment would you like to donate to Save the Children? You can donate any amount up to your payment amount."
+        },
+        {
+          "role": "persuadee",
+          "text": "I HAVE DONATE THE 50,000"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok great, last year in 2017 Save the Children was able to help over 155 million kids in need! Isn't that great?"
+        },
+        {
+          "role": "persuadee",
+          "text": "YES..THAT IS VERY GREAT"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well the research team will collect all donations at the end and send it directly to Save the Children so you won't have to do anything additional."
+        },
+        {
+          "role": "persuadee",
+          "text": "YES.. THIS IS VERY GREAT IDEA."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think so too. With less money than you would spend on lunch today you can do so much to help the needy kids in the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "OK...I WILL TRY IT."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "And your contribution is gonna do so much to help these kids, it's that exciting knowing that you're gonna be doing so much to help them out?"
+        },
+        {
+          "role": "persuadee",
+          "text": "VERY NICE. THAT IDEA."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well thanks a lot for talking to me and making your donation, the kids will really appreciate it. I hope you have a great day at work!"
+        },
+        {
+          "role": "persuadee",
+          "text": "THANK YOU FOR YOUR COMPLEMENT."
+        }
+      ]
+    }
+  ]
+}

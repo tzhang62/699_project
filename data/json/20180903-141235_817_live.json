@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-141235_817_live",
+  "persuadee": "user_615",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 4,
+        "conscientious": 3.8,
+        "neurotic": 4.8,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 5.75,
+        "loyalty": 2,
+        "authority": 2.2,
+        "purity": 1,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 6,
+        "achievement": 1,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am doing all right! It's a nice day! We got some rain today."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh really, nice and sunny where i am. Happy Labor day....."
+        },
+        {
+          "role": "persuadee",
+          "text": "Happy Labor Day as well! Do you have a favorite movie?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yea a old movie made in 1985 called The Last Dragon, and you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "The Lion King is my favorite movie. Came out in 1994. What's the last movie you watched?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Cheaper by the dozen, have you heard of a charity called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I believe I have? It sounds familiar."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is a great charity!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure is, would you like to donate part of your funds from this task from $0 to $2.00?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate $0.5"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok so would like to donate $0.50 correct?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes that is correct."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok thanks just type in your donation at the end of the task....You have a nice day..."
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay. Thanks! Have a nice day as well!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ok you too"
+        },
+        {
+          "role": "persuadee",
+          "text": "Goodbye and good luck!"
+        }
+      ]
+    }
+  ]
+}

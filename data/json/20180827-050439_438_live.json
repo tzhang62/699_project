@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-050439_438_live",
+  "persuadee": "user_680",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 3.4,
+        "conscientious": 3,
+        "neurotic": 3.4,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.75,
+        "loyalty": 4.666666667,
+        "authority": 4.8,
+        "purity": 4,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 3,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 3,
+        "power": 3,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 35,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 10,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi.are you a member of any children charity?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am not a member, but I am interested in donating, what about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am an member of one children charity."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "so interesting, what do they work on?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, we save children's life."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What is its name?"
+        },
+        {
+          "role": "persuadee",
+          "text": "the name of our charity is Children's Home"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good, have you heard about the charity \"Save the Children\"?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I know it.but not too much."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is an international organization, working in 120 countries. They work on health and hunger mainly"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, you are right.Have you donate to any charity before?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes I used to donate here and there, since I\\'ve started working on MTurk, I have donated through HITs. I donated to \"Save the Children\" before. They are very transparent with their financial reports"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's really a great job."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, they are also connected to some big companies like IKEA and Disney"
+        },
+        {
+          "role": "persuadee",
+          "text": "Really, we are also trying to connected like that charity."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, You can donate at the end of this task. I donated $0.50 and $1 before and it did not even hurt my payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I also gave some dollar."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much for you time and attention. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you.I feel glade to have a conversation with you."
+        }
+      ]
+    }
+  ]
+}

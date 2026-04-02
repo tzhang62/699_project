@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-182632_141_live",
+  "persuadee": "user_469",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3,
+        "conscientious": 4.6,
+        "neurotic": 3.6,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 4,
+        "loyalty": 1.666666667,
+        "authority": 4.2,
+        "purity": 5,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 2,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 35,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! It's nice to talk to you. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi! Nice to talk to you too! "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This may seem like a strange question, but have you ever heard of the charity \"Save The Children\"? It\\'s an organization that provides relief to children in developing countries and promotes their rights."
+        },
+        {
+          "role": "persuadee",
+          "text": "Actually yes, I have heard of this organization. I believe they have a good reputation. "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They do. There are a number of similar organizations but Save The Children is probably the one with the highest reputation. They do a great job and make a serious impact on a lot of lives that might otherwise be lost. They reduce a LOT of suffering."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know how they use the money? Does it go directly to children and their families? Or does it go to a \"hand out\" type of administration? "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They say that independant audits show that 9 out of 10 dollars donated go to programs. They do their best to keep their administrative costs low to maximize how much goes to help."
+        },
+        {
+          "role": "persuadee",
+          "text": "I do like that. It is important when I consider my giving that the money goes as directly to the afflicted people as it is able. I don't like wastefulness of advertising or self promotion. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Why I ask is that the study has given you an opportunity to donate to the organization. Do you think you would like to donate? The research team would collect the donations and pass them on. The donation would from from your task payment, but every dollar helps."
+        },
+        {
+          "role": "persuadee",
+          "text": "How much, ideally, would you be looking for me to donate? "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think a dollar would be very generous. That's what I would suggest. I wouldn't want to ask you to give up all your reward."
+        },
+        {
+          "role": "persuadee",
+          "text": "It is such a small amount I think I could do better than a dollar. Do you ever know what part of the world your donation ends up in? "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "My research shows they do things all over the world, but I would expect that right now they're concentrating on war zones with lots of refugees, like Syria and several places in Africa where there's fighting."
+        },
+        {
+          "role": "persuadee",
+          "text": "That would be a great use of their resources. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There are thousands of Syrian children who have grown up in refugee camps, never knowing home. If nothing else, the organization can make their lives a little more bearable until the poltical situation can be resolved and they can go back."
+        },
+        {
+          "role": "persuadee",
+          "text": "It is all just so terrible. It just all seems like such a huge problem that one individual could barely make a dent in the problem. I would like to contribute though. I suppose every bit helps.  "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's one of the nice things about organizations like Save The Children - our small efforts gather together and become something meaningful. That's the best way to get big things done, I think."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate the full 2 dollars. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think you're doing a great thing. You're a really generous person. I'm sure all those children that money will help would thank you too if they knew you were doing that."
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope so. I wish I could do more. "
+        }
+      ]
+    }
+  ]
+}

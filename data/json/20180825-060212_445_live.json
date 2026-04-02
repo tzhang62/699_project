@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-060212_445_live",
+  "persuadee": "user_1270",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.8,
+        "agreeable": 3.8,
+        "conscientious": 2.2,
+        "neurotic": 3,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 4,
+        "loyalty": 3.666666667,
+        "authority": 5.6,
+        "purity": 6,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 1,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 1.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 50,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Fine. What do you know about the charity? What have you heard people say or have seen online about the charity?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children helps provide essential basic needs providing for their health, safety, and education internationally. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Have you gone to a charity rating site to check on it? I have not. I want to be assured that overhead costs are minimized."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "As of Feb 2018 they were rated 97% transparant and an 88% total rating. They save children from horrible fates like starvation. Something simple and easy to fix. No child should ever lose their life for lack of food."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'd prefer a secure food donation that directly transports to the areas the children live in instead of handing over to government officials. I feel that using money to but food directly in their cities is best."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children donations go straight to the needy. There is a lack of support for children in developing countries, especially in war zones. For instance, millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am willing to agree to 5 percent of my income for 6 months about 800 dollars."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is incredibly generous! We all play a role in helping this cause save lives. \"How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate 10 cents."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you! You donation combined with others always makes a difference."
+        },
+        {
+          "role": "persuadee",
+          "text": "I feel good about this. How much do you agree to?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will match your donation. Feel free to puruse  URL for more information."
+        },
+        {
+          "role": "persuadee",
+          "text": "o.k. 20 cents for now agreed and regular for 6 months, o.k.?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree to those terms."
+        },
+        {
+          "role": "persuadee",
+          "text": "o.k. let's say 1600 dollares total, o.k.?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. It is great that we are willing to share with the needy."
+        },
+        {
+          "role": "persuadee",
+          "text": "o.k. agreed 1800 dollares done"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "16.00s was agreed. Thank you for participating!"
+        },
+        {
+          "role": "persuadee",
+          "text": "o.k. task done"
+        }
+      ]
+    }
+  ]
+}

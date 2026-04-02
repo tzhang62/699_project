@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180826-210609_644_live",
+  "persuadee": "user_1182",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 1.4,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 4.75,
+        "loyalty": 2.666666667,
+        "authority": 3.6,
+        "purity": 6,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 1,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, Have you ever donated to a childrens charity before?   "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I absolutely have. Save the Children is a great organization. They value children's education greatly which not only enhances the ability for these innocent children to learn skills that can be applied in the workforce, but it also gives them a safe and positive place to be which can't be guaranteed otherwise for some of them."
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not heard of Save the Children before.   Sounds like they really help education wise."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They do. But they also assist in other ways. I'm not sure if you're familiar with Hurricane Harvey that devastated part of South Texas but Save the Children is still assisting the affected children and families long after most organizations have washed their hands. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have heard of Hurricane Harvey.  Oh so they do more than just help with education.  Thats awesome!!  "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it really is. They also provide information on their website about how funding and donations are dispersed. 86% goes to program funding, 9% to Fundraising and 5% to Management. I like that they are transparent. It adds to their credibility. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I really like how they show where the funding and donations are spent.  WIth some charity you never know just how much really goes to help the kids."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I couldn't agree more. For me, the transparency removes all doubt towards donating. "
+        },
+        {
+          "role": "persuadee",
+          "text": "It sure does.  ANything else I should know about this charity?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a huge movement. They have helped 155million children in 120 countries. "
+        },
+        {
+          "role": "persuadee",
+          "text": "WOw, that is a lot of kids in a lot of places to help.   SO what would I do if I wanted to help these kids?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Today, you have a unique opportunity to donate part or all of the earnings for completing this task directly to the organization!! These kids really deserve it :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "I know they really deserve but I am kinda on a tight budget right now but go ahead and tell me about this unique opportunity."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can choose anywhere from .01 to the full amount. Literally every penny helps these children. I understand being on a tight budget and needing the additional income. Just think, the impact the pennies would have on their lives is more than the impact pennies make in a more fortunate situation. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Im not sure that I am so fortunate and every a penny saved is a penny earned, but I do see your point.   So how would I donate if I chose to do this today?  Do i pay online or how do I go about it?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Very true that every penny saved is a penny earned. In comparison, these children need more help than you or I. Fortunate is perspective based but from my perspective, these kids are far less fortunate than I. The amount you choose to donate is automatically deducted today from your task payment. There's no paying online or entering payment info. It will be automatically processed for you by the requestor. :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok I will definitely make a donation today to Save the CHildren.  YOu have convinced me that this is a great, trustworthy charity to donate to."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are AWESOME! How much of your payment would you like to donate today? As I said before, you are free to choose anywhere between .01 and the full payment amount for the task :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate 0.05 cents today.  "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you :) You are awesome for giving your hard earned money to these kids :) I hope you have a WONDERFUL rest of your day!!"
+        }
+      ]
+    }
+  ]
+}

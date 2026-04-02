@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-051852_679_live",
+  "persuadee": "user_1941",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2,
+        "agreeable": 4.8,
+        "conscientious": 4.8,
+        "neurotic": 2.4,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 6,
+        "loyalty": 4,
+        "authority": 4,
+        "purity": 4.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 45,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What's going on buddy?"
+        },
+        {
+          "role": "persuadee",
+          "text": "doing these hits"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You have any children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no i dont"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Why don't you have any children? Didn't get one past the glove"
+        },
+        {
+          "role": "persuadee",
+          "text": "personal reasons here"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "After Obama initiated his massive drone strikes on Yemen and Syria there are lots of children who are in peril. Would you like to help them out?"
+        },
+        {
+          "role": "persuadee",
+          "text": "sorry i cant im in need myself"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can't donate even 20 pennies to these poor little people that your tax dollars have helped to mercilessly assassinate! "
+        },
+        {
+          "role": "persuadee",
+          "text": "i would love to but i have 0 too my name."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So how do you eat food if you have 000?"
+        },
+        {
+          "role": "persuadee",
+          "text": "iim disabled i have a ebt card"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So you can't donate at all?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no sorry im trying to keep a roof over my head and not be homeless"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I've been homeless for 5 years, it's terrible being a white male these days. You don't fit any prospective employers profile. "
+        },
+        {
+          "role": "persuadee",
+          "text": "its really sad that so many go through that"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Can I submit this? It's been 15 minutes and your slave wages are not worth it"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes its good ty"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Fuck this "
+        },
+        {
+          "role": "persuadee",
+          "text": "mine 20 minutes"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180902-220100_244_live",
+  "persuadee": "user_508",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 3.6,
+        "conscientious": 2.4,
+        "neurotic": 4,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 4.75,
+        "loyalty": 4.666666667,
+        "authority": 4.6,
+        "purity": 4.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 1,
+        "universalism": 2,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 24,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Im very good how are you doing today?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm good thank you! So according to this I'm supposed to tell you a bit about the Save the Children organization. Have you heard of it before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No i would be interested in learning"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So I just looked it up and they do a lot of work for children around the world. They do some work in and out of USA to give kids access to health care, education, and shelter."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thats very beneficial.  Especially for third world country that have limited resources"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Definitely! They do a lot of work with emergency response stuff too which is pretty cool."
+        },
+        {
+          "role": "persuadee",
+          "text": "If we can donate alot to these organizations alot can be accomplished in the world."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes definitely. It doesn't even take much. A couple cents could really help these kids!"
+        },
+        {
+          "role": "persuadee",
+          "text": "definitely.  The more the merrier however anything as little as 10 cents can make a huge impact"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh yeah. That and they're pretty transparent which is good. It's not all given to the filthy rich CEO."
+        },
+        {
+          "role": "persuadee",
+          "text": "If we can get a group of Investors this organization can reach a larger spectrum"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I've never even heard of it before today which is pretty sad."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah that means they need to develop a good marketing strategy to attract more attention"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hmmm, I wonder if this is what that is? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yea they should hire a specialist that can go into social media like Facebook, Instagram, and other sites to build a presence"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's so true! So I guess now is the part where I ask if you'd like to donate any of your compensation to them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure I like their mission and believe it can help a long way to help others"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yay! How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would love to donate $.50 cents"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sounds good, thank you! Have a good night!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-121302_185_live",
+  "persuadee": "user_14",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 5,
+        "conscientious": 3.8,
+        "neurotic": 3,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 5.75,
+        "loyalty": 4.666666667,
+        "authority": 5,
+        "purity": 4.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 25,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am doing fine today . How are you doing today?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing alright. Just had a baby recently, so trying to get back to my normal routine. Do you have any children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Congratulations, yes I have two kids single parent so it's kind of hard to get to a normal routine but i will keep On pushing "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I can't imagine doing it alone. This was number four for me, feels like anything above one is pure chaos.  You must be really busy do it on your own.  Do you have a moment to talk about a charity I am really passionate about?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes , it's very hard from the time I get up in the a.m I never have me time but I will keep on pushing for my kids , and yes i have a moment to talk about the charity."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is called Save the Children. Have you heard of it before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I have heard about it before but I was never given details on what the charity in it's meaning were."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well it is a charity that supports kids in developing countries. It is not related to government. They do anything from education to safety to nutrition.  Something  a lot of people in first world countries don't have to worry about. A lot of the stories are so heartbreaking.  Have you ever donated to a charity like this?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes , I have I donated to the red nose charity when I was employed with Walgreens all the time."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is a great charity! And I like the fun aspect of the red noses to raise awareness.   This charity is similar to that one in that it focused on those who are in great need.  Any money you would donate to this charity would address similar issues and go to a great cause. Do you have any questions about Save the Childen?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm sorry as of today I don't have any money to donate due to my financial situation."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I completely understand. I'm sure that you have a lot on your plate being a single parent. And raising kids is so expensive.  Even small amounts can go a long way.  Would you even being about to spare some change?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I I could I would but unfortunately I don't have anything."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If you did have money, would you donate to a charity like this one?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I would I wouldn't mind helping someone in need. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is good to hear. Hopefully when you think about receiving your bonus today, you can think about the good that you could do with a small amount. What you might spend on a candy bar or can of pop could do a lot to help a kid in need. I hope you reconsider."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes , when I usually have I will give unfortunately my situation right now doesn't allow me to . I'm sorry."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well I hope you have a great weekend. You have a lot to be thankful for. Nice talking to you."
+        },
+        {
+          "role": "persuadee",
+          "text": "Nice speaking with you have a good day."
+        }
+      ]
+    }
+  ]
+}

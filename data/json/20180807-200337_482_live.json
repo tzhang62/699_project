@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180807-200337_482_live",
+  "persuadee": "user_1201",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4.6,
+        "conscientious": 5,
+        "neurotic": 1.8,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.2,
+        "fairness": 5.5,
+        "loyalty": 2.333333333,
+        "authority": 4.4,
+        "purity": 2.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 3,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 1,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 42,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am doing great, how are you tonight?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing well, just got home from work."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm just sitting here watching an ols James Cagney film."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ah, interesting. By any chance, have you ever heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Why no I haven't, what do they do?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a non-governmental organization that helps in promoting children's rights, and provides relief and support for children in developing countries. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds like a worthy cause, what makes you bring this up?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We're always interesting in donations from others. I know that It's rather sudden, but I couldn't help and bring it up."
+        },
+        {
+          "role": "persuadee",
+          "text": "How much of a donation are you asking for?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's up to you. You can choose any amount from your task payment. "
+        },
+        {
+          "role": "persuadee",
+          "text": "How would I make the donation?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team will collect the donations and send it to Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "But how? Will the hit be rejected and the money donated?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm not entirely sure, but donating is entirely optional."
+        },
+        {
+          "role": "persuadee",
+          "text": "I see, how much of the donations actually goes to the cause?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm pretty sure that the entirety of the donation goes to the said cause."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, so they don't have any overhead?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am not sure. Are you interested in making a donation? This organization is essential to ensure that children will not suffer as much."
+        },
+        {
+          "role": "persuadee",
+          "text": "I need more information about the orgianization, what else can you tell me about them?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save The Children helps with the health, ecucation, and safety of children. This organization is for the betterment of our children and our future."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will have to think about it, I regretfully have to decline any donations at this time"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you certain about that? There are starving children that direly need help."
+        }
+      ]
+    }
+  ]
+}

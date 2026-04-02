@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-132332_521_live",
+  "persuadee": "user_259",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4.2,
+        "conscientious": 3.6,
+        "neurotic": 3.2,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4,
+        "loyalty": 3,
+        "authority": 4.6,
+        "purity": 5.666666667,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 3,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 54,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi there! How was your weekend?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It was pretty good, hot weather but still nice and yours?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hot here too. I did a 5k fun for save the children charity. have you ever heard of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I can't say I have. What is it about?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm excited to tell you about it! it is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "In what way does it support children?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There is a lack of support for children in developing countries, especially in war zones. For instance, millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I see so does the money go for food, shelter, medical support those kinds of things?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "exactly. The war torn area is just one of many examples of places where kids need support. It's great to help. every little bit counts!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Does this money provide help for the kids in their own country or is it used to bring these children over to the United States?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "to help in their countries. They also help kids here in the USA too. would you consider making a donation? even something small would help."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm sorry I'm just not able to at this time but thank you for telling me about this organization. I wish you well."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Even 1 penny? 1 penny would be minimal and would greatly help."
+        },
+        {
+          "role": "persuadee",
+          "text": "Alright, I will donate 25 cents."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "wow! thanks on behalf of the organization! that is generous! "
+        },
+        {
+          "role": "persuadee",
+          "text": "You're very welcome."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what else do you have planned for the labor day?"
+        },
+        {
+          "role": "persuadee",
+          "text": "We went out with family to eat and are just taking it easy and yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "going out to eat is always a fun way to spend time together. I went to the movies to see crazy rich asians. It was good."
+        },
+        {
+          "role": "persuadee",
+          "text": "It sounds like fun. I recently saw a old movie at the theatre called Casablanca with Humphrey Bogart."
+        }
+      ]
+    }
+  ]
+}

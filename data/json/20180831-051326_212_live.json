@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-051326_212_live",
+  "persuadee": "user_1402",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3.6,
+        "conscientious": 3.6,
+        "neurotic": 1.8,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 3.25,
+        "loyalty": 3.333333333,
+        "authority": 3,
+        "purity": 3.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 3,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good Friday morning! How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Morning. Just stating my day, good so far"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Same here. Waiting for coffee to kick in! I was surprised to wake up to such cold 56 degree weather. How is it by you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Same here!  Looks good for today maybe some rain this weekend "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it looks like we are also slated for some rain, but if not we are hoping to swim and cookout for the holiday weekend. Do you have any plans?"
+        },
+        {
+          "role": "persuadee",
+          "text": "In-laws are coming over. Wanted to go camping, but I don't think that's happening."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We tried camping this summer, but got rained on! I am wondering, have you heard about the Save the Children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh good! Then you are familiar with them. I wanted to ask if you would be willing to donate any of today's pay to STC. Even $0.05 would help."
+        },
+        {
+          "role": "persuadee",
+          "text": " Do they have a website where I can go and read more about them?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, their website is  URL  Let me know if the link I sent comes through."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes it did. How do donate with you today?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You just have to tell me what amount you would like to donate from today's pay. If you want to give ten cents tell me $0.10."
+        },
+        {
+          "role": "persuadee",
+          "text": "Would you be ok taking .01$?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, that would be great. STC makes sure 90% of donations go directly to the kids. Did you see how much even a little can help?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I haven't been keeping up to date with them and still haven't read the website. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "STC helps kids not only in war torn countries, but also right here in the USA. Have you heard about the flooding in Hawaii?"
+        },
+        {
+          "role": "persuadee",
+          "text": " I haven't yet but I know they had a hurricane. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, Save the Children has already pledged to help out. I want to confirm, you are donating $0.10, right? and thank you so much!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would love to do so! $0.10"
+        }
+      ]
+    }
+  ]
+}

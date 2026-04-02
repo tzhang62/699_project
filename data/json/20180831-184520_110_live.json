@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-184520_110_live",
+  "persuadee": "user_1836",
+  "donation": 0.75,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 4,
+        "conscientious": 4,
+        "neurotic": 2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.5,
+        "loyalty": 4.333333333,
+        "authority": 4.4,
+        "purity": 3.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 2,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello there how are you today?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am good. How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am doing well myself, thanks."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I was wondering would you like to donate money to Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Could you tell me more about it?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can donate as little or as much as you want. It is to help children in need all over the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am guessing this a charity?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. I'm Sorry. it is for charity. I thought I mentioned that."
+        },
+        {
+          "role": "persuadee",
+          "text": "No, its fine!  This is a non-profit charity, not government sponsored?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a Non-Profit Charity"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would be interested in donating a portion, how would that work?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We have a few options. You can send in either a check or money order. Make a donation on our website or have a monthly payment deducted from your banking account."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh I see, is there a website I can look at or a number I can call before I make that kind of commitment?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes there is"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, I am interested in helping refugees from Syria especially children so I would like to see if they are working on helping them"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely, I totally understand."
+        },
+        {
+          "role": "persuadee",
+          "text": "Could you tell me the website address?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Here is the website  http:// URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh wonderful, thank you I will donate 0.75 of my payment for sure."
+        }
+      ]
+    }
+  ]
+}

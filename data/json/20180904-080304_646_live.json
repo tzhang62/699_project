@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180904-080304_646_live",
+  "persuadee": "user_1300",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 1,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5,
+        "loyalty": 3.666666667,
+        "authority": 5,
+        "purity": 4.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 5,
+        "universalism": 2,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good day how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am doing great!  How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Very well thank you. Did you enjoy your holiday yesterday?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I did, thank you for asking!  We went to a baseball game!  Did you have a good holiday?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. Thank you. I would like to ask have you heard of the charity Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have!"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is wonderful and does a lot of good around the world. They help children with better living conditions every day. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds wonderful.  Do we want to agree on $2 to help this organization?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Is that the amount that you feel comfortable with? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes absolutely.  It sounds like a wonderful organization and that is the maximum amount we can donate."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is very generous of you. I feel every little bit must help make a difference."
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree completely!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Then yes the 2 dollars is an agreement. Thank you again on their benefit."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for coming to an agreement!"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hope you enjoy the beautiful day and the rest of your week."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you!  I hope you do too!  Have a wonderful day :)"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you. And you can read about the charity at  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Great!  I will do that!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Goodbye and thanks again"
+        },
+        {
+          "role": "persuadee",
+          "text": "Goodbye!  Thank you for your help!"
+        }
+      ]
+    }
+  ]
+}

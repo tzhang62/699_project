@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180901-064502_492_live",
+  "persuadee": "user_1373",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 2.4,
+        "conscientious": 5,
+        "neurotic": 1.6,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 6,
+        "loyalty": 3.666666667,
+        "authority": 4,
+        "purity": 2.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 4,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 4,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 43,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello, how are you today?  i want to chat with you about a worthy cause..."
+        },
+        {
+          "role": "persuadee",
+          "text": "What worthy cause would that be?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "this is for save the children ( URL .  have you heard of them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh yes, I have heard of Save the Children."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they do a lot of great work.  they are assisting refugees."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes they do, we have a lot of people in need right here in the United States though."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "sure; but not as much as in third world countries.  wouldnt you agree?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think if you are suffering, truly suffering, then I don't think that person cares what country they are from. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i agree; but environmental factors has a big impact, in my opinion."
+        },
+        {
+          "role": "persuadee",
+          "text": "Disease knows no factor, my neighbor was bit by a tick last month and now has Lyme disease."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is unfortunate; i am sorry to hear.  have you ever donated to a worthy organisation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Every year, St Jude / Humane Society / and Wounded Warriors"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "great!  would you like to donate to save the children?  every donation makes a difference!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I would like to continue donating to the three charities of my choice. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "this could be a fourth charity that you may add to your list.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Or it could take away from the ones I currently sponsor. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "are you able to find a way to see if you can spare for this charity?  its for the kids."
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand, but St Jude is for the kids as well. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "sure; but this is also going to assist refugees in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm going to help Americans, my people. Good luck and have a great day. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you.  please consider this organisation for the future.  have a great day."
+        }
+      ]
+    }
+  ]
+}

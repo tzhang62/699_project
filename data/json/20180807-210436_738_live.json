@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180807-210436_738_live",
+  "persuadee": "user_656",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4.8,
+        "conscientious": 4.2,
+        "neurotic": 2.6,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 4.75,
+        "loyalty": 2.333333333,
+        "authority": 2.4,
+        "purity": 2.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi, do you have time to think about children? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I sure do! Is this for a charity?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes it is. saving children. are you willing to contribute? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, that depends. What does the charity do for children?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm pretty broke right now. Do you accept small donations?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "anything can go along way to help the kids. "
+        },
+        {
+          "role": "persuadee",
+          "text": "What can two dollars do?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "2 dollars can do a lot, provide food or cloths for some kid. how much would you like to donate? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate my last two dollars."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that would be really nice. is there any other information you would like to know about the charity? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, where are these kids located?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "the kids are in third world countries. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Can I send them presents, or just the donation/"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "small  will indeed help a lot of children and their families. even presents are acceptable. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Is my donation tax deductible?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no it is not. it is tax free. "
+        },
+        {
+          "role": "persuadee",
+          "text": "What projects are being worked on right now?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "helping the children and their families. thank you a lot for your contribution if there is nothing else. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I am glad to contribute two dollars!"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you! : ) God bless you. "
+        }
+      ]
+    }
+  ]
+}

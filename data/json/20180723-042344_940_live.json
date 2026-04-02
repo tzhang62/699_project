@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180723-042344_940_live",
+  "persuadee": "user_1580",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 2.8,
+        "conscientious": 2.8,
+        "neurotic": 3.8,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 3.75,
+        "loyalty": 3.666666667,
+        "authority": 3.4,
+        "purity": 4.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 5,
+        "benevolence": 4,
+        "universalism": 2,
+        "self_direction": 3,
+        "stimulation": 2,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 1.5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": null,
+      "sex": null,
+      "race": null,
+      "edu": null,
+      "marital": null,
+      "employment": null,
+      "income": null,
+      "religion": null,
+      "ideology": null
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much money do you spend daily on extras like a coffee or treat?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I spend about 5 dollars a day, you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "About 1 dollar per day. Do you think that amount of money would make a difference in a needy child's life?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it would in many places"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree. Are you familiar with a charity called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No i am not can you explain?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow thats great. How can I help?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We can help by making a donation which is essential to help ensuring children's rights to health, education, safety, etc. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you. How do i donate?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can donate by choosing an amount of your task payment from $0 to all."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok i will donate some"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great! The monies will go to a worthy cause.  Every little bit helps."
+        },
+        {
+          "role": "persuadee",
+          "text": "Tha k you so much for the infkrmation"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are welcome."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate 10 cents"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Any chance you would consider making a greater donation?  "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is all i can afford"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is automatically deducted from your task payment.  It will be collected by the research team and sent to Save the Children.  Thank you for your contribution!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Tha k you for my awareness"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-033602_304_live",
+  "persuadee": "user_569",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 2.4,
+        "conscientious": 3,
+        "neurotic": 2.8,
+        "open": 2.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.4,
+        "fairness": 3,
+        "loyalty": 4,
+        "authority": 3.4,
+        "purity": 4.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 3,
+        "self_direction": 3,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 4,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 56,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "hello, how are you"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i am fine. how about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "what do you know about the non-for-profit organization save the children"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i dont know full details. please tell me the full details?"
+        },
+        {
+          "role": "persuadee",
+          "text": "The Save the Children Fund, commonly known as Save the Children, is an international non-governmental organisation that promotes children's rights, provides relief and helps support children in developing countries."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh! thank you so much."
+        },
+        {
+          "role": "persuadee",
+          "text": " you donate to the children in need"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh sure. i am donate"
+        },
+        {
+          "role": "persuadee",
+          "text": " I give every year to save the children"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh good job. but one year back donate."
+        },
+        {
+          "role": "persuadee",
+          "text": " to help some of the kids is the biggest satisfaction you took in life"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "sure sir. "
+        },
+        {
+          "role": "persuadee",
+          "text": "tell me about your life"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh good. ur life?"
+        },
+        {
+          "role": "persuadee",
+          "text": "you are in work"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i am work. ur name pls?"
+        },
+        {
+          "role": "persuadee",
+          "text": "flutra is my name yours"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "nice name. my name Eric W Menkhus"
+        },
+        {
+          "role": "persuadee",
+          "text": "pleasure to talk with you sir"
+        }
+      ]
+    }
+  ]
+}

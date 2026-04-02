@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-191949_798_live",
+  "persuadee": "user_1323",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 2.4,
+        "conscientious": 3.2,
+        "neurotic": 2.8,
+        "open": 2.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 1.8,
+        "fairness": 1.5,
+        "loyalty": 2.666666667,
+        "authority": 2.2,
+        "purity": 2,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 2,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, what do you think about the state of the world in general these days?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thats a pretty loaded question, I think at the moment despite what the news shows us we are in the most documented peaceful time during at least my life time"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Interesting answer, I think it's a mixture the world over"
+        },
+        {
+          "role": "persuadee",
+          "text": "Can you clarify your answer a bit, what do you mean that its a mixture?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of course many enjoy peace and prosperity, while others have to deal with severe problems associated with war, poverty and crime. etc."
+        },
+        {
+          "role": "persuadee",
+          "text": "While I can see what you are saying but currently all over the world we are experiencing a pretty peaceful time, even the wars or skirmishs that are occuring are slight "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If you look at the averages, I am sure you are right, But there are places where innocent civilians have to deal with very trying circumstances."
+        },
+        {
+          "role": "persuadee",
+          "text": "The point is that currently its happening now much less. I'm more concerned with the global weather as a whole and some places running dangerously low on water than war"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, that is a real problem in places too"
+        },
+        {
+          "role": "persuadee",
+          "text": "What are your thoughts on global warming?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think it's a tough problem"
+        },
+        {
+          "role": "persuadee",
+          "text": "I read that the great coral reef is about to go through a phase of bleaching and that its possible we could lose 1/3rd of it in the next 10 years roughly, which at least from this article could mean that fish could drastically die off if that were to happen"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow that would be terrible. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Unfortunately I am not a marine biologist so all I have to go off is what they said, but I do believe we need to start trying to take better care of the planet as a whole. What do you think about the future of technology possibly affecting the slow down of the global climate change?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think it's very important to try and use technology to deal with climate problems. I think technology, properly used has the ability to help with lots of problems."
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree completely I cant wait to see what stuff we come up with in the next decade"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think the possibilities are immense. While I am chatting with you, I'd like to invite you to consider donating some of your payment for this HIT to Save the Children, an organization that tries to help children in difficult circumstances around the world. YOu can choose how much you want to deduct, from 0 up to $2"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm choosing not to donate so 0"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok, thanks for considering it, anyway. All the best to you!"
+        },
+        {
+          "role": "persuadee",
+          "text": "you too! "
+        }
+      ]
+    }
+  ]
+}

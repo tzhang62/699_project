@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180903-092419_214_live",
+  "persuadee": "user_502",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.2,
+        "conscientious": 3.6,
+        "neurotic": 2.8,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5,
+        "loyalty": 2.666666667,
+        "authority": 3.4,
+        "purity": 3.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 1,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 20,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you like to help good causes?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah I do like to help people with good causes. What about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes and I found a really good one. Are you interested in helping us?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well I am interested in hearing what you have to say, but I don't know if I will help you yet. What is the cause?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well I hope I can help you change your mind. It is Save The Children. Have you heard of them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not heard of them. What is the organization about?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Every donation made helps children to have better health, education, safety, and their families as well. Isn't that wonderful?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is a very wonderful cause, but is this a nonprofit or for profit organization? "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a nonprofit organization. All money except 1% goes straight to the children and families."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well that's definitely very comforting. I know that some charities keep a lot of the money for themselves. Are these children from around the globe or just a specific country?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The 1% is for overhead. That's understandable I'm sure. We help everywhere we are able too, so many countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh yeah definitely and that's good. How young and old are the children that get this help?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are newborn to 18 years old. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh cool well that's good that everyone is included. How much of a donation would I need to make to make a difference?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can donate from $0 to $2 of your payment. Is that doable?"
+        },
+        {
+          "role": "persuadee",
+          "text": "hmm yeah that is doable, but what amount will be enough to help?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Even twenty-five cents will help."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh well that's good. I was just making sure that even a little will help."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "But would you like to double that to fifty cents?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah I could definitely double that to 50 cents."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok. I will take your donation of fifty cents and give to them. Thank you."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for taking the 50 cents out and you're very welcome. Have a good day."
+        }
+      ]
+    }
+  ]
+}

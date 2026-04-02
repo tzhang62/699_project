@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-175426_937_live",
+  "persuadee": "user_532",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4.4,
+        "conscientious": 4.2,
+        "neurotic": 1.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5,
+        "loyalty": 5.666666667,
+        "authority": 5.8,
+        "purity": 5.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 6,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 61,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would like to donate"
+        },
+        {
+          "role": "persuadee",
+          "text": "definitely I like to help in anyway that I can to help children and animals. "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Even it's 5 dollars"
+        },
+        {
+          "role": "persuadee",
+          "text": "it depends. I would like to donate about 0.50 to the charity"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes me too "
+        },
+        {
+          "role": "persuadee",
+          "text": "I feel that donating is an ethical reason to give your tithes and offerings"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I like children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Me 2. Children and Animals are the most precious of God's creations."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's true also"
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree all the way that they are the best creations of all. And giving a donation is an ethical choice. Any amount I believe is good."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes I would donate"
+        },
+        {
+          "role": "persuadee",
+          "text": "yeah me too. I think 0.50 cents is a perfect amount to donate."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Did u donate before"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, But I donated about 0.20 cents. This time I like to do 0.50 since I also know that the charity is legitimate."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh wow that's good"
+        },
+        {
+          "role": "persuadee",
+          "text": "I always like to give a small donation of some kind and always believe that others should also."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes me too"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it is also the right thing."
+        }
+      ]
+    }
+  ]
+}

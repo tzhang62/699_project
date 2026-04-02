@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180831-175925_143_live",
+  "persuadee": "user_1297",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4.4,
+        "conscientious": 3,
+        "neurotic": 3,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 5.666666667,
+        "authority": 6,
+        "purity": 5.333333333,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "good how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "fine today...do you have children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no i do not"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you like children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes of course"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you want to help children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes how would i do that?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you want to help poor children without food?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i would "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you want to help children without resources get an education?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i woulf"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much in dollars would help a child in a poor country with basic needs?"
+        },
+        {
+          "role": "persuadee",
+          "text": "what charity am i donating to?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "have you heard of save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no i havent"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are   you worried about donating to charities"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes because i dont know where my money will be going"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "right, save the children is legitimate for sure, can you donate one dollar a day to help a needy child?"
+        },
+        {
+          "role": "persuadee",
+          "text": "how do i know that?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "check out save the children on the web , you will find it easy..thanks for the help!"
+        }
+      ]
+    }
+  ]
+}

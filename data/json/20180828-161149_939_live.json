@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-161149_939_live",
+  "persuadee": "user_1519",
+  "donation": 0.3,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 4.6,
+        "conscientious": 4.6,
+        "neurotic": 1.2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 4,
+        "loyalty": 3.333333333,
+        "authority": 4.2,
+        "purity": 4,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 1,
+        "achievement": 3,
+        "power": 1,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 50,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, my name is Maria, How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi Maria. I'm doing fine, thanks! :)"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So I just got involved with this charity called Save the Children. I don't know if you remember the actress Sally Struthers from All in the Family, but she used to promote it. Anyway, they are really involved in helping the children in Syria."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh nice. What kind of work do they do with children?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They go into places where many other agencies won't go...war torn nations like Somalia, Venezuela and Syria. They specifically concentrate on helping children, who really are innocent and can't fend for themselves. Many of them are orphans."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a pretty good cause. Are they a non-profit? Do you know how they are funded?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes they are definitely non-profit. They get donations from big donors like corporations, but a lot of their funding comes from people like you and me who give smaller amounts. Any little bit helps. When you consider that workers in many countries make $3.00 a day, just 50 cents can make a huge difference in the life of a child."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's true. Every little bit counts, I suppose."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I usually am one who supports animal welfare charities and environmental charities, but Save the Children is one of the few children's charities that I really have a lot of respect for. I am going to donate some of my task money. I was wondering if you would be interested in doing the same. It doesn't have to be a lot...just what you feel moved to donate. Any bit makes a difference."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh i'm a big animal lover too! I'd definitely be interested in donating, but can I ask a few questions first?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure! I'll answer as best as I can."
+        },
+        {
+          "role": "persuadee",
+          "text": "Awesome. Do you know how much of our donations go directly to help the children? Sorry, to ask but I've contributed to a few that were less than open about it..."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "charity navigator says 88.3% which is in line with similar charities that do the same thing"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, that's actually pretty good. I understand there always has to be room for admin costs and outreach. Also, do you know how we actually make a donation?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. The team will monitor this conversation, and once I ask you what you want to give, they will take care of it. Being that this is mechanical turk and that it is an academic survey, I believe they are trustworthy and will get the money to the charity. So....if you have decided to donate, how much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, sounds good. Is there a limit to what we can donate? I think we only get $0.30 for this HIT, so can I donate all or part of that?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can donate anywhere from 0 to 30 cents. The decision is yours. And thank you for whatever you decide to give. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, I'll donate all $0.30 then: it's not a lot, but I guess it's better than nothing!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "To us it isn't much. To the children it means an awful lot. God Bless You for your donation!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I guess you're right. Thanks so much for introducing me to the charity. Have a great day Maria!! :)"
+        }
+      ]
+    }
+  ]
+}

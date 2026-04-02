@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180825-070857_925_live",
+  "persuadee": "user_882",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4,
+        "conscientious": 4,
+        "neurotic": 2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 4.75,
+        "loyalty": 3.333333333,
+        "authority": 4,
+        "purity": 3.333333333,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 6,
+        "hedonism": 3,
+        "achievement": 5,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 25,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello. I hope you are well today. I am wondering if you regularly give to charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I do. I find it very fulfilling to give back"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree with you on that. I am just now watching the news about the hurricane in Hawaii and seeing the damage already done."
+        },
+        {
+          "role": "persuadee",
+          "text": "It is very scary to think about. Not only are they ravaged by the volcano, now a hurricane."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know. I actually have family living there. The rains over the past two days have been awful."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am curious what we can do to help."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have been looking into ways to help. I see that an organization called Save the Children is already mobilizing to help."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know anything about how they are helping the children?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They have an emergency response team ready to go. They are preparing child-specific and focused supplies in case they are needed. They are in touch with officials in Hawaii."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's really awesome, are they more in need of supplies or monetary donations?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Definitely more in need of monetary donations. They are asking people to donate to their emergency fund."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they have a donation tier level? I want to help out as much as I can."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If you are willing, you can actually donate from your payment from this hit!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Really? What forms of payments are accepted?/"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They can deduct directly from your payment from this task."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is nice. But I would like to give more than a measly $2. Is there another way to donate?/"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How nice of you. Yes, I can give you that information, but would you like to start with donating part or all of your payment for this hit?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to keep the payment for this HIT. This goes into a different fund. But I would like to be able $150 to this charity."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow! That is very generous. I am still thinking, though, that the small donations made from these hits are so easy to donate and can really add up if we all pitch in together! You can even just give a very small portion of your compensation from this hit."
+        },
+        {
+          "role": "persuadee",
+          "text": "I can donate the .30 base payment but I am still very curious on donating outside the HIT."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much. Your .30 will be greatly appreciated by Save the Children. Go to  URL to learn more an donate! Thank you for your generosity!"
+        }
+      ]
+    }
+  ]
+}

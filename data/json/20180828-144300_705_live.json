@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-144300_705_live",
+  "persuadee": "user_1045",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4,
+        "conscientious": 3.8,
+        "neurotic": 3.8,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 5.5,
+        "loyalty": 5.333333333,
+        "authority": 3.6,
+        "purity": 6,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 2,
+        "benevolence": 1,
+        "universalism": 2,
+        "self_direction": 2,
+        "stimulation": 1,
+        "hedonism": 1,
+        "achievement": 2,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You should donate to Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate $0"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I suggest you donate something because they help to save many lives. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I am not interested in saving lives. I would like to donate $0"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Can I ask why?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would prefer more money for myself."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "do you hope others donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do not care one way or the other."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "By donating, you are ensuring children's rights to health and safety and education"
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand, I am simply not interested in donating today."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation will do a lot to help kids"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have to help myself before I help others."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are helping yourself first by donating. People who donate receive back a lot more than they give"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is a good point. I have heard of that principle before. However how do I know I can trust this charity?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are not regulated by the government and they are international, not local"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I will stick to my original decision of donating $0."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "A simple internet search will show you what they have done. They need your donation"
+        },
+        {
+          "role": "persuadee",
+          "text": "Maybe I can donate sometime in the future. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, thank you for your time then"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay thank you, I will stick to my original decision of donating $0."
+        }
+      ]
+    }
+  ]
+}

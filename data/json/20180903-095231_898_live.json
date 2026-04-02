@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-095231_898_live",
+  "persuadee": "user_1748",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 5,
+        "conscientious": 4.8,
+        "neurotic": 1,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3,
+        "fairness": 5,
+        "loyalty": 2.666666667,
+        "authority": 3.4,
+        "purity": 2,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 2,
+        "benevolence": 4,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 2,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 41,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What do you think of children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think they are the future of the world and in general, I like them."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree. What would you think of donating to Save The Children, a charity organization dedicated to helping children in poor third-world countries have a brighter future?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think we have bigger problems to solve than helping children in poor third-world countries, and if I decide to donate money it would be to a different organization"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's a shame. I always donate 10% of my income to charities. Why don't you want to help starving children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "because I prefer to donate money to organizations attacking bigger problems, it's just a matter of priorities"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Some of these children haven't eaten for days. They're skin and bones. What could be more important than basic human decency?"
+        },
+        {
+          "role": "persuadee",
+          "text": "There are a lot of problems more important than feeding kids. Cancer research for example, water or basic health in poor countries. Basic human decency is not just food."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "None of those things matter to children who are dying right now of hunger. They won't be alive to enjoy those benefits if we don't take care of them now."
+        },
+        {
+          "role": "persuadee",
+          "text": "If you think that way then you have never seen sickness and people suffering from easily treated health problems. I've seen cancer way too close to me to make me believe that's way more important to solve than feeding kids in another country."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You won't even donate $1? That's half of what you'll be making from this study alone. You wouldn't even notice it's absece"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would donate and I donated every year way more than that but to organizations attacking problems that I think should be solved first"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "And how much money do you spend on luxuries like coffee, soda, fast food, etc? You really think that money couldn't be better used in Syria?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think you got the wrong person, I don't spend money on luxuries because I have not enough money to be able to do that. I cook my own food and I don't drink coffee or soda, and I still donate money to help causes I believe should be solved. I do believe that money could be used better than sending it to Syria"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's short-sighted. Solving cancer or repairing infrastructure won't matter to the millions that die from lack of food."
+        },
+        {
+          "role": "persuadee",
+          "text": "You are the one short-sighted. I didn't say anything about repairing infrastructure, and yes, solving cancer would be way better used money than sending it to Syria."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You said water. That's infrastructure. Do you even know what you're talking about?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, you are wrong, water is not infrastructure, you should read a little bit before you say something liked that"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "lol google it if you don't believe me:  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "First, 'lol' shouldn't be in a serious conversation, and second, It's not just that you are wrong, I actually support an organization providing clean water access to people, and helping with that problem it's not just a matter of infrastructure "
+        }
+      ]
+    }
+  ]
+}

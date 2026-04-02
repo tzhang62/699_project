@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-075346_269_live",
+  "persuadee": "user_527",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3,
+        "conscientious": 4.2,
+        "neurotic": 1.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.5,
+        "loyalty": 3.333333333,
+        "authority": 2.2,
+        "purity": 2.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, do you give to charities on a regular basis?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, I donate here and there but not on a regular basis"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand! It is nice that you do give to charities because every little bit helps. Have you heard of the organization Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes . I've heard about it but I would like to have more information"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure, they are an international organization not connected to any government that promotes children's rights and provides relief and support to children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Interesting, in how many countries do they work?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Right now they are in 120 countries and have helped 33.3 million children directly. I am partial to children's charities because they help the ones who can't really help themselves."
+        },
+        {
+          "role": "persuadee",
+          "text": "So nice, what are the main issues they work on? "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They provide better healthcare and education for children as well as providing emergency aid when natural disasters occur or war and other conflicts. Did you know in Jan and Feb alone, 1000 children were reportedly killed or injured in Syria due to violence in that country?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've heard about it. It breaks my heart. is this organization clear with its financial reports?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes in fact the most recent rating of Save the Children by a non profit charity watchdog gave it an \"A\". I think that is pretty clear."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is so good to find a trustworthy charities. I think there should be a few well-known companies cooperating with this charity"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree. I think more people need to get on board to help the children. If we all do a little by sacrificing that 1 coffee a week or by eating out one time less per week, we could all make more of a difference, right?"
+        },
+        {
+          "role": "persuadee",
+          "text": "right, every little help make a big difference. we can support a family with few dollars in some countries"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is true for sure. I'm going to give some of my earnings today to STC, would you be willing to give some also if only $.25?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I guess I will donate even more. I will donate today but can i please have their website in case i want to donate later?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure, it is  URL but just know that if you donate through here the research team collects the donations and sends it all to STC so it is above board."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for the information. Yes I will do it. I am glad there is a chance to help through HITs"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes definitely. It has been nice chatting with you. You seem like a very kind person. Have a great day and thanks for your help with STC!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for your time and information. Have a nice day!"
+        }
+      ]
+    }
+  ]
+}

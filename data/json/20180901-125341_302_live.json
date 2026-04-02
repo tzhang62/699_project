@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180901-125341_302_live",
+  "persuadee": "user_91",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 5,
+        "conscientious": 4.4,
+        "neurotic": 2.2,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 3.25,
+        "loyalty": 4,
+        "authority": 5.6,
+        "purity": 6,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 5,
+        "universalism": 2,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 9,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello. I am doing well. Finally feeling good after being sick for awhile."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am glad that you are feeling better.  Where are you located?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I live outside of Chicago. It a both a suburb and a more rural area."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have been to Chicago, I really enjoyed it there.  We went in the Hancock observatory? I think that was the name.  And had a great breakfast buffet in Bronzville. I am in Pennsylvania but originally from MC."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh yes the Hancock observatory is a great spot. What does MC stand for?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I meant NC, sorry, just a typo.  I am still not used to the snow in PA.  We rarely had it in NC and if it did snow, everything closed. Could I ask for your help with something?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have always really like NC. Only been to Pennsylvania once, Pittsburgh but it was a long time ago. Anyways, sure what is it?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am trying to get donations for Save the Children from people who complete this task.  You can donate any amount, from $0-$2.00, but anything would help.  Is that something you would consider?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would. Can you tell me a little bit more about what they do?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure, Save the Children is an organization that helps ensure children's rights to health, education, and safety around the world. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they help kids in the United States?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, they also help alleviate child poverty in the US, but there is a particular lack of support for children in developing countries, especially in war zones. For instance, millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds like they do important work.  Are they government run?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, it is a non-governmental organization that has impeccable credentials. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Cool. Well then yes I will make a donation."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow, that is great! I really appreciate it.  If more people would be willing to donate to organizations like this, they could help so many other children.  How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "You are welcome. I will probably donate 20 cents."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do appreciate that.  Every amount is valuable and cents add up to dollars.  I do need a firm commitment though, I can't take probably.   "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I will make a donation."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you and enjoy the rest of your day!"
+        }
+      ]
+    }
+  ]
+}

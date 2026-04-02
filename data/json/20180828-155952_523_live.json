@@ -1,0 +1,232 @@
+{
+  "dialogue_id": "20180828-155952_523_live",
+  "persuadee": "user_1106",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 3.2,
+        "conscientious": 2.8,
+        "neurotic": 2.4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 3.5,
+        "loyalty": 3.333333333,
+        "authority": 3.4,
+        "purity": 2.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 56,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of a Charity called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no? tell me about it?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children promotes childrens rights to health and education in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "that's cool. do you know what they do specifically? "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They give chldren access to the healthcare and food that they need to thrive."
+        },
+        {
+          "role": "persuadee",
+          "text": "ok but by 'access'? do they actually give them food? "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They do actuallly provide them with food, they also reunite families that are torn apart by war. Its pretty cool."
+        },
+        {
+          "role": "persuadee",
+          "text": "very cool, i know politics is a big problem with hunger? how do they raise money?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They raise money through donations, many of the donations are from independant people like you and me. You can even donate a portion of the money earned on this task today to help Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "yeah, no. i'm poor. wish i could"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am as well, even one cent could help a child in a war torn country with the food and medical care that they desperately need."
+        },
+        {
+          "role": "persuadee",
+          "text": "in the 80's i was part of something called 'the hunger project'. ever heart of it?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have not heard of that one"
+        },
+        {
+          "role": "persuadee",
+          "text": "well i was poor then too. but the idea was just to put the idea out there to end hunger by the 21st century "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I guess that failed. I wish it had been more successful, there ar many charities that fail, thats why I believe in mine so much."
+        },
+        {
+          "role": "persuadee",
+          "text": "yeah, but we're so much closer then we were"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is very true. At least we are making some progress toward a common goal."
+        },
+        {
+          "role": "persuadee",
+          "text": "seriouly, does a penny really make a difference? it was the un that really changed things when it comes to hunger"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If every person out there donated just one cent imagine all of meals that could be provided to a hungry child."
+        },
+        {
+          "role": "persuadee",
+          "text": "yeah, and that child would have 10 more children, birth-control is what starving regions need"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That may be true, but I feel that feeding the existing children is a moral obligation. I cannot imagine doing nothing and watching innocent children starve."
+        },
+        {
+          "role": "persuadee",
+          "text": "hold my beer"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, if you can find it in your heart to donate at least a portion of your earnings you would be a big part of the solution. Is a penny or a dime really too much to spare to help a poor child who will never have the advantages we have in life"
+        },
+        {
+          "role": "persuadee",
+          "text": "'if you can find it in your heart' is a great line. i've used it myself. but no"
+        }
+      ]
+    },
+    {
+      "turn": 12,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well then, I have tried my best. Thank you for your time. Maybe in the future you will reconsider and help save the life of a child in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "is there anything else?"
+        }
+      ]
+    }
+  ]
+}

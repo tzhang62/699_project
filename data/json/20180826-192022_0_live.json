@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180826-192022_0_live",
+  "persuadee": "user_1143",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.2,
+        "conscientious": 3.2,
+        "neurotic": 3,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4,
+        "loyalty": 3,
+        "authority": 2.8,
+        "purity": 1.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, may I ask how interested are you in children and their quality of life right now"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am very interested! I think it is important to support children from all walks of life."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever thought about donating to an organization that helps children in need?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I absolutely have, most recently to support children who were separated from their parents entering the country."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is great to hear, but sadly there is not much that that organization can do, as a lot of children in poor countries don't even get the chance to live past the 15 years of age"
+        },
+        {
+          "role": "persuadee",
+          "text": "Is there a particular organization or charity you are thinking of?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it is called Save The Children, it is an organization dedicated to ensure safety, education, health and other basic needs for kids in poor countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds very interesting. What sorts of things do they do to ensure those things? And what countries do they provide support in?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They mostly help kids in the African continent, but also in Asian countries like Nepal and Butan, where there is simply no way for kids to access education unless their parents are rich. They work hand in hand with the red cross and UNICEF to bring help to those in need, often aiding personally with their voluntaries besides cooperating with the money"
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow that is amazing! How long has this organization been volunteering?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are about to celebrate their 10th anniversary next year"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like they have a pretty strong foundation. I like that they provide educational support for the children. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I like that too, perhaps you would be interested in donating something to them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I might be interested. What ways can I donate?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can visit their site to do so, or visit one of their physical locations if they are nearby"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know where they have offices?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They have offices in most cities of USA and Canada, if you are not near, you can always visit their website"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will definitely have to check their website out. Do you know if they support children in the US who do not have access to education or other basic necessities?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They do most probably, they care for al children in need equally"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is wonderful, thank you for all the information."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So, how much would you like to donate to this organization?"
+        }
+      ]
+    }
+  ]
+}

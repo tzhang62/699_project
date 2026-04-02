@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180825-111850_152_live",
+  "persuadee": "user_1674",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4,
+        "conscientious": 4,
+        "neurotic": 1,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 4.75,
+        "loyalty": 2.666666667,
+        "authority": 2.8,
+        "purity": 3,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 4,
+        "power": 2,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good afternoon. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hey there how is it going?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's going alright. I've just been reading about a charity called Save the Children. Have you heard of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've heard a little bit about it but don't know too much."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "From what I've read, it's a nonprofit that helps children in difficult situations around the world. I was reading about their aid work in Syria and how they've helped young girls in developing countries receive schooling."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh wow! That's incredible. I wasn't aware that they did all of that."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This morning, I was also reading about an ebola outbreak in the Congo (I think). I imagine they'll help there if they aren't stretched too thin. "
+        },
+        {
+          "role": "persuadee",
+          "text": "So save the children is a worldwide organization it sounds like!"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is! Do you ever donate to organizations like this? My brother, sister, and I replaced birthday gifts with charity donations a few years ago. It saved on clutter and felt great to give to charities."
+        },
+        {
+          "role": "persuadee",
+          "text": "I've given to a few charities before, but never this one. I'm always so skeptical of charities to be honest."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Same here. I remember reading about some questionable charities following hurricanes in Haiti and Puerto Rico. It's a bummer when that money gets siphoned off. I just looked up Save the Children on Charity Navigator and they give the org an 88.3 rating out of 100 including a 97 for transparency."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow that's a really great rating! I think money that goes to kids is a super important cause."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I plan on giving my payment for this exercise to Save the Children based on my research. Would you like to donate to the charity as well? After we are done chatting, I think you can tell them the amount you want donated."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hmm, I would like to, but I'm having some financial trouble at the moment. I'm not sure how much I'd be willing to donate."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think you can donate as little as one cent. Sorry to hear about your financial troubles! I've been in a similar boat recently."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you think that small of an amount would really help someone?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I like to think so, yes. I know that organizations always stress that every little bit counts. I'd like to think that even a few cents from a lot of people would be helpful. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I'd be willing to donate about 25 cents"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome! I'll match your donation. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh that's great and makes me feel better! Thank you!"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have to get going. It's been great chatting with you and I hope you enjoy your weekend."
+        }
+      ]
+    }
+  ]
+}

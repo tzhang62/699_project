@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180828-212320_295_live",
+  "persuadee": "user_667",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3,
+        "conscientious": 3,
+        "neurotic": 3,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5,
+        "loyalty": 5,
+        "authority": 5,
+        "purity": 5,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 42,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm good thanks"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome! What's your name?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Call me Jim Bob. Lets talk about the charity"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sounds good Jim Bob! I'm here to convince you to donate to a charity called Save the Children. Have you every heard of this charity before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yep, sure have! Tell me more"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure thing! Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. Millions of children around the world have grown up in less than ideal scenarios so the mission of the charity is to help them get what they need."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's great to hear! Have you donated to it before?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I personally have not but they do very good things and I am definitely considering making a donation sometime in the future."
+        },
+        {
+          "role": "persuadee",
+          "text": "Nice! Maybe i can donate too in the future"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes you should definitely consider it! In fact, you can donate to the charity right now if you'd like to."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yea? How do i do it?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's really simple! All you have to do is tell me how much you'd like to donate and it will be directly deducted from your task payment. You can choose from any amount from $0 to all of your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "Cool! Sounds good"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome! We do need to get to 10 minimum chat turns so feel free to think about it some more. Let me know if you would like any more information."
+        },
+        {
+          "role": "persuadee",
+          "text": "Tell me more, please. I want to be fully informed"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure thing! First off their website is  URL if you'd like to learn more yourself but I can give you some highlights too."
+        },
+        {
+          "role": "persuadee",
+          "text": "Tell me more, you sound pretty knowledgeble"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you I'm trying my best. One of the main focuses of the charity is to help children in Middle Eastern and African countries. Children in these areas have been heavily affected by war and famine and in Syria specifically millions of children have grown up facing a daily threat of violence. Your donation can help these refugee children which is very important because half of all refugees are children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds good to me. I think i will make a donation now. Thank you so much!"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wonderful! Just tell me how much you'd like to donate then we're done!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll donate $1"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome! Thank you very much!"
+        }
+      ]
+    }
+  ]
+}

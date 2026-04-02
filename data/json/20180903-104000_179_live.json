@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-104000_179_live",
+  "persuadee": "user_1932",
+  "donation": 0.25,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 2.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 4.75,
+        "loyalty": 4.333333333,
+        "authority": 3.6,
+        "purity": 2,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 4,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm good! How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! Are you a male or female?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Female, how about you?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Same. I'm married with 3 kids, how about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm divorced and 2 kids, how old are yours? Mine are 5 and 2."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "3, 5, and 13. Speaking of kids, have you heard of the charity Save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have!"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are a great organization. I was wondering if you would be willing to donate any amount of your 2.00 in earnings today to this organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah I'll do .50!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow, thank you! That is very generous. And you will still receive 1.50, not too bad!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah of course!"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I've been told that the researchers will be collecting all donations and sending them to save the children. How nice of everyone to work together to help. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is very nice! I'm glad to be able to donate!"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's been nice talking with you today "
+        },
+        {
+          "role": "persuadee",
+          "text": "Same to you! "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have  a great day! Thnaks for the donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "You as well. "
+        }
+      ]
+    }
+  ]
+}

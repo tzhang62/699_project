@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180825-102556_172_live",
+  "persuadee": "user_2205",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 2.4,
+        "conscientious": 2.8,
+        "neurotic": 3.6,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 3.25,
+        "loyalty": 3.666666667,
+        "authority": 3.2,
+        "purity": 2.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 2,
+        "universalism": 3,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 2,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 51,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It would be really great if we gave some money to save the children "
+        },
+        {
+          "role": "persuadee",
+          "text": "Can you tell me more about what they do?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds like they accomplish great things.  Are you thinking of a one time donation?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes it would be a one time donation that will be taken from the payment from the task. You can decide to give part of the payment to save the children and keep part for yourself."
+        },
+        {
+          "role": "persuadee",
+          "text": "I see, so I am thinking of donating half.  What are your thoughts?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think half is a good idea I will do the same thing"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it is important to do all we can to help children.  Are we being selfish by keeping half?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "maybe there are children who may die without this money"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's true.  I still haven't decided for sure though.  Sometimes I question the actual impact of money donated to charities."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "? At least you know some of this money will go to save lives"
+        },
+        {
+          "role": "persuadee",
+          "text": "I guess so.  Have you donated to Save the Children before?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no and i regret that i've been so selfish "
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, don't feel bad.  We will donate today.  I propose we stick with our half plan.  What do you think?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i like that plan "
+        },
+        {
+          "role": "persuadee",
+          "text": "OK, so that will be one dollar each, right?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes it would be a dollar from each of us"
+        },
+        {
+          "role": "persuadee",
+          "text": "OK sounds good.  You sure?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i am sure.we have a moral responsibility to help"
+        },
+        {
+          "role": "persuadee",
+          "text": "Right, nice chatting with you.  I'm proud of us."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm proud too.nice working with you."
+        }
+      ]
+    }
+  ]
+}

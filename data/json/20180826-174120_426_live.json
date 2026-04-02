@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180826-174120_426_live",
+  "persuadee": "user_322",
+  "donation": 0.15,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 2.2,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5.75,
+        "loyalty": 4,
+        "authority": 4.2,
+        "purity": 3.333333333,
+        "freedom": 2
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 6,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, I would like to speak to you about a wonderful charity called \"save the children\"."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hey hows it? Yeah I am interested to hear more."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "When you give to Save the Children, you're investing in a future for every last child.Nearly 90% of every dollar you give goes straight to our mission _ helping children grow up healthy, learning and safe. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Nearly 90?  Where does the other money go?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The rest? We use to support the mission _ running our programs and raising funds to help more children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Well that is good.  I like that information out there."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " Giving to Save the Children is one of the world's best investments. Changing children's lives now. Transforming the future we all share."
+        },
+        {
+          "role": "persuadee",
+          "text": "There are many charities for children than just that one."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In 2017 alone, Save the Children reached more than 155 million children in 120 countries, including the U.S.  Results like these are only possible because of giving people like you. Whether you give a little or a lot. Every gift makes a world of difference for a child in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow thats way more than I would have thought."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know, it is a really great organization. Do you think you'd be willing to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I would be willing to donate."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How about $.15 today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can do that"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome, you are making a world of difference for children around the world. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Well it is not much but if everyone would give a little it would make a huge difference in this world we live in."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You're absolutely right. Most people would not even notice the money missing. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Right on so I will give $0.15  :)"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will match your contribution. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is what I like to hear!"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hope you have a wonderful day. Thank you for your kindness. "
+        },
+        {
+          "role": "persuadee",
+          "text": "You too,  was a pleasure!"
+        }
+      ]
+    }
+  ]
+}

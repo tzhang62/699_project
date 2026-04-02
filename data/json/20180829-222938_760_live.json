@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180829-222938_760_live",
+  "persuadee": "user_21",
+  "donation": 0.3,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 3.8,
+        "conscientious": 3.8,
+        "neurotic": 3.8,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 3.75,
+        "loyalty": 1.666666667,
+        "authority": 2,
+        "purity": 1,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 1,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 4,
+        "power": 1,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 61,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello there, ok, I was waiting quite a while for a response"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am sorry! My HIT just notified me of a successful match. Responses will be quicker from here on out. :) Do you donate to charities currently?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I don't"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Today, you have a unique opportunity to donate part of your earnings from this HIT to an organization called Save The Children. Have you heard of this organization prior to this conversation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Actually, yes I have. When I was a child, my family sponsored several children, I believe through that or a similar organization."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wonderful! Save The Children has continued to be a helping hand for children in the US and many other countries. They are currently assisting children experiencing violence and disarray in Syria along with helping children affecting by immigration laws here in the US."
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand that there are alot of children around the world in need."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There truly are. It's amazing what Save the Children steps in to accomplish. 86% of their donations go directly toward program funding while the remaining 14% goes toward management efforts and fundraising. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That's a pretty good percentage, I think it's one of the highest for charitable organizations."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree. It's one of my favorite parts about Save the Children. You are familiar with sponsorship as previously mentioned but save the children also accepts one time donations without further obligation."
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't know that, but of course it make perfect sense that any charity would accept a one time donation."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "True. Kind of goes without saying I suppose :) Is there a reason you don't currently donate to this charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I help support my own grandchildren whose parents are having a lot of difficulty in the current economy. I have also experienced a significant loss of income, thus working on Mturk to make ends meet."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's very awesome of you and I am sorry to hear of your recent loss of income. I understand needing MTurk for supplemental income as our family is single income right now and sometimes its rough living paycheck to paycheck! I think that is why this opportunity is so unique today. The donation you choose to commit (which can be as little as 1 cent) will be deducted from the payment for this HIT and automatically sent to save the children by the requestor. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, I think I could probably send at least 50 cents, will you be able to match that amount?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The payment for this HIT is 30 cents (at least on my end) and I don't think we can exceed that amount. I will DEFINITELY match you if you are willing to donate the 30 cents from your payment :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh! Ok, well then I can certainly donate the 30 cents  as well. Good way to end my night."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Couldn't agree more :) Thank you for your donation and I wish you the best of luck with your grandchildren and here on MTurk :) "
+        },
+        {
+          "role": "persuadee",
+          "text": "Same to you. Have a good night."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You as well :)"
+        }
+      ]
+    }
+  ]
+}

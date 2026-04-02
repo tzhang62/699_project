@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-161943_26_live",
+  "persuadee": "user_843",
+  "donation": 1.54,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.6,
+        "agreeable": 4.6,
+        "conscientious": 5,
+        "neurotic": 2.2,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 6,
+        "authority": 5,
+        "purity": 4.333333333,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 3,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 22,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good! Hows your day?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "so far so good thanks! I'd like to talk to you about an NGO I know if that's alright with you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yeah sure! What NGO?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of Save the Children? I know a lot of organizations do amazing work overseas - they are one that focuses specifically on helping ensure children have rights to education, health, and safety"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have never heard of them actually, but thats awesome! Education, health and safety are key points that I think are very important to the less fortunate children overseas."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree - certainly important for everyone, but often its the kids who can\\'t speak for themselves that have the hardest time accessing the things they need. Between working with immediate disaster relief (like post hurricane Harvey) or longer term issues - like improving access to clean water in Cambodia, and they are on the \"Wise Giving\" award from Better Business Bureau - which measures how well funds get to the charitable work (versus expensive staff, etc)"
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow. I actaully never knew that the BBB had such a thing to measure that sort of implication. I do know in fact that many NGO's out there do not use the money for the actual mission they are seeking. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think that's why BBB set it up - it's an accreditation for charities to make sure people know how funds are being spent. Have you ever donated to a charity doing work like this?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have donated to The Hunger Project, in which they seek to mobilize permanent programs to end world hunger. Missions are mostly in rural areas of Africa, Latin America and Asia. What about you?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have with Save the Children and Habitat for Humanity. I even went on a trip with Habitat to Malawi which was amazing. The researchers of this study have given participants the ability to donate a portion of the payment to Save the Children. Would you be willing to donate? 77 cents shelters a refugee for a day"
+        },
+        {
+          "role": "persuadee",
+          "text": "Of course! I will donate $1.54! Thank you for telling me that."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you're welcome - thank you for your donation - I really appreciate it!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Your very welcome! I am happy to donate to a good cause. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand that this chat is complete once I\\'ve shared details, and you\\'ve either committed to donate, or decided to decline today. I also understand a \"10 minimum chat turns\" which I think we have hit. Is there anything you think we need to do before hitting \"return\"?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am at 7 chat turns unfortunately. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that's okay - I am glad I asked because I thought they meant 10 total, but you're right - it might be 10 EACH"
+        },
+        {
+          "role": "persuadee",
+          "text": "So how do I donate the $1.54 to that certain charity? Does it give me an option once we're done here?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "the research team collects the donations and sends it. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay awesome. "
+        }
+      ]
+    }
+  ]
+}

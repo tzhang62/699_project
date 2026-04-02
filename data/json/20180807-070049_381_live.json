@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180807-070049_381_live",
+  "persuadee": "user_2226",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4.4,
+        "conscientious": 5,
+        "neurotic": 2,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 4.75,
+        "loyalty": 1.666666667,
+        "authority": 1.8,
+        "purity": 1,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 5,
+        "achievement": 6,
+        "power": 2,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 24,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "I believe in donating to St Jude's Childrens hospital."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If you like donating to Childrens causes, would you consider donating some of your task money to Save the CHildren? Any amount helps."
+        },
+        {
+          "role": "persuadee",
+          "text": "I've never heard of them, what do they do?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would possibly consider it. How much of the proceeds go towards overhead?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's a trusted charity and all the money goes to helping children. Your donation will go right to children's health, safety and education. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That's great! I'm more concerned about developing my own country though."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure, that's important too. But to me, I can't sleep at night knowing that some Syrian children are literally starving to death and I could have helped feed them for the cost of what I spent on coffee today."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is a good point. Do you know anything about UNICEF? It appears they donate to Syrian children as well."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't know much about UNICEF because I typically only donate to Save the Children because I know that my money is going directly to helping the kids. "
+        },
+        {
+          "role": "persuadee",
+          "text": "UNICEF was started by the United Nations, I'd hope all of their money went towards directly helping kids with them too."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't know much about them. You never know with charities with government influence. Is the money really going to children or is it paying for the CEO's million dollar salary?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've found out only 92% of funds go towards helping the children with UNICEF!"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "100% of the funds goes to kids with Save the Children. How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'd like to donate 10 cents."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you consider donating a dollar? That dollar could save a child's life."
+        },
+        {
+          "role": "persuadee",
+          "text": "No I am sorry."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How about 50 cents?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can't afford more than 10 cents."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, 10 cents it is."
+        }
+      ]
+    }
+  ]
+}

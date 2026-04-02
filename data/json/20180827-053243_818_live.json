@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180827-053243_818_live",
+  "persuadee": "user_904",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3.2,
+        "conscientious": 3.6,
+        "neurotic": 1.4,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3,
+        "fairness": 3.5,
+        "loyalty": 4.333333333,
+        "authority": 4.4,
+        "purity": 3.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 2,
+        "universalism": 2,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 26,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello!"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of the charity, Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no I have not...what is it about?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. You can refer to Save the Children's website to gather more information if you like to.   URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "ooo ok...thats good that there is a organization put together to help children in other countries"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it is good. But they are really under funded. Would you be willing to donate to the charity now?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will have to read up more about the organization before i just give my money up because there is fake charities in the world"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand that. Your donation is essential to help ensuring children's rights to health, education, safety, etc. Your donation will make a tangible impact for the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes i understand that because every sunday i would go to the homeless shelter in my town and help collect clothes for the people that need it.it is something i do once a week because it is the right thing to do.."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is the right thing to do. That helps people directly in your community. A lot of these children don't have people like you in their community. There is a lack of support for children in developing countries, especially in war zones. For instance, millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. Your small donation can address such problems."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes i have read about that and that is said for those children...where are you from?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm in the United States. I live in Indiana. "
+        },
+        {
+          "role": "persuadee",
+          "text": "cool i never been how is it?? I live in new york"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The weather is totally hit or miss. Right now it's in the 90's and sooo humid! Indiana is so flat and really all looks the same. We have a lot of farmers here. So it's true, there is a lot of corn in Indiana. lol  How much would you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "at the moment i would have to say 0 because i don't know to much about the charity...sorry "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Bummer, even 5 cents of your pay out helps!!! But I do get it. Please consider giving even 5 cents. How is NY? I would love to travel there one day. I bet everything is so over priced."
+        },
+        {
+          "role": "persuadee",
+          "text": "yes everything is high priced "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I figured! IN is really conservative. Again, look over the charity information and consider a small donation "
+        },
+        {
+          "role": "persuadee",
+          "text": "I will look at the website after this survey and read more about it..I promise "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hope so. Like I said even a small donation of 5 cents is tremendous to them. Thank you and have a wonderful day"
+        }
+      ]
+    }
+  ]
+}

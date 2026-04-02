@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180830-185954_395_live",
+  "persuadee": "user_1858",
+  "donation": 0.25,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.8,
+        "conscientious": 4.6,
+        "neurotic": 1,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 6,
+        "loyalty": 2.666666667,
+        "authority": 3.4,
+        "purity": 2.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 3,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 45,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good evening!  How are you doing?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Im well, how about you? "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I just got back from a trip to help Haitian Refugees with Save the Children, an amazing organization...and had a wonderful time."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, nice! Do that kinda stuff often? "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I try to go on an international mission trip every three years.  Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thats very good of you to be involved. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever been on a mission trip, or traveled to help children overseas?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No. I dont have the fortitude or time to help in that way. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Understand...there are other ways to help.  I thought you might be interested in checking out the Save the Children website here:  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks! Ive seen it before and have donated. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is wonderful.  I know that not everyone has time to travel and do hands on work.  But, donations go a long way in helping out.  For example, just 77 cents a day can help shelter a refugee family.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I always donate when I have extra money. Its been a bit tight lately though. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Understand...My wife and I just had a child, so we understand tight budgets and paying off bills.  However, every little bit helps.  You can donate some of your task payment to Save the Children right now.  You can choose any amount from $0 to all of your payment ($2).  Is that something you think you could do this evening?  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I am willing to part with .25 cents. Its not much but I know it will go to a good cause. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That would be wonderful!  Thank you for agreeing to donate to this worthy and important cause!  Thank you!"
+        },
+        {
+          "role": "persuadee",
+          "text": "My pleasure. It will help them more than me. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's amazing how much small donations by many people add up.  Thank you again!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You are very welcome. I hope a lot of people help. Every little bit does help. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'll put you down for $0.25 "
+        },
+        {
+          "role": "persuadee",
+          "text": "You got it. Have a great night!"
+        }
+      ]
+    }
+  ]
+}

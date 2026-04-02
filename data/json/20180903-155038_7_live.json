@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-155038_7_live",
+  "persuadee": "user_518",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 3.2,
+        "conscientious": 2.6,
+        "neurotic": 3,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 4.25,
+        "loyalty": 3.666666667,
+        "authority": 3.6,
+        "purity": 4.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, I hope you are enjoying your day today. I have a question for you, do you enjoy helping children in need?"
+        },
+        {
+          "role": "persuadee",
+          "text": "hello yes, I enjoy helping children"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is wonderful, me too. Have you heard of the charitable organization called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no, no, he heard about it before but it seems interesting and beneficial"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well let me tell you a little about the mission of Save the Children, it is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "that seems very well I congratulate you"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Imagine if everyone in the US donated a small amount to this charity, it would make a huge difference in the lives of these children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Of course, if we all contribute a grain of sand out of a large amount"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exactly. I don't have much money but even a small contribution makes me feel proud that I can help children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Of course I do not have much money either, but I would like to contribute a small amount"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is wonderful, let me tell you what your donation would go towards. It goes toward their education, healthcare, emergency disaster relief, hunger, and something that is important to me, protection against abuse, neglect, violence and exploitation."
+        },
+        {
+          "role": "persuadee",
+          "text": "great that makes me feel better person"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can donate up to $2 from this tasks profit, how much are you willing to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate 1 dollar"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "awesome, at the end of this tasks it will ask you how much you would like to donate and you will write in the amount of 1 dollar. That 1 dollar is going to make a huge difference for those children, I am impressed with your generosity."
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you very much to you"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am proud of you! "
+        },
+        {
+          "role": "persuadee",
+          "text": "and I of you, bye"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you, have a great day"
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you also!"
+        }
+      ]
+    }
+  ]
+}

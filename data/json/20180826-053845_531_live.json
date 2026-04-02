@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180826-053845_531_live",
+  "persuadee": "user_1185",
+  "donation": 0.3,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.2,
+        "agreeable": 4.8,
+        "conscientious": 3.4,
+        "neurotic": 3,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 6,
+        "loyalty": 3.333333333,
+        "authority": 3,
+        "purity": 3.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 5,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 61,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 9,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an amazing charity that helps kids who are in desperate need. They can help with safety, education and more. You can donate some of your earnings to this amazing charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "I believe in this charity, but still wonder how much of the money I donate actually helps."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Every little bit makes a difference. When you have people who are so poor, it's amazing what a tiny amount can do."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would gladly give my earnings to this charity.  Children hold the future of the world."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is really so heartbreaking when you see all of these kids not having enough to eat. It really breaks the heart. They are so little. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I know, it always amazes me how many children are suffering around the world.  It is so sad."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Even the little bit you donate from your earnings can go a long way to making a difference for a child. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Though MTurk they should raise quite a bit.  Even though it is only .30 for this hit, with the number of people it adds up."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's what happens. Even small amounts make such a big difference when they are added up. That's why it does make such a difference to even do small things. "
+        },
+        {
+          "role": "persuadee",
+          "text": "In my personal life I do pay attention to all the details and the reviews of charities.  There are so many worthy causes that I try hard to make sure my meeker amounts go to benefit the most. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "And Save the Children is a great charity. They really do help so many kids and people. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I know they are a well established charity so should have all the resources, administration wise, to get the money where it is needed most."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think it's wonderful that you are doing this and are going to donate. It is such a great thing to do. "
+        },
+        {
+          "role": "persuadee",
+          "text": "It makes me feel that even though not enough I have done a little something."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You do what you can, and that is all that matters. But you should feel good about this little amount. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I live in a very rural area, people in my town are extremely poor and it still amazes me how they will take what little they have and take care of each other.  "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is very sweet. And these small things just make such a difference. "
+        },
+        {
+          "role": "persuadee",
+          "text": "It is hard to watch and not reach out to help a child.  I do what I can in my own community and the town comes together this time of year to make sure each child has school supplies.  It is really sad that Save a Child exists, the world should be a safe place for children and there should be no need. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It should be. But with people helping it can at least make a difference. I think everyone can do their part. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree, it has been very nice chatting with you and I hope you have a great day."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much. Can you tell me now how much you would like to donate? You can choose any amount to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate all of my payment."
+        }
+      ]
+    }
+  ]
+}

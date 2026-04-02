@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-170041_976_live",
+  "persuadee": "user_1276",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4,
+        "conscientious": 4.6,
+        "neurotic": 3.6,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 2.2,
+        "fairness": 4.25,
+        "loyalty": 3.333333333,
+        "authority": 2.6,
+        "purity": 3.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 2,
+        "benevolence": 2,
+        "universalism": 2,
+        "self_direction": 1,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey! How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am doing great how are you doing?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm not doing too bad. It's been a good long weekend!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Agreed! our newborn has been pretty grumpy the last couple days"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well congratulations on your newborn!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you she is a beautiful little girl. Even during her grumpy days I would not trade her for anything. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's lovely, you can never get those grumpy days back."
+        },
+        {
+          "role": "persuadee",
+          "text": "Nope and they are usually paired with the good days. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, you have to take the good with the bad."
+        },
+        {
+          "role": "persuadee",
+          "text": "Absolutely. Is there something we are supposed to be discussing in particular?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of the charity Save The Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I actually have. I have made contributions to them before. Actually just last week I sent $20 donation to them!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Nice! They're a very good organization that are trying to make a difference in children's lives in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes they are! And with the new daughter I understand the need more than ever."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you like to donate any part of your task payment to Save The Children today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I was actually thinking of keeping this bonus and sending a percentage of my payout at the end of the week. that way I can give them a larger donation. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's understandable. Any bit helps and that's a mighty thing for you to do."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you! Have you donated to any organization like this before?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have. I donate to them every chance I get to do this hit, and I work at a Children's Hospital and I donate there as well."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is truly amazing! "
+        }
+      ]
+    }
+  ]
+}

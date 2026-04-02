@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180723-094242_630_live",
+  "persuadee": "user_2089",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 5,
+        "conscientious": 4.2,
+        "neurotic": 2.6,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 4.5,
+        "loyalty": 2.666666667,
+        "authority": 5.2,
+        "purity": 6,
+        "freedom": 1
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 1,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 41,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am okay. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i'm doing great! I'm working for Save The Children organisation, have you heard about it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I haven't. Can you tell me more about it?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "sure. Save the Children is an international NGO that promotes children's rights and provides relief and helps support children in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "What types of programs does it offer?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they ensure children's rights to health ,education and safety. They are currently helping Syrian children"
+        },
+        {
+          "role": "persuadee",
+          "text": "On my side I don't have information about the task, only that we are trying to come up with a donation agreement. Are you looking for a donation for the charity?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes, You can donate as little as 1 cent and as much as 2 dollars. your donation will be directly deducted from your task payment"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, that is good to know. What types of things are being done to help the children in Syria?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "1000 children were killed or injured and the donations can address these problems. Our organization gives shelter to those kids, feed them and take care of them"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know what percentage of donations goes directly to programs (as opposed to overhead costs, salaries, and expenses)?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes, 86% of all the donations goes to programs and the rest goes to maintaining the fund, ads, etc"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds pretty good. What other countries are they working in right now?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are actually helping children at the US Mexican border to reunite with their parents"
+        },
+        {
+          "role": "persuadee",
+          "text": "What inspired you to work for Save the Children?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have a son and I can't imagine seeing him hungry or in pain or afraid of being killed. i want to help all the children in the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's an honorable reason. :) What is the one thing you would say to someone to encourage a donation?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "a couple of cents or a couple of dollars might not make a difference in your life but it can make a huge impact on some child's life"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is a good way to think about it. And every little bit can add up."
+        }
+      ]
+    }
+  ]
+}

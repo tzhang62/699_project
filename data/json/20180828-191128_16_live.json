@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-191128_16_live",
+  "persuadee": "user_299",
+  "donation": 0.15,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 3.8,
+        "conscientious": 4.2,
+        "neurotic": 2.2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4.5,
+        "loyalty": 2.666666667,
+        "authority": 4,
+        "purity": 4,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 1,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 43,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey, how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am well.  How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Doing very good. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Is there anything exciting happening?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The exciting thing happening currently is that we have a very important task at our hands and i hope you can help with this task. Have you hear of the charity Save The Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I have heard of it before, but I'm not sure. Tell me more about it."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. Our main task is ensure that all children have equal opportunities and to do that we truly need your help with donations to fund this amazing movement."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds really great.  Do you know what countries they are assisting now?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " For instance, millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. Countries with War Zones especially are in desperate need of support and funding. Would you be able to make a charitable donation today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds scary and I'm glad there is an organization like this.  Are we certain the money makes it to the children?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The smallest amount in donations does the greatest deed for humanity. You can decide the amount and it will go to proceeds of Save The Children. The donation can come from this task at any humble amount."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds convenient!  I think I would like to donate."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We greatly appreciate your support! Your donation will make a tangible impact for the world. Will you please select the amount for your charitable donation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'd like to donate 0.15"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Fantastic! Feel free to view our website and see the impact of your efforts!  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is awesome.  Do you donate to them as well?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, i make regular donations at the end of each year. It serves us well to do the most we can for those who cannot."
+        },
+        {
+          "role": "persuadee",
+          "text": "Very noble of you and I hope others will do the same.  I hope the children get what they need!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The world is a better place with kind hearted individuals just like you, Thanks!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you very much and I appreciate you bringing it to my attention."
+        }
+      ]
+    }
+  ]
+}

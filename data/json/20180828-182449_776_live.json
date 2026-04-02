@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180828-182449_776_live",
+  "persuadee": "user_1630",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 2.8,
+        "conscientious": 3,
+        "neurotic": 3.2,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 3.25,
+        "loyalty": 3.666666667,
+        "authority": 3.4,
+        "purity": 4.333333333,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 2,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 25,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "good night would you like to donate any money to save the children from your payment that you get from this task"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I want to keep mine. I choose $0."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "even a penny helps! "
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I think I will be keeping my money, sorry."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. Some children die because they dont have any food, water or clothing you can help in ensuring a childs right to live "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is very unfortunate. I hope that their suffering stops."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you dont need to hope, you can help "
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't think I can help, unfortunately."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "a coffe a day, a lunch a day, a dinner a day. All these kids need is a penny millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is very humbling. The world is a crazy place"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i hope you're never in a situation where you need help ! not even a penny thats a real humbling experience "
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope that I never do. I need to use this money, unfortunately."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what do you need this money for "
+        },
+        {
+          "role": "persuadee",
+          "text": "To live my life and pay my rent. It is very pressing"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "to bad millions of children wont be able to live there lives, eat food, have a home to pay rent for, or be able to live a normal  life. A penny will not make or break you but it can help these children "
+        },
+        {
+          "role": "persuadee",
+          "text": "Did you donate? How much have you donated?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "im donating 0.10"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is a rather low amount!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "all im asking you to donate is 0.01 thats very low "
+        },
+        {
+          "role": "persuadee",
+          "text": "I think maybe I can do that. $0.01 sounds nice."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you !"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-135612_884_live",
+  "persuadee": "user_548",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 5,
+        "conscientious": 4.6,
+        "neurotic": 2.4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 2.5,
+        "loyalty": 4,
+        "authority": 4.8,
+        "purity": 6,
+        "freedom": 2
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 5,
+        "universalism": 2,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 49,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 10,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello!  How often do you donate to charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I try to donate when I can.  At least a couple of times  a  year."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of the Save the Children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I've heard of it but not sure exactly what they do."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization.  One of their focuses is on promoting rights for children."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's good to know.  i like charities that help children."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you typical donate to charities that help children or do you donate to other causes?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have donated to both types.  I have children though so I think children's cause are important."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think Save the Children charity may be a good potential charity for you.  Would you like to hear about some of the benefits the charity provides?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I would."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Donations to Save the Children would help improve children's access to healthcare and education.  Those are two vital fields necessary for a child to improve their life."
+        },
+        {
+          "role": "persuadee",
+          "text": "Those purposes sound important!  "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are!  Additionally, they also help to improve the safety conditions of the children.  In Syria, children face the threat of violence every day.  In the first two months of 2018 alone, 1,00 children were killed or injured by the violence.  Save the Children helps to protect those areas."
+        },
+        {
+          "role": "persuadee",
+          "text": "it sounds like they do good and important work!"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is one of the only charities that I trust.  They seem to be a very credible organization."
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree.  They sound great."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It can be so hard to find a charity that actually does what they are going to do.  I used to be turned off from many charities for their behavior."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I agree!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you like to donate any money to Save the Children?  It can be any amount from $0 to $2.  It will be deducted from your task payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I would like to donate $1.  Thank you for all of your information."
+        }
+      ]
+    }
+  ]
+}

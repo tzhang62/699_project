@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180723-082451_335_live",
+  "persuadee": "user_1363",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.8,
+        "agreeable": 1,
+        "conscientious": 1.8,
+        "neurotic": 4.2,
+        "open": 1
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 1,
+        "purity": 1,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 1,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 1,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there, how are you doing today? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi! Doing good. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing good. I was wondering if I could talk to you about donating to Save the Children today? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, of course. What are they about?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! They're an international organization that promotes children's rights and helps give children aid in developing countries. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds wonderful!"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Isn't it? And we're not asking for a lot, just some or all of your incoming payment for your task. It's going to a really good cause! "
+        },
+        {
+          "role": "persuadee",
+          "text": "What kind of aid do they give?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They help provide water, give children access to education, give girls tampons so that they can attend school on their period, give them vaccines - things like that. "
+        },
+        {
+          "role": "persuadee",
+          "text": "A couple of organizations claim to do that. Why should I donate to this one in particular?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You're right. A lot of organization collect funds and then it goes to administration or advertising and not a lot of money goes to the people who need it the most. Save the Children makes sure to give as much as they possibly can, because they understand that when it comes to people who are starving, every penny counts."
+        },
+        {
+          "role": "persuadee",
+          "text": "Is there any concrete proof that they do? Words are just words sometimes."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I totally understand that! They have a full list of the percentages that they spend on each thing at  URL so you can see exactly where your money is going! "
+        },
+        {
+          "role": "persuadee",
+          "text": "I am reviewing the site right now. So what are the amounts for donation accepted?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much for even taking the time to consider it! I know I always feel so selfish when I'm eating lunch and I see a commercial for people who are starving, it just really gets to me and I'm so glad you care about making a difference as well! You can choose any amount between 0 and all of your payment for this task. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. I'll donate $0.50."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you sure you don't want to donate any more? Save the Children really appreciates every penny that they get and it really goes to a good cause. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Unfortunately, it is all I can afford at the moment."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand that. Everyone at Save the Children really appreciates your donation! "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm glad you are fighting for a cause to help others. It is very refreshing to see."
+        }
+      ]
+    }
+  ]
+}

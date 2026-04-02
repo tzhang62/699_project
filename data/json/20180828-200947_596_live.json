@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-200947_596_live",
+  "persuadee": "user_336",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.4,
+        "agreeable": 2.6,
+        "conscientious": 4,
+        "neurotic": 3,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5.75,
+        "loyalty": 4,
+        "authority": 4.2,
+        "purity": 3.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 2,
+        "power": 2,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 53,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of the Save the Children organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not sure, don't recall hearing about that at the moment"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's an international non-governmental organization that promotes children's rights, provides relief, and helps support children in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "OK, sounds noble"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, they do incredible work. Children in developing nations die from hunger and disease every day. They use their funding to help change that"
+        },
+        {
+          "role": "persuadee",
+          "text": "And there aren't other organizations doing the same?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm sure there are, but Save the Children has high rankings for their good work and charity. You can see information about it on their website:  URL s/about-us/awards-and-rankings"
+        },
+        {
+          "role": "persuadee",
+          "text": "So what is done with the moeny they get?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The money goes right towards helping children! For instance, they've been helping children in Syria who are growing up facing the violence there."
+        },
+        {
+          "role": "persuadee",
+          "text": "And the money doesn't mysteriously disappear at the borders between nations?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "As I mentioned, they are a highly ranked charity. Charity Navigator gives them 3 of 4 stars based on their efficiency and capacity."
+        },
+        {
+          "role": "persuadee",
+          "text": "But there are higher ranked charities, such as Christian Relief Fund"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children isn't a religious organization, it has no agenda except to help children around the world. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Perhaps, though I don't recall a case of religion inhibiting what Christian Relief Fund does."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In any case, I'm sure you can agree that saving children around the world is a worthy cause. A much more meaningful way to use your spare change than buying a coffee or a bag of chips from the vending machine. Small donations make a huge impact on the children and their families."
+        },
+        {
+          "role": "persuadee",
+          "text": "True, much more worthy then Starbucks"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So, how much would you be willing to donate to this charity now? You can choose any amount up to $2"
+        },
+        {
+          "role": "persuadee",
+          "text": "Regrettably I can't give anything, but I have given to others recently."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180830-185816_181_live",
+  "persuadee": "user_1825",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 5,
+        "conscientious": 4.6,
+        "neurotic": 1.6,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 5.75,
+        "loyalty": 2.666666667,
+        "authority": 5,
+        "purity": 5.333333333,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 5,
+        "power": 2,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We are supposed to donate some money to Save The Children. How do you feel about that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it is a great idea, however I am unable to donate at this time!I am also skeptical about making online donations! "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well it is easy and they will just take it out of our pay."
+        },
+        {
+          "role": "persuadee",
+          "text": "Will you be making a donation from your pay?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Definitely; it is a worthy cause"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is awesome for you! I will not be making a donation today! Honestly I believe this chat is to gain money (donations) and not to discuss social issues. Based on your responses Im sure your not a random person. So how often do you actually get people to make the donations?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is actually kind of hard. Many do not see the need or care."
+        },
+        {
+          "role": "persuadee",
+          "text": "Social media might be a better platform for gaining donations. I would actual consider making a donation that way because it appears more trustworthy"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If that works for you, sure. I would be happy with that, because the need is so large. Our government is doing almost nothing to help children in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would have to agree with this statement. What comes to mind when I think about kids in need and the government is the need to provide free lunches for all students. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well yes. They can need much more than that, unfortunately. Fresh water and clothing is often not available in the third world."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, there is much more. When there is so much going on in the US in regards to government neglect, it is difficult to think about the struggles of the third world countries. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is up to us to help, a situation that probably will continue regardless of who is in charge of our government."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, it is cliche but we can make a difference. Of course, donations play a major role in helping! No, I am still not donation today!"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Alright. You could visit the Save The Children website. It is very interesting and informative.  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I will thank you for providing the website!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I can just tell you that helping is very satisfying. Doing something that matters. You could consider it a hobby like golf or a book club."
+        },
+        {
+          "role": "persuadee",
+          "text": "Agreed, I love helping others. I often donate goods and food to help others. I am always willing to donate my time to support great causes! I believe more people would be willing to help others if given more \"options\\' for doing so. Asking for money \"donations\" is great but it definitely has yet to solve the issues going on in the world today! "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It has been good to talk to you. I hope you will think about helping today."
+        },
+        {
+          "role": "persuadee",
+          "text": "Great talking to you as well! Have a great evening!"
+        }
+      ]
+    }
+  ]
+}

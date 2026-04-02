@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-072612_12_live",
+  "persuadee": "user_1677",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 5,
+        "conscientious": 3.6,
+        "neurotic": 3.8,
+        "open": 4.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5.25,
+        "loyalty": 1.333333333,
+        "authority": 3.6,
+        "purity": 1,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 1,
+        "achievement": 3,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! how are you doing today"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, I'm doing well how are you? well, ho"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing well, thank you. Do you donate at all?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've thought about it but never have. Do you? "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I try to the best I can, but i focus on charities I feel strongly about, such as save the children!"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's such a good charity! We try to donate goods we have our kids outgrow as opposed to mone "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is an excellent way to donate. There are so many children in need"
+        },
+        {
+          "role": "persuadee",
+          "text": "And it's never the kids fault, they have no desicion in their situation, they shouldn't have to suffer "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I completely agree. That is why it is so important to give back. even just a couple of cents can go a long way"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is soo true"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Will yoube willing to donate any cents today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I could donate .30 today"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is very generous. most people don't donate any"
+        },
+        {
+          "role": "persuadee",
+          "text": "I know it's not a lot but it's what I can do at the moment. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "even just 5 cnts can make a deifference, so 30 is even better!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I always imagine the donations that matter are in the 100s not cents.  "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "if everyone in the US gave 5 cents, that would raise over 16 million dollars. it all counts!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I never thought of it that way before! "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "every little bit helps!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Are you donating any today as well? "
+        }
+      ]
+    }
+  ]
+}

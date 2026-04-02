@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-230057_631_live",
+  "persuadee": "user_2147",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.8,
+        "agreeable": 4,
+        "conscientious": 1.6,
+        "neurotic": 2.2,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.4,
+        "fairness": 1.75,
+        "loyalty": 5.333333333,
+        "authority": 4.8,
+        "purity": 5,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 1,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 6,
+        "achievement": 3,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 44,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, would you be interested in donating some of your bonus to a charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Mybe , Maybe not . That depends on the charity :)"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It would be for a charity meant to help young kids. Save the Children is its name. It would mean a lot! It all adds up and makes a difference in their lives :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "hmmm Im not really big on that one but thanks for the offer"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you ever like to donate toward causes? If so, what kinds stand out to you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I dont really like to donate . Especially to anything big. If  I did though it would be to local animal shelters.  Animals are close to my heart"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What do you mean by anything big? Wouldn't it be nice to donate toward something 'big' enough to help others in a meaningful way? I love animal causes though, and definitely agree."
+        },
+        {
+          "role": "persuadee",
+          "text": "big as in they have a huge advertising budget  and ceos get huge money  like Susan G Komen and charities like that"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's always horrible. This childrens cause though is just from the university, all the proceeds go to them directly. I don't think it's about turning a profit, as much as it providing kids food, school supplies, safe homes, etc. To those in terrible situations who need it."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is sad.  Is it local ? I dont think 1 penny should go overseas when there is so much suffering here"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I just looked that up for you - theyre actually headquartered in London, but they serve 120 countries around the world. This includes the US too"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well thats good but if I were to donate to something it would have to be 100 %  USA  .. America First . Honestly though Id rather help animals"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What are your thoughts when other countries pool efforts to help americans?"
+        },
+        {
+          "role": "persuadee",
+          "text": "When does that ever happen ?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "After the 9/11 attacks, what is often overlooked is that many other countries donated toward the US to try and help. Even people in countries in the middle east and so on. I think its always really nice when people overlook any differences or distance to try and help others in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well that is nice but  those occurences  are rare. Like the president said  we have to put ourselves first because no other country will... Hence  America  First"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think if everyone thought like that, nobody would get helped. The only people who would be okay would be those born rich and advantaged."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well I think we have a big disagreement on how much other people help us . I think Houston, New Jersey, Hurricane Katrina  have taught us we have to depend on ourselves"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will choose  $0  .  Overseas  need is just nothing  that tugs at my heart . "
+        }
+      ]
+    }
+  ]
+}

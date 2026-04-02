@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-175706_443_live",
+  "persuadee": "user_1507",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.6,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 1.6,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 4,
+        "loyalty": 2.333333333,
+        "authority": 5,
+        "purity": 5.333333333,
+        "freedom": 2
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 6,
+        "power": 6,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 10,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not. What can you tell me about it?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is an international non-governmental organisation. It promotes children's rights"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds interesting. I am all for helping children in any way possible."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be interested in donating to this charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would want to do some research first but that would be a possibility. I like to learn as much as I can about an organization before donating."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Kids are dying from hunger every minute. Don't you want to help stop that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Of course I do. I also want to make sure my donations are not going into the pockets of money hungry CEO's. How do you feel about that?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand, but I can assure you that is goes directly to the kids."
+        },
+        {
+          "role": "persuadee",
+          "text": "How can you assure me? Do you work for them?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do not, but they are a very professional organization. It is an international company."
+        },
+        {
+          "role": "persuadee",
+          "text": "Save the Children International's CEO Helle Thorning-Schmidt earned $299,136 in 2017. Simple Google search."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That isn't a lot for a CEO."
+        },
+        {
+          "role": "persuadee",
+          "text": "No its not. However, that is only salary. It doesnt include extras that all CEO's receive."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There isn't a lot of support for children in developing countries. This should make you mad and want to help."
+        },
+        {
+          "role": "persuadee",
+          "text": "Have you personally donated?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, why don't you join me?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is impossible at this time. I just do not have the funds available. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment.\""
+        },
+        {
+          "role": "persuadee",
+          "text": "I chose to donate $0."
+        }
+      ]
+    }
+  ]
+}

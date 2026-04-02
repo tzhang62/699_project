@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180829-115223_595_live",
+  "persuadee": "user_66",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2,
+        "agreeable": 4.8,
+        "conscientious": 5,
+        "neurotic": 1.4,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5,
+        "loyalty": 4,
+        "authority": 4.8,
+        "purity": 5,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 50,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, how are you today?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm pretty good, the weather where I am is still hot, cant wait for the summer to end."
+        },
+        {
+          "role": "persuadee",
+          "text": "I totally agree!  It is so humid where I live and everyone has a summer cold right now."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yuck, summer colds are the worst!"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is true, it makes you feel like doing nothing at all.  So i'm sitting here working on my computer drinking hot tea."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm drinking ginger ale, with maximum amount of ice cubes my glass can hold, lol"
+        },
+        {
+          "role": "persuadee",
+          "text": "I love ginger ale, I am a vegan, so I eat alot of ginger already and I don't normally drink sodas, but when I do, it's ginger ale."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yeah you can get some great ginger ale's from whole foods etc, which are made with stevia and wot not, I don't drink traditional sodas myself, anyway, if I may digress. Have you heard of an organization called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have heard of save the children, do you work with them?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No I don't, but I was wondering if you would be willing to donate a portion of your task money to this worthy cause?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I love helping children and animals in need and I know a lot of children are malnourished in the world, it's sad.  Before I donate, How can I find out more about Save the children? "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is their website URL  it is a truly worthy cause, to support children's rights to healthcare, education, etc."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, I looked at the website and I would love to donate to Save the Children"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Fantastic, your donation will have a tangible impact on the world, may I ask how much you are willing to donate at this time/"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate half of the money I earn on this task, which will be 1.00"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great that is very generous of you. And the children of the world appreciate it, as do I."
+        },
+        {
+          "role": "persuadee",
+          "text": "You are very welcome, thank you for sharing the Charity information with me today.  How do i donate?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can go to the website I posted earlier."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, I will do that and I will also ask other people and family to donate as well."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-150559_933_live",
+  "persuadee": "user_2225",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 3.8,
+        "conscientious": 2.2,
+        "neurotic": 1.8,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 1,
+        "purity": 2,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 1,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 76,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello, what is your opinion about charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "There are good ones and bad ones"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "tell me about the good ones?"
+        },
+        {
+          "role": "persuadee",
+          "text": "homeless shelters, food pantries, environmental stuff."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what about the bad one?"
+        },
+        {
+          "role": "persuadee",
+          "text": "diseases, veterans, children"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "do you ever donated to charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "whenever i can afford it; i'm pretty poor"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i understand you, do you want me to thell you about the todays charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "if you would like to"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "the todays charity is called : save the children. They help children around the world. do you want more info=?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like one I would never donate to."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "why is that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Did you see my list of bad charities above?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i saw it, just wanted to know why?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Saving children encourages overpopulation"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes but children are the future. So you are not willing to donate today? i just have to ask"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not a chance.  i hope you aren't going to donate and endanger the environment."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you for your honesty. i dont know yet"
+        },
+        {
+          "role": "persuadee",
+          "text": "It would be irresponsible to do so"
+        }
+      ]
+    }
+  ]
+}

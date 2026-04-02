@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180829-092612_565_live",
+  "persuadee": "user_123",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4.6,
+        "conscientious": 4,
+        "neurotic": 4.8,
+        "open": 2.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 4,
+        "loyalty": 3.666666667,
+        "authority": 5,
+        "purity": 5.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 21,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm good, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing pretty well. I'm actually just chilling at work as it's pretty slow today. Would you have a few moments to talk about a charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure. Please tell me about it."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well the charity is called Save the Children. Have you ever heard of them before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I have heard of it, but I don't know much about it."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. It's a non profit that is run completely on donations."
+        },
+        {
+          "role": "persuadee",
+          "text": "What kind of work have they done already to help?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well in 2017 alone, 155 million children were helped because of this program, including 237,000 in the US"
+        },
+        {
+          "role": "persuadee",
+          "text": "How were they helped? Was it helping them in regards to their home life? Education? Or something else"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well a few things they help with are Education, Health, Protection (IE protection from abuse), Hunger"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds like a good charity"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree. Since they're run completely on donations, do you think you could spare $2 today to help them continue their mission?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I can"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's fantastic news, and I'm sure the children will truly appreciate it. Do you have any questions on how it will get to the charity? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Honestly, not really considering it's a one time donation of only $2.00 through a website I trust. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Haha that's okay, I figured I'd ask anyways, as some people are concerned. Do you have any other questions on the charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't think so"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great. We really do appreciate your donation, and the kids will benefit from it as well"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks! Is there anything else I do now to complete this mturk task?"
+        }
+      ]
+    }
+  ]
+}

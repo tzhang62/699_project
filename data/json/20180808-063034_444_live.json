@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180808-063034_444_live",
+  "persuadee": "user_1412",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2,
+        "agreeable": 3.4,
+        "conscientious": 4.4,
+        "neurotic": 2.4,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 5.25,
+        "loyalty": 2.666666667,
+        "authority": 5.8,
+        "purity": 3.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 4,
+        "benevolence": 1,
+        "universalism": 1,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 1,
+        "achievement": 2,
+        "power": 5,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 41,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How's it going"
+        },
+        {
+          "role": "persuadee",
+          "text": "it's going good so far this morning for me.  what about you? "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Another day in paradise "
+        },
+        {
+          "role": "persuadee",
+          "text": "haha. do you live in the states ?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great state of Texas. How about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "chicago.  so what is this about anyway? it says a child's charity. I am lost."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I guess I'm supposed to persuade you to donate your bonus to the save the children charity.....I want you to keep your bonus obviously"
+        },
+        {
+          "role": "persuadee",
+          "text": "it would help to know what childrens charity as well with some information about it.  usually thats how you persuade ppl to donate. show a pic of a kid etc.  "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do not wish to donate.  I've been given no info about the charity. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They help children in warzones and other poor nations to get food and clothes"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh ok, who is they? what is the organization ? "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save The Children is the name"
+        },
+        {
+          "role": "persuadee",
+          "text": "no, I do not wish to donate at this time.  there are other charities I'd like to donate to over this one. I'm sorry.  I don't have a lot to work with either. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Think of the poor kids in Syria who could get so much for the price of a coffee in Chicago. Do you really need all you have when they have nothing at all?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't have much money for myself either which is why I consider this to be my part time job. I already work full-time to make ends meet. I'm sorry"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "But you have a full time job, food, shelter and I'm sure you have family and friends. These kids families were murdered and they live in rubble that used to be their home, nobody to care for them and they only eat what they can find off the street from the dead. If they eat at all"
+        },
+        {
+          "role": "persuadee",
+          "text": "that is very sad.  I'd like to look into this charity more before I donate as well.  I'd like to see how the money is dispersed in the company "
+        }
+      ]
+    }
+  ]
+}

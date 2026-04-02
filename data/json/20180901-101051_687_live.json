@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180901-101051_687_live",
+  "persuadee": "user_1637",
+  "donation": 0.03,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 2.6,
+        "conscientious": 5,
+        "neurotic": 4,
+        "open": 2.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 2.2,
+        "fairness": 4.75,
+        "loyalty": 1.666666667,
+        "authority": 4,
+        "purity": 1.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 1,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 1,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 1,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 7,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello how are you doing?"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi, I am well, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Im doing good myself thanks for asking. Have you heard of a foundation called \"Save The Children\"?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have heard of that before"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Did you know millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I didn't know the statistics, that is very unfortunate to hear"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It really is. Do you donate to the charity now? If so how much a month?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I donate pretty regularly with my kids in school, they have different charities they help out each month."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be interested in donating some of your payment today toward Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I suppose I could donate some of my payment today. I will donate 10% of my earnings."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That would be great! I believe everybody has a moral responsibility to help others in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "I do believe you're right. unfortunately there's a lot more need than I can fix with my $2!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Even the smallest of donations can help a lot of children and their families."
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, I agree, that's why I try to do a small amount for each charity I am presented with. each one does something so unique."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thats great to hear, empathy and sympathy goes a long way and is lacking in society so its great to hear another parent trying to help out as much as they can."
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you, likewise! are there any other charities you like to donate to regularly?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do have a local charity for homeless citizens, we can donate and put people up in a hotel for a discounted rate, to get them out of the heat/cold and get them a nice meal. Its not much but everybody deserves a helping hand when they are down and out."
+        },
+        {
+          "role": "persuadee",
+          "text": "a warm night and meal sound good to me, even if its once in awhile. thats a great organization."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree in full! Well I totally appreciate your willingness to donate 10% of your task payment today. I will be matching your donation. "
+        },
+        {
+          "role": "persuadee",
+          "text": "that is wonderful to hear! thanks for telling me about the charity. I am happy to help."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you again! Have a great day!"
+        }
+      ]
+    }
+  ]
+}

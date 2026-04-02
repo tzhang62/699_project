@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-062509_807_live",
+  "persuadee": "user_1103",
+  "donation": 0.15,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4.4,
+        "conscientious": 3.8,
+        "neurotic": 3.4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 5.75,
+        "loyalty": 3,
+        "authority": 5,
+        "purity": 5.333333333,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 4,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 63,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 8,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Doing fine.  How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing alright! I would like to talk to you about a charity, do you donate at all?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do. I have a few local charities I like."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is great. Have you heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Only generally. What do they do specifically?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They help raise funds to ensure children's rights to health, education, safety, etc. around the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "Rights or actual access?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "actual access. They have been helping children suffering in war-torn areas, for example"
+        },
+        {
+          "role": "persuadee",
+          "text": "There are enough of those areas."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "exactly, and it is not fair for these children to suffer "
+        },
+        {
+          "role": "persuadee",
+          "text": "Right. What's your proposition?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I encourage you to donate some or all of your bonus today to help save these children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Let's settle on $.15 for today."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "every little bit helps! .15 is great!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You bet. Hope they get to use it right away."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes the researchers ensure that the money gets to the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Excellent.  They must have a pretty decent charity rating."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They do what they can to help the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Anything else I can do for you?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180723-044617_32_live",
+  "persuadee": "user_1367",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 3.2,
+        "conscientious": 3.8,
+        "neurotic": 4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 5,
+        "loyalty": 4.333333333,
+        "authority": 4,
+        "purity": 4.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good Morning! I am asking for a donation to Save the Children. Have you heard of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good morning!.. Have a nice day... Ya I heard something about it"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is an International Charity to help children's lives become more stable through education, food, and good health."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh.. That's very interesting.... What is the name of Charity??"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Childre. I think that we need to help these children. It would be in the best interest of all of us to have healthy well educated children, especially in developing countries where children suffer the most. Don't you agree?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ya... I agree with you... We need to take care of those children."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Many children in these countries live in a war zone. Places like Syria and parts of Nigeria are so dangerous that children do not have the chance of a happy, healthy life. If you could donate a small amount from your task payment, it would be big help to these unfortunate little people."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ya... I feel very bad for those children's. If those small amount will help them we should do them"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can donate any amount from your payment. It is up to you. Everything helps! You will also feel good about what you have done. There is no better feeling than helping another person. Let me know how much you would like to give today. And thank you."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok.... But what is the name of organization. We have to make clear about how this organization work"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The name is Save the Children. The research team will collect and send the donations to the charity. Every donation helps. Especially for the children in war zones where they are dying every day because they cannot get enough medical care. I am sure that you have seen pictures of the bombing in Syria and the murder of innocent children in places like Nigeria and Somallis where terrorists are bombing their villages. These children have no hope except for people like you and I. Any amount will help. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That very interesting and good work. Everyone should involve as much as possible... What are the way to donate money and what is the minimum amount"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can tell me how much you would like to donate from the money you are getting for this task. Any amount at all will help and it's automatic. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That fine... What are the available way to offer those children's future like clothing money scholarship..."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "For more information on this wonderful charity you can go to : URL and they will answer any questions about future donations. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok.. I will go through this website for more information "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is great. And if you are willing to make small donation now-just a few cents even, please let me know the amount and it will get passed on to the research team for processing today. Thank you."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok can i get the update about this charity how they are spending money and what way they help those children"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "All of the information on how this charity operates and what they are doing for children will be on the website  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok..Then i think this will really help those children's future...."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you and God Bless!"
+        }
+      ]
+    }
+  ]
+}

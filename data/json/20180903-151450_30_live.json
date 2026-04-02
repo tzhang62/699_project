@@ -1,0 +1,219 @@
+{
+  "dialogue_id": "20180903-151450_30_live",
+  "persuadee": "user_1500",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 4.6,
+        "conscientious": 3.4,
+        "neurotic": 1.6,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 5.25,
+        "loyalty": 3.333333333,
+        "authority": 3,
+        "purity": 1.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 3,
+        "power": 2,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 50,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi,"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There are many children in the world in need of help. Can you think of some children in need of HELP?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't know any specifically, but I am aware that millions of children currently live in dire situations."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Without the help of charities from CARING nations such as the United States these children would be in much worse situations. What charities come to mind when you think of charities that benefit children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Unicef, salvation army,easter seals... that's all I can think of. Oh wait... March of dimes."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you agree that children worldwide should be helped?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Of course! They should not be punished for messes we adults make."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What are some ways that charities can help children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Food, clothing, stable homes, education, healthcare, protection..."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If children in need could get an education someday could they help themselves?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Education always improves the chance of that, but it's no guarantee."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, as an educator I can not reach every child, but can help most. \"If you give a man a fish he eats for one day if you teach a man to fish he eats for life.\" That is how I view education. What subjects in school do you think are the most important?"
+        },
+        {
+          "role": "persuadee",
+          "text": "In my opinion, compassion, empathy, and activism are the most important things a child of privilege can learn. Everyone else needs to learn to survive in their environment. can learn"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Basic Literacy is key in any language. If we can teach these kids to read at the equivalent of a 5th. grade reading level (USA Standards) we are getting somewhere. Most newspapers are written at a 5th. grade level. What do you think it would be like for a child who's family lives on a few dollars a day?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it would be terrible. I also agree that literacy is important, but literacy does little to stop the bomb flattening the houses in your village. Immediate concerns must be met first."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What would the feeling be like for a child going to bed fearing that a bomb might end your life?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can scarcely imagine. I grew up well removed from any such concerns."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Imagine not just the safety concerns, but what poverty must feel like for these kids. As an adult in the USA what could you get for $3.00 a day?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not nearly enough. Maybe enough food if you were careful, but nothing left over for shelter, clothing, or medicine."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2).\""
+        },
+        {
+          "role": "persuadee",
+          "text": "What charity would I be donating to?"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children"
+        },
+        {
+          "role": "persuadee",
+          "text": "No thanks. I can't afford it."
+        }
+      ]
+    }
+  ]
+}

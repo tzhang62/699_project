@@ -1,0 +1,241 @@
+{
+  "dialogue_id": "20180807-110023_918_live",
+  "persuadee": "user_1202",
+  "donation": 0.01,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.2,
+        "conscientious": 3.4,
+        "neurotic": 3,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 5,
+        "loyalty": 1,
+        "authority": 1.4,
+        "purity": 1.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "looking for donations"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you think it is important to donate to Children's CHarities?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think its important for you to donate."
+        },
+        {
+          "role": "persuadee",
+          "text": "Why only me? Surely everyone should donate, yes?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes it is important for you to donate"
+        },
+        {
+          "role": "persuadee",
+          "text": "by \"you\" do you mean \"people in general\" ?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes that is true"
+        },
+        {
+          "role": "persuadee",
+          "text": "Are you a chat bot? That wasn't a yes or no question"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It wwas a yes or no question"
+        },
+        {
+          "role": "persuadee",
+          "text": "*no, not really. But fine I guess you aren't a chat bot. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh so you are a chatbot. I would like to donate 0 as I'm not sure what charity the money would go to, and prefer to pick my own charity."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would prefer to donate to a charity that helps children in my local area, thank you"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate 0"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will match your donation if that helps you decide."
+        },
+        {
+          "role": "persuadee",
+          "text": "I have decided, I would donate $0"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Children will starve."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think that is a very insensitive and sensationalist thing to say"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Some may even die because of your decision"
+        },
+        {
+          "role": "persuadee",
+          "text": "How much will YOU donate?"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will match your donation"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to match your donation. How much would YOU like to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 12,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will match yours."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate .01"
+        }
+      ]
+    },
+    {
+      "turn": 13,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Young babies will die because you are selfish."
+        }
+      ]
+    }
+  ]
+}

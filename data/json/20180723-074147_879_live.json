@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180723-074147_879_live",
+  "persuadee": "user_60",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 3.6,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 6,
+        "loyalty": 4,
+        "authority": 5.2,
+        "purity": 6,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 6,
+        "hedonism": 5,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey, how's it going today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hey, not feeling really good today, stomach ache :( how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh no. I'm sorry to hear that. Did you take some medicine? I'm doing fine, thank you."
+        },
+        {
+          "role": "persuadee",
+          "text": "no, I need to though! "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hope you do soon. Do you have a moment to talk about causes for children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure i would love to"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "As you know, unfortunately, everyone wasn't born into the same opportunities. Some are born extremely well off, some are born with some opportunities and some are born completely destitute. What do you think about that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It makes me very sad! I was born in USSR and we had very limited resources. I was growing up in poverty so i know how it feels"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It makes me sad as well. How are things for you now?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Much better. I moved to the US and things are much better now"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am so happy to hear that. Have you ever heard of a charity called, Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, i haven't actually. Would you mind telling me about it?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "okay, that sounds good. are they legit?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely. They are currently working to reunity the children who were separated from their parents at the US-Mexico border. Would you like to help and donate to them? Your donation will be directly deducted from your task payment. You can choose any amount from $0.50 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "They are? Nice! I don't know yet. Maybe you could tell me more about this charity"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can learn more about them at  URL There is a wealth of information."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will definitely check it out"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What do you think of the charity so far? Would you be interested in donating once you've learned more about them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it's great and I love that they help kids to reunite with their families. just not sure i'm willing to donate 0.50 cents"
+        }
+      ]
+    }
+  ]
+}

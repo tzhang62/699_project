@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180807-213738_534_live",
+  "persuadee": "user_1929",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 4.2,
+        "neurotic": 1.4,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 4.75,
+        "loyalty": 4,
+        "authority": 4.6,
+        "purity": 5,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 50,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, do you\\'ve any idea about \"Save the Children\" organisation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It sounds familiar but I don't really know anything"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is an non-governmental organization for children around the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "what does it do for the children? What benefits?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It support Children around the world especially in war zones. They're providing health, education, safety to the children. ensuring the rights for children.. "
+        },
+        {
+          "role": "persuadee",
+          "text": "oh wow. They sound like a great organization. They do a lot "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "some children in developing countries suffers for their needs like education. But in war zones children suffers for their basic need of food. Many children around the world killed or injured in violence. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I am sure it  is a huge struggle for them. Its very sad the things that go on in the world today especially when children are affected. Do you work for that organization? "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, I just donated to the organization when I came to know about their work. They're very professional and their contribution to the needy children creates much impact internationally."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know if they have been around for a long time or not? I hope they are having a long term impact. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, they've been for long time. They helped to build better lives and futures for 157 million children last year."
+        },
+        {
+          "role": "persuadee",
+          "text": "That would be something I would consider being involved with. What would I have to do in order to help too? "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "are you willing to donate to this organisation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would definitely be willing to donate as long as they are for real and do the things you say they do"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Definitely, your contribution will reach the children in needs. How much do you like to donate to the charity now?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would want to make sure it was enough to actually matter. What do you think if I was to donate something like 300 dollars? Would that do some good stuff for the children? "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I appreciate your helping tendency.  The research team will collect all donations and send it to Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds good to me. I think they sound like a great organization. I know there are so many children in the world that need someone in their corner and fighting for them"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "This task took a very long time. I do not intend on giving up any of my payment for the task. The amount is $0"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You're spending unnecessary stuff to your snacks. But I can't give that to the children who's in hunger. "
+        }
+      ]
+    }
+  ]
+}

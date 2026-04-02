@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180903-192755_517_live",
+  "persuadee": "user_246",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4.6,
+        "conscientious": 4,
+        "neurotic": 2.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 5.75,
+        "loyalty": 4.333333333,
+        "authority": 5,
+        "purity": 5.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 3,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 1,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 6,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello. Have you heard about Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "A little bit would like to know more."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a non-governmental organization that promotes children's rights and helps provide support for needy children in developing countries around the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh I see. How many people around the world help this organization?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Last year, Save the Children helped to provide education, food, shelter, and other basic necessities for more than 155 million children worldwide."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, that is amazing! "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm sure you are aware that throughout the world there are millions of children who lack access to basic needs like food, clean water, good clothing, and education. Save the Children works to help those kids, so that they can grow up to be healthy, happy, and productive adults."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I am aware. Its truly sad that children are suffering like that. I am truly thankful for organizations like Save the Children are around to help these children out and bless families! "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm also glad that organizations like Save the Children are out there making a difference. As I'm sure you also know, Save the Children is reliant on donations to be able to provide the help they do."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I know. I often get asked to help out different organizations when checking out at grocery stores and majority of the time I do!"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great! I'd like you to know that if you choose to donate to Save the Children, they are a top-rated charity. Last year, 86% of all donated funds went directly into programs to help needy children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Glad to hear they are top rated! What happens to the other percentage that does not go to the program?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "About 5% goes to administration costs, while about 9% is spent on fundraising efforts. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That makes sense. Fundraising is definitely important in getting the word out so that money can be raised for the children."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be willing to make a small donation today? Every little bit helps, and even a donation as small as $1 can go a long way to help in some of the areas where Save the Children provides aid."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would definitely love to help. Could I do anything under $1.00 like maybe 50 cents? "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of course! Donations in any amount are welcome."
+        },
+        {
+          "role": "persuadee",
+          "text": "Great! I would love to donate 50 cents. I wish I had more but unfortunately I dont at this time. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand. But I really appreciate you donating what you can afford. As I said before, every little bit helps."
+        },
+        {
+          "role": "persuadee",
+          "text": "Awesome! I am glad that I can at least do something to help out. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you again for your kind donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "Not a problem. Have a blessed night."
+        }
+      ]
+    }
+  ]
+}

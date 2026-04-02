@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-111502_257_live",
+  "persuadee": "user_1940",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 3.2,
+        "conscientious": 3.6,
+        "neurotic": 1.6,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 4,
+        "loyalty": 3.666666667,
+        "authority": 4.6,
+        "purity": 4.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 3,
+        "self_direction": 4,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, hows your day going?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good how is yours"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Decent so far, glad to see it's not too dead on Turk even with Labor Day ahead of us."
+        },
+        {
+          "role": "persuadee",
+          "text": "My office has been slow most of the week, although traffic is a nightmare"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yea traffic gets crazy with everyone traveling. That's nice though that its not too busy at work for ya"
+        },
+        {
+          "role": "persuadee",
+          "text": "Are you working today?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Nope I'm lucky in that I have Fridays off from my regular job, so I spend some time on Turk to keep myself occupied"
+        },
+        {
+          "role": "persuadee",
+          "text": "What do you do for your regular job?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Call Center management, its not a glamorous job but it pays the bills heh. How bout yourself?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I spend most of my time out on the road setting up telecommunications equipment"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh neat. Hey have you ever heard of the charity Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I haven't heard of that one"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ah well it's a great non-government organization that assists children all over the world in fighting hunger and poverty, providing educational opportunities and further safety for them."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a good thing.  How much of the donations actually get used on the children?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "86% of Donations in 2017 went directly to assisting needy children, the remaining percent was used to host fundraisers and ensure a proper staff for the company. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'd be willing to donate, however I wish more of the donation went to the children"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm glad to hear your willing to donate, at the end of this HIT there is an opportunity to donate some of our payment for this task directly to the charity, how much would you be willing to donate to help the kids?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll donate $1.00"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is awesome! Every donation counts and with all of our combined efforts we will make the children's quality of life much better!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope that it really does make a difference"
+        }
+      ]
+    }
+  ]
+}

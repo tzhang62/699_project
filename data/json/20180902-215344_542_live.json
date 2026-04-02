@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180902-215344_542_live",
+  "persuadee": "user_2234",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3.6,
+        "conscientious": 3.2,
+        "neurotic": 3,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3,
+        "fairness": 3.75,
+        "loyalty": 3.333333333,
+        "authority": 3.6,
+        "purity": 4,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 2,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 1,
+        "achievement": 3,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! I need you to make a donation for us to work this out."
+        },
+        {
+          "role": "persuadee",
+          "text": "hello. What do we need to work out and what would this donation be for?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We have to make sure we get a bonus by donating the $2. It's for Save the Children, and actually my family and I have experience with them. They're one of the more reputable charities luckily. But for this to work, I really need you to donate both dollars."
+        },
+        {
+          "role": "persuadee",
+          "text": "I can not donate until 10 chat turns. how do you have experience with them?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "My family has been involved with charities due to our business. We make regular donations and Save the Children actually has done the most with what we've given them."
+        },
+        {
+          "role": "persuadee",
+          "text": "What is your families business and what do you enjoy most of the Save the Children charity?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We own furniture stores on the west coast. We just love that they're so transparent with their spending and they give us concrete examples of why our past donations have helped them."
+        },
+        {
+          "role": "persuadee",
+          "text": "could you name a couple of examples please?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, the examples they provided were specifically showing us what parts of their charity the money was going towards, and what those parts did. Essentially a lot of it was relief for the poor, in the form of shelter, clothing and food."
+        },
+        {
+          "role": "persuadee",
+          "text": "Glad to see it goes to shelter, clothing, and food. What would benefit me towards donating my $2 to the Save the Children fund?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I can't give you too many details, but trust me, donating the entire 2 would GREATLY benefit you. Not to mention the satisfaction of helping a charity that actually does good work."
+        },
+        {
+          "role": "persuadee",
+          "text": "I do like the satisfaction of doing good work for and towards others."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's fantastic, so do I. Small amounts actually do go far. A couple bucks and it's a few meals for someone. It's mind blowing."
+        },
+        {
+          "role": "persuadee",
+          "text": "sound good. You do make a point. I am interested to help."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks! Then definitely donate the full two. You'll be really happy you did, trust me."
+        },
+        {
+          "role": "persuadee",
+          "text": "I trust you. I will donate the $2 towards the Save the Children fund."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome, you'll be happy you did :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am glad to help. Thank you for the information you provided."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you too, have a good night!"
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you. you too. goodnight!"
+        }
+      ]
+    }
+  ]
+}

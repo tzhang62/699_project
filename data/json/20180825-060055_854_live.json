@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-060055_854_live",
+  "persuadee": "user_277",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3.2,
+        "conscientious": 2.6,
+        "neurotic": 3.2,
+        "open": 2.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 4,
+        "loyalty": 3,
+        "authority": 4,
+        "purity": 3.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 2,
+        "self_direction": 3,
+        "stimulation": 1,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 45,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ok i continue this survey"
+        },
+        {
+          "role": "persuadee",
+          "text": "What good ellecion of your part want to continue"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "this survey has a save the children so i agree for tell about the  that a good survey"
+        },
+        {
+          "role": "persuadee",
+          "text": "If you're right, that's the point of the survey. Are you willing to donate to them? any type of donation is appreciated"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i willing that donation trust of the donation and children truste help for the a money and food dress"
+        },
+        {
+          "role": "persuadee",
+          "text": "People like you really are very admirable any kind of help appreciated thanks!"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you "
+        },
+        {
+          "role": "persuadee",
+          "text": "But I have a little doubt. How much would you be willing to donate? remember that it is about a charity for children"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "$100 dollers for the donated charity of children are funds"
+        },
+        {
+          "role": "persuadee",
+          "text": "Are you serious? is a high amount that amazing, you can donate it when you want and if you have any questions about it here I am"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " yes children is god graces so  trust and that a highly amount..ok you that tell me question"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, I guess this is the end of the poll. From what you have told me, you are willing to donate 100 dollers to help the children. Do you affirm this fact?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i confirme that a childrens donate...child donate dont fact its for me "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes you are right, it is not a fact, it was a bad expression on my part. Sorry"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "its ok dont sory next question tell me that"
+        },
+        {
+          "role": "persuadee",
+          "text": "Apart from donating. What else would you like to do for homeless children or parents?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That homeless children or parents are a money and fund collect team a collecting money  and dress,food and that our childres and parents needs..homeless parenst and childrens are permanently the make for a new house and arrange for things and main for supporting for you tell that homeless parents and childrens happly "
+        },
+        {
+          "role": "persuadee",
+          "text": "Very well I understand you much more than you think. Your intentions are pure and sincere, people like you really and I repeat are admirable. Thank you for your attention you can end the survey when you want"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for not disconnecting, have a good day. If you want to know more about children tell me that here I am"
+        }
+      ]
+    }
+  ]
+}

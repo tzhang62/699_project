@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180826-044626_167_live",
+  "persuadee": "user_1479",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3,
+        "conscientious": 3,
+        "neurotic": 3,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 3.5,
+        "loyalty": 3.333333333,
+        "authority": 3.4,
+        "purity": 3.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 45,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Morning! Have you considered donating to Save the Children? It's a great organization and doesn't cost much to help a child in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not. I am not sure I know what Save the Children is. "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's an  international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. It has done wonderful things and is a big part of many organizations employee giving drives."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh cool. Do they help people here in the USA?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Right now they're concentrating at an international level. Did you know that in the first two months of 2018, over 1,000 children were reportedly killed or injured in Syria alone? They also appeal to stop hunger issues abroad."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I know about Syria. I know hunger is a big issue for a lot of people in other countries. Do they provide food for these people?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They provide whatever is needed. AND, in relation to the US, they are currently working on the Hurricane Lane situation in Hawaii. They are also big on sending girls to schools in other countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds like they do a lot of different things for people. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. it's a great organization. You can find out more if you'd like. I can give you their website. How much would you be willing to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am not sure yet. What is their website?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " URL  Any amount of would be appreciated. They can do a lot of things with your donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will look at the website. Is the donation tax deductible? "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Depending on tax laws in your state, it is. You may need to check with your tax advisor. How about donating to sponsor a child in the US?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do I get anything for donating? "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Other than the satisfaction of helping a child in need?!  You will receive a photo with the child you sponsor and can correspond with them if you choose.  How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "The photo would be nice, it would let me know and connect with someone I am helping. How do I know my money goes to the cause and not just to the pockets of the people that run it."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is a great organization with a very stellar reputation. There are FAQs on the website that can address all of those concerns, which I certainly can understand. How about a donation of $25 to start?"
+        },
+        {
+          "role": "persuadee",
+          "text": "How long has Save the Children been helping people all over the world?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It varies for different regions of the world. Would you be willing to start your donation today, while we're talking?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes I can donate. I don't have much. How about .25?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If you think $.25 will get a child fed, we can do that. However, I think $25 would be more beneficial and it would go to so many good causes."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-045223_670_live",
+  "persuadee": "user_1395",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3.2,
+        "conscientious": 4.4,
+        "neurotic": 2.4,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5.25,
+        "loyalty": 5,
+        "authority": 5.4,
+        "purity": 3.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 6,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi how are you"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am pretty good this morning, how are you today?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "im ggod thank you"
+        },
+        {
+          "role": "persuadee",
+          "text": "So what is this donation agreement I see listed?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The Save the Children Fund, commonly known as Save the Children, is an international non-governmental organisation that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ah I see, so this is a bot and not a real person!"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes this is a organisation"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh ok sounds good, so I have heard about Save The Children before. From all that I have heard it is a good charity."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "do you donate for the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have personally never donated to this charity, but I did volunteer for UNICEF when I was a kid."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "a very good for you"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah it was a good experience, how about you?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i donate with my family every christmas "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ah very nice. I donate to the Salvation Army every now and then when they are around. My guess is that Christmas time is usually when donations pick up."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "very nice the children are necessary "
+        },
+        {
+          "role": "persuadee",
+          "text": "Definitely, so where are you from?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i am from usa"
+        },
+        {
+          "role": "persuadee",
+          "text": "Right on, same here. Very early in the day."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm fine when the people around me are fine"
+        },
+        {
+          "role": "persuadee",
+          "text": "Same here, well hey listen it was nice chatting with you. Maybe I will bump into you again in the near future."
+        }
+      ]
+    }
+  ]
+}

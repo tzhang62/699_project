@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-081402_621_live",
+  "persuadee": "user_1985",
+  "donation": 0.3,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4.6,
+        "conscientious": 4.2,
+        "neurotic": 2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 6,
+        "loyalty": 5.666666667,
+        "authority": 5.8,
+        "purity": 5.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 58,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, have you have thought of donating to the Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have considered it. Have you  ever considered donating to Riley Children's hospital?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, I haven't. Did you know that you can donate to the Save the Children today right from this task."
+        },
+        {
+          "role": "persuadee",
+          "text": "I did not. I am really hoping you would consider donating to Riley Children's hospital.  "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, you can donate from $0 to all of your payment from this task to the Save the Children today."
+        },
+        {
+          "role": "persuadee",
+          "text": "My heart is really with Riley Children's Hospital.  They do great things for children with cancer/diseases. Would you consider donating to them instead."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I really have my heart on the Save the Children and the fact that it can be done right from the task makes it so much easier"
+        },
+        {
+          "role": "persuadee",
+          "text": "That may be true, but I do like Riley Children's hospital as it is local to my area."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The Save the Children helps people all over the world including here in Amercian"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, but I like to see where my money is going to help.  I think we need to help those here first.  There is so much poverty and sickness here."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, there is. And I understand wanting to see it done local. The Save the Children is on stand by to help the children of Hawaii right now for the Hurricane Lane"
+        },
+        {
+          "role": "persuadee",
+          "text": "I might reconsider donating then."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can donate anywhere from $0 to all of your task payment today. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I might be able to manage a little today."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is awesome. How much would you like to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can't manage much as I am short on cash"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If you donate right now from your task payment then you are donating money that you don't even have yet."
+        },
+        {
+          "role": "persuadee",
+          "text": "This is true.  Ok, since it's the hurricane victims. I will make a donation"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much would you be willing to donate today? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I can do the .30 I will be making from this task."
+        }
+      ]
+    }
+  ]
+}

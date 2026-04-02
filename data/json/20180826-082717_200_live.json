@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-082717_200_live",
+  "persuadee": "user_1974",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 4.6,
+        "conscientious": 5,
+        "neurotic": 1,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 6,
+        "loyalty": 2.666666667,
+        "authority": 2,
+        "purity": 5.333333333,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, would you be willing to donate some of your money to save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "To save the children where?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a non-governmental organization that helps children in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "What does it help the children with?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "With their rights and relief for many daily necessities like food, water, shelter, and education to name a few"
+        },
+        {
+          "role": "persuadee",
+          "text": "Is there a minimum donation?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "A minimum donation of 10 cents would be appreciated, which is a third of the money received for this task. The more the better."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would be interested in making a donation"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much. Your donation will be directly deducted from your task payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "ok that sounds great"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay. Thanks. Is there an option on your end where you can donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No there is not"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So how do we finish this conversatin then?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have no idea, maybe after we have 10 chat turns each"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Lol, I guess we have to chat a few more turns. "
+        },
+        {
+          "role": "persuadee",
+          "text": "where are you from?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Originally from Romania, but I live in the US in California. How about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am born and raised in Florida"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Nice, would like to travel and visit other states sometime when Im free."
+        },
+        {
+          "role": "persuadee",
+          "text": "I made $100+ everyday last week on Mturk and now all I have left is these low paying surveys"
+        }
+      ]
+    }
+  ]
+}

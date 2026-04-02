@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-000031_632_live",
+  "persuadee": "user_1362",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4,
+        "conscientious": 3.6,
+        "neurotic": 2,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 5,
+        "loyalty": 3.666666667,
+        "authority": 3.8,
+        "purity": 3,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 2,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 4,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! How are you doing this evening?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Fine and you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am well, thank you. Have you heard of the organization called Save the Children? :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "Seen a couple of commercials in the past...."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's a great organization. Have you donated in the past or considered donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ive donated to other donations but not Save the Children..."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What organizations do you donate to? :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "None right now, where does the donations go towards?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The donations for Save The Children goes towards education, medical attention and general safety of children. In 3rd world countries they lead efforts to educate young children and in violent countries (such as Syria) they are actively setting up places for children to remain safe."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sound decent, are you donating?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will be donating today, yes. They are a truly great organization and 86% of their donations go straight toward funding their programs. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok lets get started..."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you like to know any more about the organization before donating part of your earnings today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Nope im ready, and fyi your messages are coming slow, we have ten minutes to chat and you averaging 2 min a message so if you dont mind can we speed this up?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. My apologies. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate $0.50....."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you! Following this chat conversation, you will be prompted to enter your donation amount before submitting the HIT. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok it was nice chatting with you"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You as well, thank you for donating :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok you too....."
+        }
+      ]
+    }
+  ]
+}

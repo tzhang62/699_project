@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180904-154223_473_live",
+  "persuadee": "user_733",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 4.2,
+        "conscientious": 3.8,
+        "neurotic": 2.8,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5,
+        "loyalty": 5,
+        "authority": 4.6,
+        "purity": 5,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 1,
+        "self_direction": 1,
+        "stimulation": 3,
+        "hedonism": 1,
+        "achievement": 2,
+        "power": 5,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you doing today? I would like to ask if you are currently donating to any charitable organization"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, no!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you like to donate to an organization Save The Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no me gustaria"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sorry, I didn't understood what you said"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would not like"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "May I ask why not? You would be helping a lot of children in need around the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, they made me change my mind"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If make a donation, you would be helping someone in need to get a school, or perhaps a hospital"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, if I am in dispute"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't understand what you are saying"
+        },
+        {
+          "role": "persuadee",
+          "text": "I want to donate a dollar"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can do that at the end of the task, the team handling the task will make sure that your donation helps the children around the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, it's fine"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am glad you've decided to donate, I bet you will change someone's life forever"
+        },
+        {
+          "role": "persuadee",
+          "text": "if I am very sure about that"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will be donating a dollar too, to get even with your donation"
+        },
+        {
+          "role": "persuadee",
+          "text": "That makes me very happy that you want to donate just like me"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am glad so, hope you have a good day"
+        },
+        {
+          "role": "persuadee",
+          "text": "Like you, see you later"
+        }
+      ]
+    }
+  ]
+}

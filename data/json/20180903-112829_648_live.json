@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-112829_648_live",
+  "persuadee": "user_2122",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 5,
+        "conscientious": 4.8,
+        "neurotic": 2,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5.25,
+        "loyalty": 3,
+        "authority": 4.4,
+        "purity": 4,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 5,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 42,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello friend! "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi! So what is an issue that is important in your life today?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am here to talk to you about an important organization called Save the Children. I am not affiliated with them in any way"
+        },
+        {
+          "role": "persuadee",
+          "text": "What is Save the Children's mission?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a international not-for-profit organization that promotes children's rights, provides relief and helps support children in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "What percent of donations actually get to children, not for administrative costs?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "All proceeds go directly the the children. The organization is not-for-profit. In fact, you can sponsor an individual child from countries all around the world who does not have the sustenance to survive"
+        },
+        {
+          "role": "persuadee",
+          "text": "What advantages does the donation go toward? Food, housing, schooling, etc.?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you for asking! Save the Children is a very interesting organization because you can provide specific needs to go the childre n including animals (goats, chicks, cows), education tuition, health essentials (vitamins, vaccinations, etc.), clean water faucets, and even purchase livestock for a whole village! However, your individual donation would be combined with another to purchase one of these necesities for the child  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow! That's very diverse. My son's youth group sometimes buys a chicken, goat, etc. for children in developing countries, which I think does well for helping them sustain themselves. So how did you get involved with Save the Children?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's incredible! God bless them! I am not personally associated with Save the Children, I just wanted to promote their organization because I think it is very noble and a fantastic cause."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think a lot of times we take our lives for granted in the United States. I have all kinds of \"first world problems\" that seem miniscule in comparison to real problems like not having enough to eat, not having clean water, and not having shelter and safety. It\\'s good to think outside of yourself."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You hit it right on the head. I have come to realize that most people would do anything to have the \"problems\" that we have in our daily lives. Not saying that they\\'re aren\\'t real problems in our society, but like you said, they are miniscule compared to what could be. With that being said, would you consider donating a portion of your task donation to Save the Children? You can donate any amount of your payment ($0-$2), any bit helps"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would be willing to donate something, $.50. I know that's not much, but putting it with others' donations it might be helpful in some way."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely! Like I said, any bit helps. Any donation is very generous and greatly appreciated by Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Fifty cents it is then. I appreciate your helping me understand more about Save the Children. One more question, how many countries is Save the Children associated with?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No problem! Thank you for listening! In regards to your question, Save the Children reaches more than 155 million children in 120 countries, including the U.S."
+        },
+        {
+          "role": "persuadee",
+          "text": "It sounds like a very worthwhile organization and I am happy to make a donation today:)"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you very much, both for your donation and your time. I hope you have a fantastic day!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You too! Enjoy your Labor Day!"
+        }
+      ]
+    }
+  ]
+}

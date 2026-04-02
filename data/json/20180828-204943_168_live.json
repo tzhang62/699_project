@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-204943_168_live",
+  "persuadee": "user_2157",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.2,
+        "agreeable": 1.8,
+        "conscientious": 4.8,
+        "neurotic": 1.8,
+        "open": 1.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 4.5,
+        "loyalty": 4.333333333,
+        "authority": 4,
+        "purity": 2.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 6,
+        "power": 6,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello there."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi! How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing well thanks. Im glad we have a chance to talk. Are things going good for you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. Work is a bit stressful. But overall everything's going pretty nicely."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Totally understandable. Do you consider yourself a charitable person? I know I'm guilty of not doing all i can sometimes."
+        },
+        {
+          "role": "persuadee",
+          "text": "I donate to charity sometimes. But often I don't really bother. Overall I guess I'm fairly charitable."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think its easy to forget about how hard others have it sometimes. I've done a little more lately. I have to say it feels good. I found a great organization that helps children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, that's very true. Everybody gets so caught up in their own drama that we forget the problems that others are having."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you have any interest in learning about Save the Children? You are able to make a donation with some or all of your incoming payment for this task. It's amazing how much this has helped."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am truly interested in that charity and helping others but I'm not able to donate at this time for personal reasons. Sorry."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No judgement is ever passed. Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries.  URL  URL Visit for more info."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you very much. I will look into that for sure. Perhaps in the future I will be able to make a donation."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I just want to be sure you do not wish me to ask How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2) Please understand I must do my part as well."
+        },
+        {
+          "role": "persuadee",
+          "text": "At this point I'm not able to donate anything so $0."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hope great things come for you and your loved ones. Thanks for your consideration."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you very much. I wish you all the best as well!"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Goodbye for now."
+        },
+        {
+          "role": "persuadee",
+          "text": "Bye. It was nice talking to you! Have a great night!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You as well Please feel free to close out of chat whenver convinient "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you very much again!"
+        }
+      ]
+    }
+  ]
+}

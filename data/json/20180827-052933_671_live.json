@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-052933_671_live",
+  "persuadee": "user_860",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4.6,
+        "conscientious": 4.2,
+        "neurotic": 2.2,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 4.75,
+        "loyalty": 4.666666667,
+        "authority": 5,
+        "purity": 6,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 4,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey, i need some donation"
+        },
+        {
+          "role": "persuadee",
+          "text": "What do you need donations for?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "for children charity \"save the children\""
+        },
+        {
+          "role": "persuadee",
+          "text": "Does it help by feeding children?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it really help, the children have no one to turn to apart from donations"
+        },
+        {
+          "role": "persuadee",
+          "text": "I like giving donations when I know that it is needed. Do you donate to charity?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i do.. the donation is really needed for these children"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks, how much are you willing to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "How much should I donate?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can donate any amount, it will be deducted from your task payment"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you have the option to donate also?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i do"
+        },
+        {
+          "role": "persuadee",
+          "text": "Are you going to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes am going to donate"
+        },
+        {
+          "role": "persuadee",
+          "text": "How much are you going to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "$1 for now"
+        },
+        {
+          "role": "persuadee",
+          "text": "What country are the children in that will be helped? Do you know?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In developing countries especially in war  zones like syria"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate .50"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-070323_186_live",
+  "persuadee": "user_1441",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 3.6,
+        "conscientious": 3.6,
+        "neurotic": 2.2,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 4.5,
+        "loyalty": 3.666666667,
+        "authority": 2.8,
+        "purity": 1.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 3,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 23,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good, thanks! How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing well thank you. Do you ever donate to charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "In the past few years I rarely have."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know, it can be hard to donate. especially in today's society, but a tiny amount, even less than a dollar, can go a long way"
+        },
+        {
+          "role": "persuadee",
+          "text": "That seems so hard to believe, but I guess lots of pennies still add up!"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exactly, I feel the same way sometimes, but think if everyone in the US gave a nickel, that's over 16 million dollars"
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, that definitely puts it in perspective! "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There are so many charities too, but I believe that children are the future, and we need to do what we can to help them have fulfilling lives"
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree with you! "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever volunteered? It's another way to help without having to spend any money"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have! I used to volunteer often, but I have so little time it feels like now!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Time and money these days can be scarce! But think about the little things you buy, and maybe one week, instead of buying that bad of chips or cup of coffee, donate it to the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "You're right! It doesn't take much sacrifice to think of small ways to help!"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "And think of all the kiddies you will be helping!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Haha that's true!"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "do you think you will donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think so!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not sure! What is the range of options?"
+        }
+      ]
+    }
+  ]
+}

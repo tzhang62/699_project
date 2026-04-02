@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-081646_781_live",
+  "persuadee": "user_1036",
+  "donation": 9.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.2,
+        "agreeable": 2.4,
+        "conscientious": 3.4,
+        "neurotic": 4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 2.4,
+        "fairness": 2.5,
+        "loyalty": 2.666666667,
+        "authority": 2.6,
+        "purity": 3.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how can you donate"
+        },
+        {
+          "role": "persuadee",
+          "text": "more or less around 1000$"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh wow thats really good then"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, there are people who need it most"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i know they do"
+        },
+        {
+          "role": "persuadee",
+          "text": "How much would you be able to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "5 to 6 dollars or more"
+        },
+        {
+          "role": "persuadee",
+          "text": " and a year how much do you donate?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i think 200"
+        },
+        {
+          "role": "persuadee",
+          "text": " you must think that there are many people in the world who need resources and can not count on the ability to obtain them"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes there is"
+        },
+        {
+          "role": "persuadee",
+          "text": " What kind of charity would you donate the most?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "clothes and some type of money if i have"
+        },
+        {
+          "role": "persuadee",
+          "text": " Do you think about donating toys to children?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh yes sometimes i do"
+        },
+        {
+          "role": "persuadee",
+          "text": " Do you prefer to donate toys or clothes?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i prefer clothes"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you prefer to donate clothes or money?"
+        }
+      ]
+    }
+  ]
+}

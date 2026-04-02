@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180828-191127_844_live",
+  "persuadee": "user_85",
+  "donation": 0.25,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.4,
+        "agreeable": 5,
+        "conscientious": 4.4,
+        "neurotic": 2.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5.25,
+        "loyalty": 3,
+        "authority": 5.4,
+        "purity": 6,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 3,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am good.  Have you ever had a hit like this one?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I have not. I'm not really sure what to do. Maybe ask you to donate some of your earnings? Is that right?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I guess we have to decide if we are going to donate at least some of our rewards to a good cause"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is what I figured. It doesn't give you very clear instructions. All I know is that we have to at least take 10 chat turns lol"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That should be fairly easy.  Did you check out the Save the Children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have seen it. Would you like to donate? I am always willing to donate to the kids."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I personally donate to the kids.  I have 12 grandchildren and I know that if I had any special needs for them.  I would need help.  So since I have been blessed I still donate.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Aaaawww...thats really good. I always donate to childrens hospital. My 4 yr old daughter is former 23 weeker and is also a cancer survivor. She was 2 yrs cancer free last month! So, I've been blessed as well as her. How much would you like to donate? I think we have to come to an agreement?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think since we are willing to donate than, it should be an easy  second half.  How much are you willing to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It should be lol...Well, I think maybe 50 cents?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I was thinking $1.  It is a two dollar reward.  I think? But if we both give .50, I guess that would be $1."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok that sounds good to me. I think we have to chat 10 times each to end the hit. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So this is my seventh turn. We have 3 more"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes we do. How old is your youngest grandchild? Where are you from?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "He is 3 months old and we live in Las Vegas.  How about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "aaawww...babies are sweet. I have an 18 yr old daughter who started college on Monday and my 4 yr old. We live in Indiana. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I originally came from Chicago.   What part of Indiana?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh ok..We live in Indianapolis. Just bought a house on the Southeast side. My husband has family in South Chicago. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I guess we are done.  Nice chatting.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes we are....Have a great night"
+        }
+      ]
+    }
+  ]
+}

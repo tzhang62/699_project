@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180902-022448_481_live",
+  "persuadee": "user_1379",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4,
+        "conscientious": 4,
+        "neurotic": 3.8,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5.25,
+        "loyalty": 2,
+        "authority": 3.2,
+        "purity": 1,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello. How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am good thanks for asking. "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you donate a lot?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not donated in the past but there are organizations I have considered donating to."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm a little surprised you've never donated before, can I ask why not?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Something always seems to come up and I need to pay for something. Usually something involving the house. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Gotcha, I understand those neccessary purchases too well."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, if I had more expendable income I would absolutely donate. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Understandable, of course, although we do get good pay out of this task that we can donate."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is true. That makes it easier. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have heard the name. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's a great charity I've considered donating some of my payment too, if you want to do the same."
+        },
+        {
+          "role": "persuadee",
+          "text": "How do they help?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What do you mean, like how does the charity help children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, how do they help with children? What does the organization do?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They provide relief for kids and they help underprivileged kids with things they need, such as water, first aid, etc. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Is this all over the country?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I believe so, it extends to other countries as well."
+        },
+        {
+          "role": "persuadee",
+          "text": "It sounds like a good charity. "
+        }
+      ]
+    }
+  ]
+}

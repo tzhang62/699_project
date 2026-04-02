@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-070515_947_live",
+  "persuadee": "user_955",
+  "donation": 0.25,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3.6,
+        "conscientious": 5,
+        "neurotic": 2,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5,
+        "loyalty": 4,
+        "authority": 4.4,
+        "purity": 5,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 5,
+        "power": 2,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 42,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what you think about save the children donation ?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it is a genuine organization who uses it's fundraising donations in the right way."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you dont think anything bad is happening with this donation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I think they use most of their donations to actually help children. Do you believe they don't?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i really dont have a real opinion , but the world is dirty and everybody cheat."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think there are a lot of safeguards in organizations like this one that is set up to prevent such a thing."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "so you think to trust this organisation and help the children with donating in the future?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, for sure. I think they are a trustworthy organization."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "did they ever did a big mistake that was all over the news?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am not aware of that. In fact, I believe they were a top-rated children's charity the last couple years."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "did they collect a lot of money for the children's? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I am pretty sure they do. Like me, I think people donate to more children's charities than anything else."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i always thought that the money goes for other things and not the children , but i am spectral about this."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well it takes personnel and resources to run any organization so I'm sure some of the money goes to that but I suspect more goes to the children."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "things must be always clear to the public eyes ."
+        },
+        {
+          "role": "persuadee",
+          "text": "True, especially if you take part in donating. However, I usually just give where I feel I need to and if people use it the wrong way, I believe they will get what's coming to them."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "if what you say i true i agree with you completely. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Maybe it is a blind trust but there's really no way to know for sure if they use the money correctly unless you are the person handling the money."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "blind trust it is. But i know for sure that they help a lot of children, the question is can they do more with that amount of money?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well I'm sure there is always more that can be done. I just feel that if they help a few children get a better childhood then it is worth it. Children are our future."
+        }
+      ]
+    }
+  ]
+}

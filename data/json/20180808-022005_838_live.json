@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180808-022005_838_live",
+  "persuadee": "user_1246",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": null,
+        "agreeable": null,
+        "conscientious": null,
+        "neurotic": null,
+        "open": null
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": null,
+        "fairness": null,
+        "loyalty": null,
+        "authority": null,
+        "purity": null,
+        "freedom": null
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": null,
+        "tradition": null,
+        "benevolence": null,
+        "universalism": null,
+        "self_direction": null,
+        "stimulation": null,
+        "hedonism": null,
+        "achievement": null,
+        "power": null,
+        "security": null
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": null,
+        "intuitive": null
+      }
+    },
+    "demographics": {
+      "age": 67,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you today."
+        },
+        {
+          "role": "persuadee",
+          "text": "Very well, thank you.  And you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm great, thank you. I'm wondering if I can have a moment of your time to talk to you about a charity program I work with?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure. Go right ahead."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you. I'm hoping you would like to donate some of your task payment to the charity 'Save the Children', and organization that promotes children's rights and supports children in developing countries. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I would be interested in doing do, however I must tell you I am generally very skeptical about charity orginizations in general.  I know of many that I do not support due to the 6 figure salaries of the CEO.  And the fact that not much of the donation actually get to the \"cause\". "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I completely understand the skepticism due to a tenfold of shady organizations these days. However, I can guarantee you Save the Children is a professional organization that promises their donations go to a trustable fund to support international children's causes. "
+        },
+        {
+          "role": "persuadee",
+          "text": "You have my attention, however this HIT is running Very long for 2 bucks already. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So can I conclude that you'd like to donate to the charity now? Your donation will be directly deducted from your task payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "No, you may not draw that conclusion yet.  I still know nothing about the charity and I\\'m already a half hour into a 2 dollar HIT.  I do not do this \"only\" for the money, but to try and help any way I can. That\\'s the only reason I\\'m still here."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I can understand that. So i'd really like to thank you for your interest and time. I can assure you if you donate as little as a penny to this charity you can be part of the solution to put an end to children's struggles from all over the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "I have been doing some research while waiting for your responses.  I'll donate .50. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much. Your donation is very much appreciated. "
+        },
+        {
+          "role": "persuadee",
+          "text": "You are welcome.  It would be more, but not without more research.  This HIT is a rip off, taking far too much time.  I am an old retired guy with limited income.  My wife has health issues and is losing her insurance.  Pennies matter to me."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm sorry to hear that, but I assure you that your humble donation will not go unrecognized. Thank you again."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you.  I just hope the donation does help and do wish it could be more."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team will collect your .50 donation and send it to Save the Children. Thank you."
+        },
+        {
+          "role": "persuadee",
+          "text": "Most welcome indeed and hope you have a great day. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you, you too sir."
+        },
+        {
+          "role": "persuadee",
+          "text": "Should this HIT not be ending, I think it has had more than 10 rounds?"
+        }
+      ]
+    }
+  ]
+}

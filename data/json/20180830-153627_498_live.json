@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180830-153627_498_live",
+  "persuadee": "user_1271",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 3.4,
+        "conscientious": 5,
+        "neurotic": 1.4,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 4.75,
+        "loyalty": 1.333333333,
+        "authority": 1.6,
+        "purity": 4.666666667,
+        "freedom": 2
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 3,
+        "self_direction": 3,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 46,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "save the childrens is our social duty"
+        },
+        {
+          "role": "persuadee",
+          "text": "Why do you say that?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "because the children wills death due to non parents"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have my own children to worry about."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh okk but isay generally"
+        },
+        {
+          "role": "persuadee",
+          "text": "We have no responsibility.  Whatever is done is done out of kindness, not obligation."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes you are right. but we have to donate for save the childrens"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, we really don't have to at all.  Most charities are scams anyway."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "but not all charitys are scams"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am not willing to risk my money to test them."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "but you will spend your money in unwanted like trips,snacks etc...."
+        },
+        {
+          "role": "persuadee",
+          "text": "You don't know me well enough to assume that now do you?  I lead a very simple life."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "its ok and you will tell this some friends who are in high class to donate for the childrens"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I really wouldn't lead anyone to have their money taken."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what a pesimist you are "
+        },
+        {
+          "role": "persuadee",
+          "text": "No, it's called being a Realist..."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it's not realistic its called as fear of everything"
+        },
+        {
+          "role": "persuadee",
+          "text": "It's not fear.  It's common sense.  I think it's very silly to give your money away."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "its not very sily its says to be humanity. are you a human or not"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am very human.  I prefer to donate to my own kids."
+        }
+      ]
+    }
+  ]
+}

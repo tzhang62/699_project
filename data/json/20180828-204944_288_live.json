@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-204944_288_live",
+  "persuadee": "user_40",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 5,
+        "conscientious": 4.2,
+        "neurotic": 2,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 1,
+        "purity": 1,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 2,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, how are you doing?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi there.  I'm doing okay!  I just made a cup of tea and my dog's taking a nap on my bed right now, so things are nice and peaceful.  How about yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That sounds so nice. I'm good too. Thanks for asking. You sound like a person who likes to help others."
+        },
+        {
+          "role": "persuadee",
+          "text": "I sometimes am but I don't know - no one's truly of pure virtue."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well I wanted to know if you know about an organization called \"Save the Children.\" They are a charity that helps kids in need around the world. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'd be happy to hear more."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you know that any donation to them goes to buy kids food, clothing, school supplies etc.. basic necessities that probably we don't even have to worry about."
+        },
+        {
+          "role": "persuadee",
+          "text": "I do, but I also know that Carolyn Myles, the CEO, takes a nearly half million dollar annual salary."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh wow, where did you hear that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "You can find more information about that on their Charity Navigator page.  They also have a troubling liability to asset number that makes me worry about their overall financial viability as a charity."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's a bummer to hear about because I'm supposed to persuade you to donate some of your payment from this task to that charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, they pick odd charities on here.  Save the Children isn't awful, really, it's just a charity I run into a lot."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh haha. I haven't done this before. Anyway. I'm supposed to ask you: How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)."
+        },
+        {
+          "role": "persuadee",
+          "text": "0 dollars, but I'll give the 2 to The Global Orphan Project on my own time because I think that's in spirit of this HIT"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's awesome! I don't really trust gigantic charities either. Do you know what we do now?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, there's a message number we have to hit I think.  But I can tell you how fostering affected me and my family.  My half sister was born to a mentally ill mother and our shared father is abusive, so she was in foster care for a number of years.  Charities like this are really important to me because they helped her get in touch with me when she was older."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's so great. It's good to just give to what we are personally invested in!"
+        },
+        {
+          "role": "persuadee",
+          "text": "It is, and I think when there's talk of defunding or ending programs like these, it's important for the people who's lives they've so affected to speak up."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Totally. Do you think this hit will really donate that money to Save the Children? It seems like a weird place to get donations."
+        },
+        {
+          "role": "persuadee",
+          "text": "There's a lot of HITs that work like this and I've received documentation from the majority of them about those donations.  A great many are run through universities and the ethics boards there wouldn't allow them to deceive about charitable intent."
+        }
+      ]
+    }
+  ]
+}

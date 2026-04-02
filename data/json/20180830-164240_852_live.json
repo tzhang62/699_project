@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180830-164240_852_live",
+  "persuadee": "user_683",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 1,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 5.25,
+        "loyalty": 4.333333333,
+        "authority": 4.4,
+        "purity": 5.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 2,
+        "benevolence": 2,
+        "universalism": 1,
+        "self_direction": 1,
+        "stimulation": 1,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 3,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 64,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! Would you like to hear about Save The Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "What is it?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds like a good organization"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I assure you that it is a wonderful organization! Your donation would be essential to help ensure children's rights to health, education, and safety. Your donation will make a tangible impact for the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "Is this the charity that they want us to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, we would be ever so happy if you want to donate to this charity. Your donation would go to a very trustable fund."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would love to donate."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Fantastic! What is an amount you are comfortable donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Is this a mutual donation, from both of us.  Or do you represent the charity?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am representing the charity and I am hoping that you will consider donating directly from your task payment. You can choose any amount from $0 to $2. Of course, Your $2 would make the most difference to these neglected children."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am willing to donate $1.  That seems to be fair to all."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much for your generosity! The children of our organization will be so fortunate and happy to receive this. So many of these children are living in war zones in undeveloped countries. They face violence every day. 1,000 children were killed in the first 2 months of 2018. If you consider increasing your donation to $2, this will help DOUBLE the amount of children and our charity will match your donation at that level!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I will stick to the $1.  That would make me happy to help."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We are so happy that you are helping as well. The children will really benefit from this. Last year, many children died from hunger because we did not get enough donations to fully feed their families. Even small amounts of change can mean the difference between life or death for the little ones. Is there any way you could consider going to $1.50? I just spoke with my manager and wonderful news! She said the charity would STILL be willing to match if you go up just that small increment!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I love helping the children.  If you would consider the matching that amount of the $1, that would double the donation of $2 ."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will have to check with my manager. In the meantime, can I confirm your donation of $1 to our charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Absolutely, I am glad to be able to participate for such a worthy cause.  Thank you so much."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, thank you for being such a compassionate person!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You are more than welcome."
+        }
+      ]
+    }
+  ]
+}

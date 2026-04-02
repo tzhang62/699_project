@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180823-020508_596_live",
+  "persuadee": "user_576",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4.8,
+        "conscientious": 4.6,
+        "neurotic": 2.4,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 4.25,
+        "loyalty": 3.666666667,
+        "authority": 4.2,
+        "purity": 3.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 2,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Howdy"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hey how are you today?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm good.  You?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good, What do you think is the greatest social issue we are facing right now?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Violence.  Same as at every point in history.  You ever do one of these chat tasks before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have- I feel its violence too"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It wants me to donate to \"Save the Children\".  Any idea if that is a real charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I believe it is- I've seen commericals for it on TV before....have you?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, but then I don't watch much TV, certainly never commercials.  Is it asking you to donate too?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes- I've donated to a similar charity before but it was based on supporting kids education"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm not sure how much my $0.30 reward for completing the HIT would actually help."
+        },
+        {
+          "role": "persuadee",
+          "text": "It would feed a child for almost 3 days."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sounds like you are very knowledgeable about it.  It doesn't say that in the info they gave me.  Are you going to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm going to donate half .10 - So i Can feed a child for a day "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is only paying you $0.20 complete the HIT?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Its paying me .30"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So how is .10 half?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not doing half I'm doing a third."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok.  I'll probably just donate the whole 0.30, if you are sure it is real & will help kids."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I am, "
+        }
+      ]
+    }
+  ]
+}

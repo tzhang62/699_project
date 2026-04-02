@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-034916_910_live",
+  "persuadee": "user_1758",
+  "donation": 0.3,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.8,
+        "conscientious": 4,
+        "neurotic": 2.4,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5.5,
+        "loyalty": 4,
+        "authority": 4.2,
+        "purity": 3.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 53,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there! How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am fine how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing really great. What are your plans for the day?"
+        },
+        {
+          "role": "persuadee",
+          "text": "well I have to go to work in a little while here how about you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ah, yes. Same here. That is why I am up so early. I have to go into the office, do you as well, or can you work from home?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I  work in an office setting as well, I guess we are to talk about childrens charity's. Do you donate to any on a regular base?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I was just getting ready to ask you if you would be willing to donate some of today's payment to Save the Children. Even a little would help. How much would you be able to spare?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I usually like to donate to more local charities, this way it seems safer to actually go where it is needed and it is for poor homeless kids around my own area"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well this is a great one. They are helping everywhere. You can offer even the smalles amount from today's pay, like $0.05. Can You help?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I could maybe help can you tell me more about it where is it based out of and how much will actually be used for the cause?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "STC is based out of CT. The money goes toward saving kids from starving and providing essentials. Can I count on you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "do you work for them directly how did you get involved in this?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I got involved with thei website. After knowing how hard they work I was really impressed. They are already helping the kids affected by the flooding in Hawaii. I know I have kids and if they were suffering and unable to eat it would just tear me apart."
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand that, and you guys raise money here on this site? is that even worth it?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes! It really is. Even the smallest donation can make a big impact on many children and families. STC is USA based as well. Can we count on you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes you can you can have my $0.30"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow! That is so great to hear. I really appreciate your help. Did you have any other questions about STC?"
+        },
+        {
+          "role": "persuadee",
+          "text": "and the money goes complety to the charity or does a part stay for handeling and administration"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The money goes directly to the organization in order to help. The money will have a large impact. Would you like to have the site info?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes that would be great I would like to see that"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-062755_702_live",
+  "persuadee": "user_198",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 5,
+        "conscientious": 2.8,
+        "neurotic": 1,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 6,
+        "loyalty": 4,
+        "authority": 3.8,
+        "purity": 4,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 1,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! How are you toad?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm good how about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am well. How is the weather by you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hot, and well, I think the sun is coming around"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it looks like today is going to be warm here as well. What are your plans for today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Mostly working on surveys, so how do you feel about children's charities?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I was going to ask you the same. Have you heard of Save th Children and the work they do?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, I think mostly everyone has, I think charities are mostly good but I don't know that they always accomplis all they could well, with expenses and all"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, STC is a great one! They help a vast amount of kids. You have a chance to help today by donating even a small amount of your pay. As little as $0.05 would be of great help or how much ever you would like to donate from this bonus. Are you able to lend a helping bit?"
+        },
+        {
+          "role": "persuadee",
+          "text": "sure, I'll donate $0.05..... "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am so glas! Thank you. Have you heard about the storms/flooding in Hawaii?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yeah, horrible huh? My uncle used to be located there but he's moved since"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, very bad. But the good news is that STC is already  ready to help out! Have you ever been on their website?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no, can't say I've been"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I went on and looked around. They are helping so many that otherwise would be starving. Do you have kids in your family/extended family?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't personally I have a niece, and lots of cousins"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have kids and a few nieces and nephews, and lots of cousins too!. It would really break my heart to see them suffer. So, I never did ask, what are your plans for the day?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Mostly working on surveys"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh, that is something for me too. So, just to confirm, I can count on you for a donation of $0.05, right?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, I can do that..... "
+        }
+      ]
+    }
+  ]
+}

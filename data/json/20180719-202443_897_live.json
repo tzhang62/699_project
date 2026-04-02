@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180719-202443_897_live",
+  "persuadee": "user_1762",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4,
+        "conscientious": 4.4,
+        "neurotic": 2.2,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 4,
+        "loyalty": 4.666666667,
+        "authority": 4.4,
+        "purity": 4.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 4,
+        "universalism": 3,
+        "self_direction": 2,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey, how's it going tonight?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Very Well, How about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok, here too. I'd like to talk to you about children who are less fortunate. Do you have a moment?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, please go ahead and tell me"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How do you feel about people who just born unlucky?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I feel sorry for them and would like to help them as much as possible"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I see I got a really kind person to talk to. That's great."
+        },
+        {
+          "role": "persuadee",
+          "text": "Go ahead and tell me how can I help"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm glad you're so welling to help, but I would feel bad just to get your help without letting you know what the organization is about."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure, please tell me about the organization"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's an organization called Save the Children. Have you heard of them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I have"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "that is very good to know"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. Just recently, not sure if you've heard of it, they are working on reuniting children who were separated from their parents at the Mexico-US border."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thats such a noble thing they are doing"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are very noble. They're helping kids worldwise but also very close to home. Would you like to help by donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure, I would like to help. How much is the average donation"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They get anything from $0.50 to $2 from mturk workers."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to to donate $1.00 as a mturk worker"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-065311_853_live",
+  "persuadee": "user_532",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4.4,
+        "conscientious": 4.2,
+        "neurotic": 1.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5,
+        "loyalty": 5.666666667,
+        "authority": 5.8,
+        "purity": 5.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 6,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 61,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello.  How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, I am doing good. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Doing fine. Have you heard about this charity Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I believe that they are a good organization that cares about children."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Seems like they're needing donations and a little help right now. Would you like to donate some of your task payment to them today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "sure, but is it ok if I only donate a small amount of my payment?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Whatever you want to donate will be fine! How much do you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i was thinking around 0.20 cents"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sounds great. That amount - 0.20 cents - will be deducted directly from your task payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, yeah that is the amount I will donate. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you for your assistance on the donation"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you! Have a great one!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you so much, but i think we should still chat a little"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay. Do you have other charities like this that you help out?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes the ASPCA. I like to help with animals. I am a dog lover."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Nice. Do you own a dog or another pet?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I own a dog at home. They are so loving and faithful."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What breeds do you like? What breed is yours?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I like all breeds. But I prefer the smaller dogs. I have a shih tzu at home."
+        }
+      ]
+    }
+  ]
+}

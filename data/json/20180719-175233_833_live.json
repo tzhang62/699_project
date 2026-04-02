@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180719-175233_833_live",
+  "persuadee": "user_324",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.4,
+        "agreeable": 4,
+        "conscientious": 4.2,
+        "neurotic": 3.2,
+        "open": 2.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 4.5,
+        "loyalty": 3.666666667,
+        "authority": 4,
+        "purity": 5.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 2,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 25,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey there"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hey how's it going? So children's charity then..."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yep. Do you happen to be a parent?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, not currently. Although obviously I think those charities are important and relevant even to me"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are they relevant to you? I would like to find out, so I can tailor the information to you."
+        },
+        {
+          "role": "persuadee",
+          "text": "I have a lot of nieces and nephews and have worked with children in the past so I have a good amount of experience with them, from all shapes and sizes"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever worked with children with were born to poorer families?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have. I dealt with that more when I was working. It was a poorer sector of the city so we saw a lot of poorer families"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You sound like someone who would really appreciate what Save the Children does."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah? I would think so? I feel like I\\'ve heard of it, but don\\'t know a lot about it. But I\"m always willing to help!"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We definitely need more people like you in the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks, I don't consider myself that great, but any little difference i can make makes me feel good about myself"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Every little thing does make a difference. Have you heard of the separation of kids from their parents at the Mexico-US border lately?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah I have, what an awful situation that is. I've seen videos that were so heartbreaking"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yea. We are actually involved in that as well and helping to reunite the kids with their families."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh really? Nice! What can we do to help?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you like to help by donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure, what amount is a smaller pledge?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Even a couple of cents. Whatever you can afford."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, I can do that. A dollar?"
+        }
+      ]
+    }
+  ]
+}

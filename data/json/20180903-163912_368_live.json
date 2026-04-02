@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-163912_368_live",
+  "persuadee": "user_742",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4.4,
+        "conscientious": 4.8,
+        "neurotic": 3.2,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5,
+        "loyalty": 4.666666667,
+        "authority": 4.8,
+        "purity": 5,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 54,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how's your Labor Day going?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I had to work how bout you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Aw that's unfortunate to hear. I spent the day with my son and just finished dinner, now it's back to turking heh."
+        },
+        {
+          "role": "persuadee",
+          "text": "I took a break and cleaned house and mowed, gonna turk till time to feed cows and horses."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I love horses! Their so majestic and beautiful, do you have many?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have 2 minis they are only 37 inches tall."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh no way minis!!!! They're so adorable! I bet they're a lot of work to take care of though right?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No more than big ones really not as much."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I guess they probably eat less than the big horses too then right?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes thank goodness I have mini cows too. I am a little worried. A few counties over from us a big cat either a cougar or panther killed 3 horses and 2 dogs night before last."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh wow that's pretty bad. Aside from keeping em in their barn or enclosure at night is there much you can do to prepare for that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "A good fence, have them close to the house and a donkey for protection."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Huh, donkeys must be pretty tough then I guess, never would have imagined that."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes very good protector for and herd. They will kill a predator in a heartbeat."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well that's something I never would have considered. Hey have you ever heard of a organization called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, when my husband had a better job we sponsored a little boy for about 2 years."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh wow! That's wonderful to hear, well I wanted to let you know this HIT allows us to donate a portion of our tasks payment directly to the organization!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I saw that. I would love to but haven't worked as much this month due to health reasons and I have a lot to make up. I am paying a car payment with my turk money. My old one was on it's last legs."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I can understand that, if I told you I'd match your donation would you be able to donate just a small portion perhaps? I try to always donate even just a small amount for the suffering kid's sake."
+        },
+        {
+          "role": "persuadee",
+          "text": "I may could .25 I know thats not much."
+        }
+      ]
+    }
+  ]
+}

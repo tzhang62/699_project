@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180808-004203_194_live",
+  "persuadee": "user_240",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 1.8,
+        "conscientious": 5,
+        "neurotic": 5,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 1.6,
+        "fairness": 4,
+        "loyalty": 5,
+        "authority": 4.8,
+        "purity": 1.333333333,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 2,
+        "self_direction": 2,
+        "stimulation": 6,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 2,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 46,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Atheist",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you like to help an important cause?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Depends on which one you are talking about."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's for children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds interesting but can you be a bit more specific?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's called SAVE the CHILDREN. It help poor kids in need of food and shelter"
+        },
+        {
+          "role": "persuadee",
+          "text": "Does it help children in this country or in another country?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It helps kids in this country"
+        },
+        {
+          "role": "persuadee",
+          "text": "Great!  I believe my money should first focus on children in need in this country."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great. How much would you like to help with?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Before I commit to a donation, can you tell me how much actually goes to the children and how much goes to the organization itself?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Whatever you donate will be deducted from your payment for this hit"
+        },
+        {
+          "role": "persuadee",
+          "text": "What percentage of the donation actually goes to the children and how much goes to the administration of the charity?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team sends ALL the money to the donation"
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand that but how much does the charity keep in order to keep the charity running"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have no idea"
+        },
+        {
+          "role": "persuadee",
+          "text": "Where is the charity located?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can go to their website if you want more info... URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you for the information, I think I am ready to donate"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok how much?"
+        }
+      ]
+    }
+  ]
+}

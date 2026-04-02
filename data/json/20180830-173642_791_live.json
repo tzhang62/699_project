@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180830-173642_791_live",
+  "persuadee": "user_2106",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.4,
+        "agreeable": 4.6,
+        "conscientious": 3.4,
+        "neurotic": 3,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5.25,
+        "loyalty": 3.666666667,
+        "authority": 3.6,
+        "purity": 3.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 3,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 23,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 10,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you today? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, Im doing pretty good!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever thought of donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah plenty of times"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of the Save the Children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah its a fantastic organization that works with children"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be willing to donate some of you earning from today's task to them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, i would b willing to donate $1 dollar to Save the Children charity."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow, that is awesome. Thank you so much. At the end of the task it will ask you how much you would like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok! I will donate a dollar to the organization at the end of the task"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you very much. They are an amazing charity helping children all over the world including the ones right here in America"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah I agree. It's definitely for a good cause "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are all ready setting up to help the children in Hawaii if the hurricane does hit them."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow thats incredible! They are always prepared to help even before an event such as a hurricane happens."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Did you know they have been around 100 years?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, did you know who founded the organization?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, I am not sure. I do love that they are there for Advocacy, Education, Emergency, and Protection."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah they focus on a variety of different areas to help out children"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are on the ground in 120 countries it is so amazing"
+        },
+        {
+          "role": "persuadee",
+          "text": "Props to them for being in over 120 different countries. That is one heck of an achievement. "
+        }
+      ]
+    }
+  ]
+}

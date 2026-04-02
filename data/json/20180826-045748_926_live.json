@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-045748_926_live",
+  "persuadee": "user_300",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.8,
+        "conscientious": 3.6,
+        "neurotic": 3.4,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4.25,
+        "loyalty": 2.666666667,
+        "authority": 4.4,
+        "purity": 4.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 1,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 1,
+        "achievement": 2,
+        "power": 6,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello haw are you today"
+        },
+        {
+          "role": "persuadee",
+          "text": "doing good you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "do you heart for the organization save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes I do,do you as well?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "is an organization that helps children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, because it is an international non-governmental organisation that promotes children's rights, provides relief and helps support children in developing countries."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i have donate 100$ for this organisation "
+        },
+        {
+          "role": "persuadee",
+          "text": "amassing! I have donated my fair chair but money is still money I would estimate I probably  have gave  175$ in short burst"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you are very good person"
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you,I just want to help this world and especially the children within it and save the children is doing that job  "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i like to. help the children. in the word"
+        },
+        {
+          "role": "persuadee",
+          "text": "If everyone puts in there fair share then save the children would be even bigger, could you imagine how much children could be saved or help,or both  "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes is true im so sad for helping this children"
+        },
+        {
+          "role": "persuadee",
+          "text": "i think everyone should chip in proximity 5$ that is  in total. 35000000000$"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "very good choice the best  "
+        },
+        {
+          "role": "persuadee",
+          "text": "so do you agree? everyone should share 5$ or more?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes it is a very good idea"
+        },
+        {
+          "role": "persuadee",
+          "text": "then we have came to an agreement that went vary smoothly it says up top \"We encourage you to keep the conversation until a donation agreement is explicitly made so i think weve done ."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes very good idea"
+        },
+        {
+          "role": "persuadee",
+          "text": "5$ sounds good ok"
+        }
+      ]
+    }
+  ]
+}

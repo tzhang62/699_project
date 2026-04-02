@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-200654_46_live",
+  "persuadee": "user_2059",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 5,
+        "conscientious": 3.8,
+        "neurotic": 3.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5.75,
+        "loyalty": 1.333333333,
+        "authority": 2.2,
+        "purity": 1.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 22,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello there."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello! "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hope you are well today."
+        },
+        {
+          "role": "persuadee",
+          "text": "Same to you."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing well thank you. It seems there alot of otheres who could use our help. Do you consider yourself a charitable person?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It would seem that way as well. I do consider myself a charitable person, I enjoy helping others when I can, even if its not by financial means. What about yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It always feels good when we can make a difference in the world and impact someones life. I try to do that as often as possible."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is so true. Do you believe that we as humans have a universal obligation to take care of one another when possible?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think that is the true nature of life. Would you be interested in helping today by donating to a great charity called Save The Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you have more information on this charity?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. Any donation would be made by a portion or all of the incoming payment you have for this task."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure, I would not mind making a donation."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate $0.20."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation of $.20 is greatly apprecaited and is a big part in making a difference. Thank you so much!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Of course, I love to help in any way that I can."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hope you have a great night and thank you again so much. If you would like any further information on Save the Children please visit  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Of course! I hope you have an amazing night!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you bye now."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, goodbye!"
+        }
+      ]
+    }
+  ]
+}

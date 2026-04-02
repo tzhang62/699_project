@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180904-060802_653_live",
+  "persuadee": "user_711",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.8,
+        "conscientious": 3.4,
+        "neurotic": 2.6,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5,
+        "loyalty": 3.333333333,
+        "authority": 3.6,
+        "purity": 3.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 45,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 10,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good morning!  How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm starting to get my morning going. How about you>"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good so far!  Today I'm informing people about a charity called Save the Children.  Have you heard of them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It sounds familiar, but I'm not sure.  It is a generic title."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are a charity which promotes children's rights, provides relief and helps support children in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a good charity.  I'm guessing that it is all international, and not local?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's international.  They help all over the world!"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is good.  I just know there are a lot of local children that need help.  How trustworthy are they?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They're very transparent with how they use their funding.  86% goes directly to their programs, 9% to fundraising, and the remaining 5% to management and general expenses "
+        },
+        {
+          "role": "persuadee",
+          "text": "Those are good stats!"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Every day, 16,000 children die before their 5th birthday, mostly from preventable causes.  The charity is trying to change that"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is awful!  Is it mostly hunger and disease?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, mostly.  However some children pass due to violence and conflict in their countries.  1 in 80 children worldwide must flee their home in order to escape violence."
+        },
+        {
+          "role": "persuadee",
+          "text": "Children shouldn't have to suffer those kind of things.  They had nothing to do with the conflicts."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exactly!  Knowing that, would you be willing to donate ANY portion of your earnings for this HIT to the charity to help these children in need?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would.  Do you know what difference it would make per dollar?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Every dollar makes a huge difference!  Over 3/4 of it will go directly to helping the children.  The remainder will indirectly also go to helping them by fundraising and management.  Would you like to donate $1.00 of your earnings?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think that sounds fair?  Do you get to donate as well?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do!  Thank you so much!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Cool. I will give $1!"
+        }
+      ]
+    }
+  ]
+}

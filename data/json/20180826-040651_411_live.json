@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180826-040651_411_live",
+  "persuadee": "user_569",
+  "donation": 0.01,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 2.4,
+        "conscientious": 3,
+        "neurotic": 2.8,
+        "open": 2.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.4,
+        "fairness": 3,
+        "loyalty": 4,
+        "authority": 3.4,
+        "purity": 4.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 3,
+        "self_direction": 3,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 4,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 56,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "hello i am fine thank you"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of our charity Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes I've donated $ 150 to this year for this organization"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome, you know all about it then!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I know more or less how it works and my goals are, but what do you know"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know it is an international non-governmental organization that promotes children's rights while also providing relief and support for children in developing countries. It is awesome there are people that dedicate their lives to help ensure children have the rights to health, education, safety, and much more."
+        },
+        {
+          "role": "persuadee",
+          "text": "very fair, it is good that all contribute little to the help of children all over the world"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is very true. So how do you feel about donating today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I feel the happiest man in the world when I donate some help if she is, I feel very good when my help is happening to people"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is great to hear, not everybody feels that way!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do not only help the children but everybody who needs some help if this financial or moral help"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It sounds like we need more people like you in the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "true, we live a life and it would be more fun to live beautifully and happily but not only for ourselves but to be happy for all the people who surround us somewhat"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is true. Everybody deserves the option to be happy. We all should have equal opportunity to be happy and succeed in life."
+        },
+        {
+          "role": "persuadee",
+          "text": "if I define what makes me happy in life is to look and my beloved happy man"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is an awesome definition. So seeing as how you mentioned you would like to donate today, what is a specific amount you would be willing to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I wanted to buy clothes for myself today, but I will give them some kind of charity online search, full $ 100"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is great to hear, however. Your donation will be directly deducted from your task payment. You can choose any amount from 0$ to all of your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "work here is the other thing, my donation comes from my other payment"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's awesome, so you'd like to donate all of your task payment?"
+        }
+      ]
+    }
+  ]
+}

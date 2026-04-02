@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180824-121026_498_live",
+  "persuadee": "user_2239",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 3.2,
+        "conscientious": 3.8,
+        "neurotic": 2.2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 4.25,
+        "loyalty": 2.333333333,
+        "authority": 3.2,
+        "purity": 3.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello,  Have you heard of the save a children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Why yes I have. Do you represent them?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes I do.  I go aroudn telling people about the charity to see if they would like to help out.   "
+        },
+        {
+          "role": "persuadee",
+          "text": "I've been thinking of donating to charity, but I could never find the right one."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This one is great.  We help out poor children.  We assist in all sorts of ways.   Education, health care, vaccinations etc.  We cover all aspects of it.  Did you know you can donate the money you were getting from this HIT to save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh really? I honestly had no idea. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes it is!   Would you like to spend $1.70 to help some poor children today."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well being that im kind of a poor person myself im kind of in the same boat as the children lol. I'd be fine with donating $1.00 though and i'd keep the other."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "But think of all of the poor children.  Have you no empathy?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well yeah that's why im giving them the dollar? lol"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How about $1.25?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Darn really gonna make me miss out on that bad of chips huh?...lol how about $1.15 and you have yourself a deal..."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We save children.  Did you know that 90 cents out of every dollar goes directly towards helping a child?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Where does the other 10 cents go then?...and I guess it's a good thing I decided to give them that dollar then =)"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We have some over head... Admistration etc.  We have people working full time who distribute funds and keep the programs going.  We have to do a lot of vetting to ensure the money isn't wasted and is distributed properly"
+        },
+        {
+          "role": "persuadee",
+          "text": "Makes sense you gotta keep the engine running. Well I hope that my $1.10 helps those poor children and when i dont need to rely on HITs for money i'd love to donate more."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "For just a mere $1.25 you can save a child's life."
+        },
+        {
+          "role": "persuadee",
+          "text": "Finnnnnne take the $1.25. But if I die from starvation...its your fault <_<"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can take sustinance in knowing you helped save the children."
+        },
+        {
+          "role": "persuadee",
+          "text": "While im in the grave cause I didnt have enough money to buy that bag of chips...."
+        }
+      ]
+    }
+  ]
+}

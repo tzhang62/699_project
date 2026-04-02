@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-090446_585_live",
+  "persuadee": "user_2198",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3,
+        "conscientious": 3,
+        "neurotic": 3,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3,
+        "fairness": 3,
+        "loyalty": 2.666666667,
+        "authority": 3,
+        "purity": 3,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! Can I please talk to you about donating to a charity named Save The Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "hello i would like to help too even its a bit"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That would be wonderful! We really appreciate all of your help and generosity. Every little bit will help the children we are trying to save. Would you like to hear more about our organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i do"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. Your donation is essential to help ensure children's rights to health, education, and safety."
+        },
+        {
+          "role": "persuadee",
+          "text": "oh ok thats fine"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great to hear that you like our mission statement! Where would you like to focus your donation? Toward children's health, education, or safety?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes like 5 dollars"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Excellent! We really appreciate such a fine and generous donation! I have exciting news for you. Right now, Save The Children is matching every donation from $10 and up. Would you like to increase your donation to $10 to double your help?"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh yep thats very good i know these children needs help for sure"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wonderful! This is so exciting to us. Can we mark you down as a potential donor for next year as well?"
+        },
+        {
+          "role": "persuadee",
+          "text": "very good to do"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much! Can we contact you by mail, phone, or email?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes thats nice"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sounds fantastic. Do you think you could spread the word about Save The Children to your family and friends for us?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i could do that"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We really appreciate it. So to review, we have you down for a $10 donation to Save The Children. Is that correct?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes that is"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We are so pleased by your donation today! This is really going to make a difference in these children's lives. Is it okay to go ahead and charge your credit card today, or would you prefer to mail a check?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes thats ok"
+        }
+      ]
+    }
+  ]
+}

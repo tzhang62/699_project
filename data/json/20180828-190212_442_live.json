@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-190212_442_live",
+  "persuadee": "user_1052",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.4,
+        "agreeable": 4.4,
+        "conscientious": 4,
+        "neurotic": 2,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5.75,
+        "loyalty": 3.333333333,
+        "authority": 3.8,
+        "purity": 2.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 2,
+        "benevolence": 2,
+        "universalism": 2,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 2,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good evening how are you tonight?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm doing well, how are you doing?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am well to thankyou, have you heard of the of Charity Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've not, can you tell me more about it? I've got a 5 year old daughter, so I'm very interested in the well being of children"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international  non-governmental organization that promotes childrens rights, provides relief and helps support children in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's cool. How big of an organization is that? How much funding do they get a year to give to children?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am not sure how big of an organization it is but they have helped 155 milion children worldwide 237000 of them being here in the United States"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh wow that's pretty impressive. Are you involved with them?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am not involved with them, however I think we all should donate some of our 2.00 bonus to them dont you agree?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would love to donate, but at this time my finances don't really allow me to do that, but perhaps sometime in the future when I've got a more stable situation."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is very understandable, I think we are all in that position, but I am sure we all can spare if even a few cents?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I wish I could, but I've got a 5 year old daughter who needs all the support she can get right now, so I'm gonna have to unfortunately decline on donating"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am sure she is a very lovely daughter, what if one day you are in a position that Save the Children can aid you in some way?  And you know that you donated even 5 cents to it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not going to donate right now, but I'm sure they really appreciate your continued efforts in trying to raise money for them. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I really do believe they are a great organization, you couldnt even spare 4 cents?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, I'll donate $.01. Will that work?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Could you go up to maybe $0.03?"
+        },
+        {
+          "role": "persuadee",
+          "text": "My final offer is $.02, take it or leave it"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is very generous of you, Thank you so much, your donation is very much appreciated"
+        },
+        {
+          "role": "persuadee",
+          "text": "No problem, glad to help"
+        }
+      ]
+    }
+  ]
+}

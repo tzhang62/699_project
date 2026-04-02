@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180723-113700_19_live",
+  "persuadee": "user_1221",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.4,
+        "conscientious": 4.4,
+        "neurotic": 2.4,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 4.75,
+        "loyalty": 4.333333333,
+        "authority": 4,
+        "purity": 4.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 44,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, I am doing well. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good! Thank you for asking. So have you ever head of a charity called Saved the Children? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I have and I have heard good things about the charity. Are you familiar with it?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, they do their best to insure children's health, education, safety, etc.. Does this sound like something you might want to be a part of?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I am interested."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wonderful, is there any way you like to help out by donating any part of your payment for their needs? Anything would help even small donations add up when everyone pitches in."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I would be willing to donate $1"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh my goodness, that is great news! Just to let you know the money will be directly deducted from your task payment. The research team will collect all the donations and send it to Save the children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, sounds great!"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you very much, you have no idea how much this helps. Is there any other questions you may have?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I don't have any other questions."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well we do have four more turns talking to one another. So did you know that your money will go to children that are in war zones."
+        },
+        {
+          "role": "persuadee",
+          "text": "No I didn't know that. I took a little time to look up information on the organization, but didn't see that. I saw that they have pretty reasonable overhead fees, but the salary for the CEO was very high. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes I think so to, not sure how when I was told that all the money goes to the children. I do have a web-site to to give you if to if you like to see if it was the same one you looked at."
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, that would be great, I like to compare to see. I think that it is so important that the money goes to the children and not to salaries."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Alright no problem, here it it  URL  Would you like a minute to g over it, I can wait while you do."
+        },
+        {
+          "role": "persuadee",
+          "text": "That was interesting, it seemed to match the information on the independent review site."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well we are at the end now, so is it still okay to donate you dollar? I just want to make sure you are happy with your donation before we proceed."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, that is good with me."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you again, and I hope you have a wonderful day!!!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180903-164113_982_live",
+  "persuadee": "user_1601",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 4.4,
+        "conscientious": 4.4,
+        "neurotic": 3,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5.25,
+        "loyalty": 3,
+        "authority": 3.8,
+        "purity": 4,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 21,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 12,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you have any kids?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I do not have any kids yet. But, I hope to have kids sometime in the future. How about you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I've got 3"
+        },
+        {
+          "role": "persuadee",
+          "text": "Are your kids all close in age or is there an age gap between them?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Two boys in college are close, 20 and 19. Daughter is 14 and lives with her mom."
+        },
+        {
+          "role": "persuadee",
+          "text": "Have you heard of free college tuition (not including room/textbooks) that some scjools are implementing?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "LOL, I wish...even state school is expensive. Having kids is the worst financial decision someone can make - but I'd make that decision again ithout question. Tough getting by sometimes, but you do what you can.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I am a recent college graduate and understand the expenses with a huge loan to pay off. I graduated from a state school and can't even imagine what out of state students must feel like on top of them travelling just to study away from home."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good on you for getting college degree! Education is so important, they can never take that away from you. Alot of families need help with basic stuff, let alone worrying about education. My boys did alot of service type stuff with underprivileged kids when they were younger."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks! I had a lot of parental support as they always wanted a degree themselves but put their children first. I wish I did more service during my undergrad but had a credit-intensive major (chemistry) and barely had any summer vacation."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Chemistry is black magic to me, my older son is a whiz at it. When they were scouts they did service for Save the Children. Have you ever heard of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I was approached to chemistry at a young age and it just was easy to pick up...that is until physical chemistry came along. And yes! I've donated to them before. There's even a small kiosk at my local mall."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They do great work. It's amazing how far they can stretch even a little bit of change. Would you consider donating part of your payment for this task to them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, of course! I don't mind giving half the amount."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great! I'll do the same."
+        },
+        {
+          "role": "persuadee",
+          "text": "I forget what the Save The Children donation rate is, but I'm sure $1 will help a lot."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely. I like to think of it as an investment in the future."
+        },
+        {
+          "role": "persuadee",
+          "text": "My younger brother (still in HS) actually recommended me to donate to them in the past. His school had a special presentation on charaties. I forget the name of the really popular one where kids used to carry around small cardboard boxes and ask for change. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think that was UNICEF. I remember that from more than a few years ago."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes! I think that's it"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Time to get onto to the next HIT. Good luck with your chemistry degree - don't blow anything up! Thanks for donating to Save the Children!"
+        }
+      ]
+    }
+  ]
+}

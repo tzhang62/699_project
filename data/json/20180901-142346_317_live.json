@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-142346_317_live",
+  "persuadee": "user_960",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.4,
+        "agreeable": 4.4,
+        "conscientious": 3.2,
+        "neurotic": 3.2,
+        "open": 2.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 4.75,
+        "loyalty": 1.666666667,
+        "authority": 3.6,
+        "purity": 1.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 1,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 4,
+        "achievement": 1,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi! How are you doing today?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing great thank you "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not really sure what i'm supposed to do. do you have anything you wold like to ask me?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In fact I do, have you ever heard of a charity called save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I believe i have. I contributed to them as part of a different task."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is wonderful to hear! We are grateful for your support. We are currently seeking donations at this time, do you mind contributing again? "
+        },
+        {
+          "role": "persuadee",
+          "text": "How long have you worked for Save the children? what makes Save the children a great charity to give money to?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I recently became a partner and Save the children is a great charity because caring everyday citizens just like you help ensure safety, good health and a good education for vunerable children "
+        },
+        {
+          "role": "persuadee",
+          "text": "ok i'll donate $1"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! We appreciate you support your donation will be directly deducted from your task payment"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks for your time. have a good day!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank You. If you would like additonal information you can refer to Save the Children's website to gather more information if you like to.   URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "i would definitely love reading that later on. good luck with pursuit of raising money for a great cause."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes it is a great read and updated regularly & thank you for your support"
+        },
+        {
+          "role": "persuadee",
+          "text": "you are so welcome"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We're almost finished do mine if I ask a few more questions?"
+        },
+        {
+          "role": "persuadee",
+          "text": "sure that sounds good"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sorry I apolgize I meant do you have any more questions?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no not really. thank for asking"
+        }
+      ]
+    }
+  ]
+}

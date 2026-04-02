@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180719-204358_391_live",
+  "persuadee": "user_685",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 4.8,
+        "neurotic": 1.6,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 4.333333333,
+        "authority": 5.4,
+        "purity": 4,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 2,
+        "benevolence": 1,
+        "universalism": 1,
+        "self_direction": 1,
+        "stimulation": 1,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 2,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey there, glad we can talk tonight."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, same!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'd like to talk to you about something that's very dear to me. Do you have a moment?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, totally. Go ahead"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What was it like for you growing up? Were your basic needs met like food, place to live, water, etc?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, I grew up in a wealthy house. My mother and father both have a PhD so their jobs made possible for us to be able to cover all that and so much more"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are very lucky. I wish all kids could have that kind of opportunity."
+        },
+        {
+          "role": "persuadee",
+          "text": "So do I, I feel kind of guilty to being able to have all that and they are kids out there who don't have not a single one of all of those basic things"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No need to feel guilty. People don't have a choice of who or where they are born to. Those of us who got lucky, can always lend a hand in our own ways. What do you think?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I totally agree, I think if you can, you should help others in need"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'd like to tell you about an organization called Save the Children. Have you heard about them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not really, please tell me anything!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh, that's totally awesome! Do you donate to this organization?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do actually, because they're the reason my parents were able to come to America. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh wow, that's really heart moving, it's sounds like a lovely organization"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are and I'd like to try getting more people to be aware of them and maybe help. Would you be interested?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, totally! I already help an organization but would be glad to help another one too."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm so happy to hear that! How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "Maybe 0.50? I'm sorry that it seems so little, but as I already donate to an organization and I use the payments here to save for a vacation coming up..."
+        }
+      ]
+    }
+  ]
+}

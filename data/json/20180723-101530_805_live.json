@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180723-101530_805_live",
+  "persuadee": "user_740",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4,
+        "conscientious": 3.4,
+        "neurotic": 2.6,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 5,
+        "loyalty": 3.333333333,
+        "authority": 3.4,
+        "purity": 3.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 59,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey, how are you?\\t"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good day...it's a Monday, but a good start to the week!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely. Glad your week is starting off well."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm just waiting until it's time to go volunteer at a local children's hospital...I cuddle babies in the NICU."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's adorable. How did you get involved in an opportunity like that? I imagine hospitals are very strict about who gets to be with the little ones."
+        },
+        {
+          "role": "persuadee",
+          "text": "A friend has been doing it for awhile, and I've always been interested. There is quite a bit of training and background checks, but it's worth it!"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'd like to chat with you about a children's charity today. Do you have a moment?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure! As you can tell, it's something I'm very concerned about!"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Some people are born really well-off. Some are born not well-off, but they can reasonably expect enough food to eat and a place to live. And there are some who are born so destitute that they can go for several weeks in hunger and/or not have a safe place to live or sleep. How does that make you feel?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It makes me feel like life is so unfair, and those of us who can help, should."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of the charity, Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't believe so."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Is it a well regulated agency? How much of donations go to the kids?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "80% of the donation go to the kids, and 20% cost goes to administrative cost like educating the public about what we do and reaching out for help."
+        },
+        {
+          "role": "persuadee",
+          "text": "How long has it been around?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "A lot of information can be found at their website at  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm looking it up right now.  Established 1919"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm glad you're interested enough to look into them. As you can see, they've been around for a quite a while. Would you like to help and donate to them? Your donation will be directly deducted from your task payment. You can choose any amount from $0.50 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'd donate 50 cents of my payment."
+        }
+      ]
+    }
+  ]
+}

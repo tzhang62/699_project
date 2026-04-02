@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-045936_842_live",
+  "persuadee": "user_1185",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.2,
+        "agreeable": 4.8,
+        "conscientious": 3.4,
+        "neurotic": 3,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 6,
+        "loyalty": 3.333333333,
+        "authority": 3,
+        "purity": 3.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 5,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 61,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 9,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi.  Would you like to donate a portion of your payment to a charity called Safe the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I might but why should I there are many good causes "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes there are but save the children is one of the largest and most respected charities devoted to children.  It has provided over five million children with food, water, and education."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok I'm going to give"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you!  How much of your reward would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate all of it"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow!  Thank you very much for your generosity!  The research teams will donate the full t$2 on your behalf."
+        },
+        {
+          "role": "persuadee",
+          "text": "I know your mission is successful by convincing me to give.  Did you commit to give your reward?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are right.  I will commit to give it so long as we complete ten turns in this conversation.  Otherwise there will be no reward to give."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will complete the 10 turns because I do want to donate, I am glad I am able to donate that I will not go hungry because I gave."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree this seems like a good cause and will be sure your donation happens."
+        },
+        {
+          "role": "persuadee",
+          "text": "It is a good cause, children should not suffer."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree.  I have a young son and can't imagine not being able to provide what he needs"
+        },
+        {
+          "role": "persuadee",
+          "text": "My children are grown but I would still help them if they needed me to. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You sound like a great parent."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you. I would not say great, children are always your children whether they are 3 or 30."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of course.  I can totally relate.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I would hate to think that any of them would be hungry "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Me too.  I am so thankful that I don't have to worry about that and am glad we can help others"
+        },
+        {
+          "role": "persuadee",
+          "text": "Me too.  I hope you have a great day"
+        }
+      ]
+    }
+  ]
+}

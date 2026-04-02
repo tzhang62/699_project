@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180723-112016_503_live",
+  "persuadee": "user_1453",
+  "donation": 0.01,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.6,
+        "agreeable": 4,
+        "conscientious": 2.6,
+        "neurotic": 3.4,
+        "open": 4.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.75,
+        "loyalty": 3.333333333,
+        "authority": 2.6,
+        "purity": 1,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 5,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, it's nice to meet you"
+        },
+        {
+          "role": "persuadee",
+          "text": "nice to meet you, do you know any good children's charities"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I've always felt confident donating my time and money to a charity called Save the hildren. Have you heard of them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i have not tell me about them"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Little typo there, Save the Children. They work in many countries all over the world and have been proven to spend 86% of their donations actually on children, not administrative fees."
+        },
+        {
+          "role": "persuadee",
+          "text": "interesting. how do you help them."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can choose to donate some or even all of your task payment for this hit directly to Save the Children. Would you be interested in donating a small portion?"
+        },
+        {
+          "role": "persuadee",
+          "text": "not really. give me some reasons i should donate"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would be glad to. Every day, 16,000 children die before their 5th birthday, mostly from preventable causes. This charity puts a focus on this under 5, at-risk group. Just a small donation would go towards vaccinating kids the world over."
+        },
+        {
+          "role": "persuadee",
+          "text": "is this a religous charity?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are not affiliated with any religious group."
+        },
+        {
+          "role": "persuadee",
+          "text": "would donating one penny help"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If that's all you feel comfortable donating, the charity would be very appreciative."
+        },
+        {
+          "role": "persuadee",
+          "text": "are you going to donate too?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I will be donating half of my payment to Save the Children, as well as having donated in the past."
+        },
+        {
+          "role": "persuadee",
+          "text": "how much do you think i should donate"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I wouldn't force anyone to donate anything, but if you could swing even 50 cents, that would cover 1 vaccine round for 1 child."
+        },
+        {
+          "role": "persuadee",
+          "text": "i think i will donate one cent. how do i make the donation?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team will collect all donations and send it to Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "ok grear "
+        }
+      ]
+    }
+  ]
+}

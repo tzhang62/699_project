@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180829-062941_49_live",
+  "persuadee": "user_1814",
+  "donation": 0.3,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4.6,
+        "conscientious": 4.6,
+        "neurotic": 3.4,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 6,
+        "loyalty": 3.333333333,
+        "authority": 3,
+        "purity": 1.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there, do you donate money often?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "do you have any children of your own?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I donate sometimes, but not very often.  No, I don't have any children.  How about you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do I have two boys, have any niece or nephews?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Quite a few, yes"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you should consider donating some of your earnings to \" Save the Children.\", it\\'s a great cause!"
+        },
+        {
+          "role": "persuadee",
+          "text": "What do they do?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " an international non-governmental organisation that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like an important cause.  Do they have a good reputation?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They do! they are well known, they help all over the world. for instance, they are trying to help kids get education. More than half of the world's school-age refugee children _ 3.7 million _ are not in school. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, that's too bad.  Maybe they have to help work to feed their families."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children believes every child deserves a future. Around the world, save the children give children a healthy start in life, the opportunity to learn and protection from harm. and Yes they do help with food to for those living in poverty"
+        },
+        {
+          "role": "persuadee",
+          "text": "It's definitely a worthy cause."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I think so at least, I couldn't imagine having children and having to fear diseases, hunger and harm :("
+        },
+        {
+          "role": "persuadee",
+          "text": "Me neither.  I'd like to donate"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is great! I think I would like to as well! "
+        },
+        {
+          "role": "persuadee",
+          "text": "Can I donate $.30?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Just 77 Cents a day can shelter a refugee family. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm afraid I don't have much money, but I hope $.30 can at least help a little."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is wonderful and much appreciated!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good luck, I hope you get a lot of donations!"
+        }
+      ]
+    }
+  ]
+}

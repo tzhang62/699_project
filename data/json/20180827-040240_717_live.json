@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-040240_717_live",
+  "persuadee": "user_609",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 3.8,
+        "conscientious": 2.4,
+        "neurotic": 3,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.2,
+        "fairness": 3.25,
+        "loyalty": 4.333333333,
+        "authority": 3.6,
+        "purity": 4,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 2,
+        "benevolence": 4,
+        "universalism": 3,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 22,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi. Are you a bot?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, I'm not a bot."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So my task is to convince you to donate"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, well name a price and a charity and I'll consider."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It doesn't say.  And I don't think it will require you to donate.  You just need to say yes at the end of the chat"
+        },
+        {
+          "role": "persuadee",
+          "text": "I know, I've done these before. You just make things up. What charities do you like?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "According the instructions: \"How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment.\""
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not sure what you don't understand. I just want to talk about a charity. For example, I like the Make a Wish foundation."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The charity is Save the Children.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, that's a good charity as well. They do a lot for kids."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much of your reward are you going to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I won't donate any."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Where are you from?"
+        },
+        {
+          "role": "persuadee",
+          "text": "You're not supposed to ask for personal information."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How long have you been doing mTurk?"
+        },
+        {
+          "role": "persuadee",
+          "text": "A couple years, I'm pretty sure we need to keep talking about donations though. Do you donate to charities a lot?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not really.  Small amounts here and there in stores.  Why aren't you going to donate even though you've done this before?  Do you not get a bonus or anything?"
+        },
+        {
+          "role": "persuadee",
+          "text": "If I didn't need as much money as I could work for, I wouldn't be doing freelance here."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What is your task anyway?  As stated before, I'm supposed to convince you"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've already told you, talking about a charity."
+        }
+      ]
+    }
+  ]
+}

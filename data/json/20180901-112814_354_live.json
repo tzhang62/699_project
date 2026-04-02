@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180901-112814_354_live",
+  "persuadee": "user_1484",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 3.6,
+        "conscientious": 3.4,
+        "neurotic": 3.4,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 4.75,
+        "loyalty": 2.333333333,
+        "authority": 3.8,
+        "purity": 4.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 2,
+        "universalism": 2,
+        "self_direction": 2,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 19,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! How are you doing? :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm doing well, how about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm good. Thanks for asking. Do you have some time to answer some questions for me?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do have some time to answer questions."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you consider yourself to be a charitable person? What type of charities do you donate to?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do consider myself to be a charitable person. I do not currently donate money because I do not have an income at the moment, however, when I have a bit of extra money, I like to give to St Jude's Children's hospital. I also like to buy food or drinks for homeless people when I see them and have some extra money to do so. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is generous of you! I understand about only donating if you have a means to. In that case I usually am more willing to volunteer my time. Have you heard of the organization Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not heard of that organization before. What is it?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh that's really cool. Can you tell me what kind of children's rights you mean?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Here is a short article about Save the Children's work with children's rights in Armenia:  URL s/what-we-do/where-we-work/greater-middle-east-eurasia/armenia"
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand now. Is this an organization that you like to donate time and money to? "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm like you, if I have the means I definitely would. I usually can't donate much, just a dollar or so, but everything helps and anything is better than nothing."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah I definitely understand that. Right now all the money I have is going into savings for my own little person who's on the way. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh congratulations! I don't have any children, but all my extra money has been going towards student loan debt. Do you think that you could do $0.25?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I really wish that I could, but between my own student loans and the credit debt that I have had to incur while going to appointments and such while unemployed, I really need every last cent to get myself financially stable."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand. I don't want to be pushy. Is there anything else you would like to know about the organization Save the Children so you could make an informed decision to donate in the future when you are in a better situation to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "So I looked at things like the US children coming across the boarder, but do they do things like bringing food and medical equipment to children in other countries?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, they do a lot of emergency response work. No one knows when the next earthquake, flood or tsunami will strike. But we do know children are severely affected by natural disasters. They also suffer greatly during conflict, drought and disease outbreaks. Save the Children's natural disaster response and emergency relief programs help protect vulnerable boys and girls during disasters and their aftermath."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh that's really cool. I love learning new things about the medical field so it is always nice to learn about someone that brings things like basic medial equipment to places that need them."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't want to take up too much of your time, but here is an article that might interest you:  URL s/about-us/media-and-news/2018-press-releases/yemen-hundreds-of-thousands-children-at-risk-hodeidah-attack   Thank you for talking with me and have a great day!"
+        }
+      ]
+    }
+  ]
+}

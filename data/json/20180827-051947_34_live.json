@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-051947_34_live",
+  "persuadee": "user_678",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 3.4,
+        "conscientious": 3.2,
+        "neurotic": 3.2,
+        "open": 2.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.2,
+        "fairness": 3.25,
+        "loyalty": 3.333333333,
+        "authority": 3.8,
+        "purity": 3.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 3,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i am fine. how about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm good. Just enjoying the last days of summer here in Ohio."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh enjoy. then?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, although there's always plenty of work to do"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "why slow? k you know children's charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not heard of children's charity, what's it about?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh! children education and health support charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh okay, how do they receive funding?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "online search.. all details "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm sorry, I don't quite understand. They receive funding through online searches?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes. searches online. ur name pls?"
+        },
+        {
+          "role": "persuadee",
+          "text": "My name is Charles, what is your name?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "my name is Eric W Menkhus. where are you from?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am from the United States"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh! k. are you married?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I am married, where are you from"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i am from oakham"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've never heard of it, where is it located?"
+        }
+      ]
+    }
+  ]
+}

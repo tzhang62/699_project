@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180824-121933_745_live",
+  "persuadee": "user_1363",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.8,
+        "agreeable": 1,
+        "conscientious": 1.8,
+        "neurotic": 4.2,
+        "open": 1
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 1,
+        "purity": 1,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 1,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 1,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hey, doing good. What about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am good too. It's a beautiful day here in Ohio. Are you involved with any charities at all?"
+        },
+        {
+          "role": "persuadee",
+          "text": "The heat is windinig down a bit for fall. No, I'm not."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard about Save the Children one?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I haven't. Sounds like a children's charity."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. I think we can really help this one today. Would you be willing to help?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not sure. Do you work for them?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, I am not. But once in a while i like to help the needy ones and especially children."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's good to hear. There are a lot of charities out there that claim to help children, but most of the money line the pockets of the higher ups."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree with you. But still think it will be a right thing to do today. Would you be willing to donate half of this task's payment?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll need some time to think about it. Do you have any further information on them?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't know much, but know it will help children. It will help with their education, safety, rights to good health."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. I'll look them up later. Good for you reaching out to others to help them."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can choose any amount from $0 to all your payment. Your donation will be directly deducted from your task payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "It will be $0 for now. Sorry about that."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you sure? Do you have any kids, grandkids?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have a kid. I'm just not sure why I should donate to this one instead of others."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "May be a random act of kindness on this beautiful day? "
+        },
+        {
+          "role": "persuadee",
+          "text": "You're very persistent. Unfortunately, I'll still have to decline."
+        }
+      ]
+    }
+  ]
+}

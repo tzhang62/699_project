@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180723-073908_711_live",
+  "persuadee": "user_496",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.2,
+        "agreeable": 4,
+        "conscientious": 4,
+        "neurotic": 2.4,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5.25,
+        "loyalty": 3,
+        "authority": 2.8,
+        "purity": 2.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 5,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "good morning!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good morning."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "have you ever heard of the charity save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. I have but I can't say I am very familiar with what they do."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they assist with needy children around the world who are living in poverty."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds right from what I know."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "for example, they do work in syria where in the first 2 months of this year 1,000 children were killed or injured due to the violence there. they help support children in those situations."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a very worthy cause."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it is! you can find out more at  URL if you want more specific examples. but they work they do is very meaningful to children and their families (if they have them)."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know how much of the donations actually make it to children and how much is used for administrative costs?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In fiscal year 2016, on average, 86.5% of all expenditures support program services. 86.5% is an average for all of Save the Children's programs worldwide. More information about our finances and the use of funds is available: here on our financial page.  URL s/about-us/financial-information"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you.  That is good information."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "would you be willing to donate any of your HIT reward today directly to save the children? say, $0.50 of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure.  That would be fine with me."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is great. i am always amazed at how generous people are willing to be. most people aren't very generous even when faced with facts about others who are worse off."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, most people suck.  Sad but true."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ha. i shouldn't laugh, but you are right. i want to commend you for being generous today. it's not much but every bit helps."
+        },
+        {
+          "role": "persuadee",
+          "text": "Glad to help.  I wish I could do more.  Doing MTurk to get my student loans paid off so that I can be more generous as a whole."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that's a great goal. thank you again for agreeing to donate a portion to save the children. have a wonderful rest of your day."
+        },
+        {
+          "role": "persuadee",
+          "text": "Have a great day."
+        }
+      ]
+    }
+  ]
+}

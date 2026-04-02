@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-044510_713_live",
+  "persuadee": "user_398",
+  "donation": 20.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.2,
+        "conscientious": 4.8,
+        "neurotic": 1,
+        "open": 2.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 6,
+        "authority": 6,
+        "purity": 6,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 1,
+        "universalism": 1,
+        "self_direction": 1,
+        "stimulation": 1,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 6,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 23,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i think it is essential to help save the children for their safety,and future."
+        },
+        {
+          "role": "persuadee",
+          "text": "yes with that the world will be a better place and we could see smiles on the face of people which is my favorite part of life."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is good because when it comes to save the children they are very trrusting and the funds go to the children and help make their lives better."
+        },
+        {
+          "role": "persuadee",
+          "text": "i believe in helping the children of this our generation because they are our future Leaders so any amount of money spent on them is worth it..."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment"
+        },
+        {
+          "role": "persuadee",
+          "text": "20 will be fine if that will be bring a smile on their faces "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that would help them alot,big or small im sure it will go to the right place."
+        },
+        {
+          "role": "persuadee",
+          "text": "yes the right place is the most required of it all and i would love to see that..."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "to help the research team will collect and send the donations to save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "absolutly i will support them all so we could have a better Future and a Better generation someday"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is true it does not cost much if any when it comes to donating."
+        },
+        {
+          "role": "persuadee",
+          "text": "let make it work so others can have an better living "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it is also good to know that you are part of the solution when it comes to helping those in need!"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes very much so ,to be part of the solution is to put a smiles on the face of others..."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes it will help alot of families with the donation"
+        },
+        {
+          "role": "persuadee",
+          "text": "but mostly the children which is my heart desire"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes that is true i know when i was a kid peoples donations helped me with supplies and just the aid i needed."
+        },
+        {
+          "role": "persuadee",
+          "text": "really ?? that sounds ok so let do it"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yea lets do it sounds like a great idea to give back!"
+        },
+        {
+          "role": "persuadee",
+          "text": "i am really interested  in helping  children and that is what i really wants to do with  my Life"
+        }
+      ]
+    }
+  ]
+}

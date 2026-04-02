@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180903-212834_390_live",
+  "persuadee": "user_1188",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 4.4,
+        "conscientious": 1.2,
+        "neurotic": 3.2,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 5.5,
+        "loyalty": 2,
+        "authority": 1.6,
+        "purity": 1.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 22,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, I would like to tell you about a wonderful charity called Save the Children"
+        },
+        {
+          "role": "persuadee",
+          "text": "What about it?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is an organization that helps promote children's rights as wellas support and relief for children in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds awesome, I don't know much about charity, haven't had the opportunity to help much yet"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well have you ever considered donating to any sort of charity in the past? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I use amazon smile, so there is that, but I don't make enough to save, so maybe after I finish my studies and get more money"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Even just a small amount, such as a few dollars, could help some of the many children suffering from abuse and hunger in places like Syria or India."
+        },
+        {
+          "role": "persuadee",
+          "text": "It makes sense, I definitely plan to help in the future. Are you a real person or a software?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am a real person just trying to help"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is awesome, I was just wondering. Do you donate a lot to charity?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "When I can, I try to help in any way possible wether that be by donating time or money"
+        },
+        {
+          "role": "persuadee",
+          "text": "I like donating time when I can, in retirement homes and shelters, but that's about it."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Like I said, anything helps, I had the opportunity to go to India on a service tri, and it really helped me realize how much has been handed to me compared to the people there. In the village where we were helping, I learned that starving children were sent up to 5 miles away to gather water for their families while their parents worked in the fields"
+        },
+        {
+          "role": "persuadee",
+          "text": "It bothers me a lot, I try to do my bits, mostly trying to raise awareness, but it is far from enough. I feel powerless, even the idea of donating a few dollars seem meaningless when you know that there are people who could literally donate billions. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Honestly, just that little bit could provide a lot to places like that. I know it's hard to believe but it's true, I've seen it first hand. Plus, by donating it to a place as credible as Save the Children, you know its going where its needed."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know if there is any research done on that? I do believe that you speak the truth, but it would be easier to convince people with actual numbers. I legitimately believe that amassing too much money is wrong, and mathematically it is ridiculous,  the owner of amazon donating half of his wealth would be the same as each person in the world donating 10 dollars. And he would still be 80 billion dollars rich."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely, I understand. One of the really cool things about this organization is that you can very easily access their financial records and revenue on their website, and you are more than welcome to look that up at  URL but if you were to donate even a fraction of your earnings from this HIT, 86% of that would actually go to the services they are providing for this children in impoverished countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll take a look at it, what happens to the other 14%?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "9% goes toward fundraising and the other 5% goes toward management and other expenses of the actually organization "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, I saw that, last year they made 155 million. Literally 0.1% of Bezos's wealth. Sorry, I'm very salty about this, but you get the point."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of course, I understand. The rich stay rich. But, not to be pushy, would you like to donate any of the money you would receive for this HIT to this organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure, it doesn't make sense to complain and not to donate. I'd like to donate all of it, the excuse of the whole bureaucracy I usually use is not valid here. Thanks for the opportunity."
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are welcome"
+        }
+      ]
+    }
+  ]
+}

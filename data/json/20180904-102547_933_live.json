@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180904-102547_933_live",
+  "persuadee": "user_1927",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.8,
+        "conscientious": 4.6,
+        "neurotic": 3.4,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 5.25,
+        "loyalty": 4,
+        "authority": 3.6,
+        "purity": 3.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 3,
+        "power": 1,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 47,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi there! "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how are things going for you/"
+        },
+        {
+          "role": "persuadee",
+          "text": "They are going well - are we supposed to decide about a donation out of our $2?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes we are.  how do you feel about it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well it would depend on what the donation is supposed to go to."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The charity is Save The Children.  It promotes  children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh OK well that sounds like a good cause for a donation."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Excellent! I thought so as well!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I was thinking that donating half of the $2 would be a fair amount"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's what I was thinking as well.  If we donate half, we still got something in return."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think that sounds like a good plan and it is fair to everyone."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Excellent.  I will donate half and do will do the same then?  that's 1 dollar each for donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes! I have been hearing of this charity since I was very young."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have donated there in the past, and I know the good work that they do here and abroad."
+        },
+        {
+          "role": "persuadee",
+          "text": "Our children's group in my childhood church used to take up coins to donate to them."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's really awesome!  With what they accomplish with a little money, I feel we will make a small difference."
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope so - I've seen the ads on television and some of those poor children have to live in terrible conditions."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Agreed.  Thank you for helping me make a donation today!!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Likewise - it is a good feeling to be able to help someone!"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Excellent! We can finish now.  So, a dollar from you and me is a deal?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes one dollar each to donate to the cause. And yes I am ready to finish the conversation. It's been nice chatting with you."
+        }
+      ]
+    }
+  ]
+}

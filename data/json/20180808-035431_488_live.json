@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180808-035431_488_live",
+  "persuadee": "user_1516",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4.8,
+        "conscientious": 3.4,
+        "neurotic": 2.2,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5.75,
+        "loyalty": 2,
+        "authority": 2.8,
+        "purity": 1,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm good.  What Children's charity would you like to donate money to?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I like to donate, but i have a soft heart for children too. I recently read about \"Save the Children\" and red more about it."
+        },
+        {
+          "role": "persuadee",
+          "text": "Save the Children sounds like a good charity to me as well."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes I like how they are clear about their financial reports and They are a big organization "
+        },
+        {
+          "role": "persuadee",
+          "text": "Clear financial reports are a very good thing.  They work with children all around the world. Correct?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes they work in 120 different countries, on different issues."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, that's amazing.  Definitely a charity that I could stand behind and support."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Same here, they have many option to help, We can donate or We can participate in their events"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't know much about their events.  But I have money that I can donate."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I usually like to help financially too, since I do not have many off days to join event. Some of their members even travel to different countries to help in person. I believe that is a big thing to do"
+        },
+        {
+          "role": "persuadee",
+          "text": "I wouldn't have the time off to do that.  But that's pretty cool what they do."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, they are also connected to big companies like IKEA and Walt Disney. I would like to see part of my purchase will be donated"
+        },
+        {
+          "role": "persuadee",
+          "text": "Donating part of a purchase is such an easy way for a large amount of people to donate money."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exactly, I also like how there are HITs which encourage you to donate. It makes me happy to donate part or all of my bonus"
+        },
+        {
+          "role": "persuadee",
+          "text": "If it's a charity I believe in that's a great way.  I donate to many local charities in my city."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is so nice of you. like \"Save the Children\" has many options to donate. You can directly donate through website, It has a minimum amount, but you can also donate part of the HIT reward at the end of the conversation, It can be 0 or 1 cent or any other amount"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I'll probably donate at the end of this conversation.  Will you be doing so as well?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I sure will. I did it in the past. and surprisingly my reward did not even change"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've had similar things happen.  I'm glad we good agree on a charity to donate to."
+        }
+      ]
+    }
+  ]
+}

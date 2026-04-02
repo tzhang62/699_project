@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180807-204441_24_live",
+  "persuadee": "user_517",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3.6,
+        "conscientious": 4,
+        "neurotic": 1.4,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 4.5,
+        "loyalty": 3,
+        "authority": 2.4,
+        "purity": 3.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 35,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! How are you tonight (today?)? Weather decent where you are?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, I am doing great tonight and yourself ? Weather is a bit warm still"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing pretty well. It's been pretty cloudy and wet here so I'm glad for the sun"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is good to hear what country are you in ?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm in the US. Pretty far north luckily. I've some friends in Texas, and they were sending me stories of the asphalt melting. How about you? Where're you at roughly?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm up in the PAC NW currently. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh, I had to Google that acronym. Is that a common phrase out there? I've never heard it"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think so. Anyways wondering if there are any good charities for children there where you are ?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Haha, yea, there's one in my area that I love. It gives kids with disabilities the chance to participate in sports - skiing especially. The prompt I have here is for Save the Children though. Are you familiar with that charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have sent some donations online to that charity."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh, awesome! I'm only vaguely familiar with them myself, but I visited their site just now and it's really encouraging seeing what they're doing"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes indeed, I believe they are based out of the UK though"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well that would explain why I've never encountered a local event. How willing would you be to donate to them today? The requester will send whatever you give their way. I think you have up to $2.00 you can give"
+        },
+        {
+          "role": "persuadee",
+          "text": "I normally donate $1.00 to help them expand their network and capabilities."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey, every bit helps. Whatever you're willing to give, I'm certain they'd be happy to have it. But you've donated to them before. You'd know better than I would"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds good would you like to match my donation today ?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hmm, I'm not certain that I have the capacity to do that in this task. My prompt is just to get you to donate, but you knew the charity already and made that easy. Let me reread this. I could be mistaken"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok well I will donate $1.00 to the Save the Children. Thanks for your time."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome! You have a great night. Thanks for chatting with me"
+        },
+        {
+          "role": "persuadee",
+          "text": "You too, take care!"
+        }
+      ]
+    }
+  ]
+}

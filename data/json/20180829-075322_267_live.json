@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180829-075322_267_live",
+  "persuadee": "user_2228",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.6,
+        "conscientious": 3.4,
+        "neurotic": 1.8,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 5.75,
+        "loyalty": 3.333333333,
+        "authority": 3.6,
+        "purity": 4.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 61,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello there, How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Pretty good. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm great, thank you! I am asking you today to donate some of your task payment to the charity Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "They are a worthy charity. I will donate $1."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much"
+        },
+        {
+          "role": "persuadee",
+          "text": "You are welcome. I used to be a monthly donor."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is wonderful to hear! "
+        },
+        {
+          "role": "persuadee",
+          "text": "I didn't write to the little girl I was sponsoring nearly as much as I should have. That makes me feel bad, but hopefully I made some sort of difference in her life."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh my, well I am sure the times that you did write to her she was filled with joy."
+        },
+        {
+          "role": "persuadee",
+          "text": "I know that I enjoyed her letters."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am sure! There is a spark that lights up in your heart when you read those little words huh?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, and the knowledge that I should be more grateful for my life, because even though things can be rough, there are people who struggle more than I have."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of coarse, and I wish more people could see it that way."
+        },
+        {
+          "role": "persuadee",
+          "text": "There is enough for everyone to have a good life, but there are way too many people doing without because of the greed of a few."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, there are plenty of people with plenty and these children have nothing. They need more!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I hate to think of all the children suffering. It isn't right that they do without in a world of abundance."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well I do thank you for your $1 donation and our research team will collect it and send it to the Save the Children Charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "I appreciate that. I hope that it helps. I know every penny counts when you don't have a lot."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes It does! Anything that you can give makes a difference!"
+        },
+        {
+          "role": "persuadee",
+          "text": " I'm glad. If I won the lottery and it was a huge amount, I would use it to help other people. I don't understand how having more than you need does you any good. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know. Thank you again!"
+        }
+      ]
+    }
+  ]
+}

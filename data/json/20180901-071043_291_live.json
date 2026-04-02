@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-071043_291_live",
+  "persuadee": "user_2246",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3.2,
+        "conscientious": 4,
+        "neurotic": 3,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 4.5,
+        "loyalty": 3.666666667,
+        "authority": 3,
+        "purity": 4,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 35,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 11,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello how's it going?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am doing well, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Decent, bit of a slow start to the morning on Turk but it is the weekend so I guess that's expected"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm new to this so I have no idea what to expect.  How long have you been doing it?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I've been working this for almost two years now. The busier season is starting as the colleges in the US will be started/starting soon so that helps"
+        },
+        {
+          "role": "persuadee",
+          "text": "So obviously it's worth it for you.  Do you just do it in your spare time?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yea it's definitely worth it to me. I do some at my work on days when its slow but mostly just in my off time instead of going on social media or something I come here"
+        },
+        {
+          "role": "persuadee",
+          "text": "I guess it's a lot better way to waste time than seeing what a bunch of people I don't really care about are doing.  So when college is in there's less competition?  "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Haha exactly! When college is in session we get more studies/surveys posted as a lot of the work on Turk is done for academic reasons. So in the next couple weeks we'll see an influx of students doing their psychology studies and such via the platform."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh man, I didn't even think of that.  They have all the grant money to throw out too.  So how much time do you throw at this in a given week?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It varies but generally a few hours on my workdays and maybe like 6 or 8 on my days off I'd say"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's pretty good.  I don't have that kind of time.  Any suggestions for a newcomer?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "On the task page sort so you see the newest HITs, and grab whatever looks good to you as far as surveys. I'd recommend being wary of doing multiple HITs for any 1 requestor until you vet them yourself because rejections early on in a Turk account can make getting better hits tough (a lot of the better hits require 99% or higher approval rating) - and remember you'll get a lot faster at it as you keep going, it can feel a bit slow and tough at the beginning but it does get better"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks, the last few days have been pretty boring, I was hoping to see more progress.  Are sureveys the way to go?  I've seen a lot of the website searching stuff too?  Is that stuff worth it?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Website searching can be good, it never hurts to try a HIT once - see how fast you can complete it and decide if it\\'s worth doing more from there. One other cool thing about MTurk is that some studies allow you to donate money to a charitable cause directly from the task payment - This one we\\'re doing now in fact allows us to donate towards a foundation called \"Save the Children\""
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh really?  Where do you see that?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "At the end of the study they will ask if you'd like to donate from your payment to the foundation, they assist needy children all around the globe in dire situations. Would you be willing to donate any of your payment today to help save the kids?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think so.  How do you see where the donation goes?  "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It will tell you in a short blurb above the box to donate (I've done this HIT before in the past) and the researchers ensure 100% of any amount you donate goes to the kids. Even a small donation makes a big difference because there are so many of us making small amounts that it really adds up!"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's great.  Certainly something that needs to be done.  Have you had the opportunity to travel a lot?  I recently went to Africa and it gave me a new perspective on life."
+        }
+      ]
+    }
+  ]
+}

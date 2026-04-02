@@ -1,0 +1,228 @@
+{
+  "dialogue_id": "20180830-175159_432_live",
+  "persuadee": "user_2074",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.8,
+        "agreeable": 4,
+        "conscientious": 4.6,
+        "neurotic": 2.8,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5.25,
+        "loyalty": 2,
+        "authority": 3.4,
+        "purity": 2.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 9,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What brought you to this task?"
+        },
+        {
+          "role": "persuadee",
+          "text": "A monetary reward "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So you are on MTurk? like me?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah. Random survey."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, we just need to discuss a social issue, one very near to my heart."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, sounds good. What issue?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Chidren's welfare. You know how you feel when you read about some abused child?"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh ok, yes, I do.,"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, that's great, but you know the BIGGEST problem is kids with poor parents (or no parent around), not the ones that are mistreated."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I do think that is an important issue to consider."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you know any children personally who show up for school half-dressed or hungry?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do not."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's good. Unfortunately I do, and for all the church groups and local government efforts, they continue to suffer."
+        },
+        {
+          "role": "persuadee",
+          "text": "I see. It's unfortunate that people, especially children, continue to slip through the cracks of society despite the efforts of these organizations."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, government and most local social welfare groups go thru the PARENTS; they provide FAMILY support, and short of abuse there's no way they can force the money to be filtered down to the kids. That's why private welfare groups (many associated with schools, like I was implying) are an important way to address these kids' needs DIRECTLY."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hm...I wasn't aware it was possible for some of these groups to bypass guardianship of these children and give help to these kids directly. This is the first I've heard of this."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's not like that: they provide school and after-school meals and social support (like school sorts and groups do.) ALL ABOVE BOAFRD and nothing shady. In fact, what brought me to this survey is pretty amazing (somewhat coincidental!)"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh ok. That makes sense then."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "OKAY, so I am involved with a group called (duh) \"SAVE THE CHILDREN\" and you and I both have the opportunity RIGHT NOW to support this organization with some of what we make on this HIT! I mean it\\'s not like we\\'re beating our brains out on this survey. I think we should agree to donate half (or more) of our compensation to the group."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds good. I'm good with donating half our compensation."
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Now you know they are international, not just the US, but I feel all kids deserve a chance. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Even better. I agree completely. "
+        }
+      ]
+    },
+    {
+      "turn": 12,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "OK thanks. When we submit this hit, this conversation will be reported thru the sponsor, and you will hear back from them when (maybe if) they are able to process the donation to SAVE THE CHILDREN or another child charity. THANKS A LOT for your help! We are done."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-074043_932_live",
+  "persuadee": "user_1615",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.4,
+        "agreeable": 3.2,
+        "conscientious": 3.6,
+        "neurotic": 2,
+        "open": 2.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 5.75,
+        "loyalty": 3.666666667,
+        "authority": 4.4,
+        "purity": 6,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 1,
+        "power": 1,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi how are you doing?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Great! How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing well. Thank you for asking. I have a question, have you ever donated to a charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have. My mother -in-law had breast cancer so I donate to Cancer Research"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Cancer research is very important. We are talking with people today about Save the Children. It's a charity, have you heard of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I haven't. Tell me about it. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a global charity. It is beneficial by providing children with a variety of necessities such a clothing, food, shelter, clean water. The charity focuses primarily on third world countries, but has been known to help children in United States."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, yes, that is very important. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It truly is. Our children need to be taken care of, and due to lack of resources in third world countries, children are suffering. It is disheartening to see and hear about. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, it is very hard to look at pictures of children in raggety clothes and they look so thin."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree. Sadly, the world as a whole don't view this as a global problem. Not to be cliche, but children are our future, and it's our moral obligation to make sure they are taken care of and given the proper resources to prosper and thrive in this world. Do you agree?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I would agree with that statement."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sadly, many people would not. Would you be willing to make a donation to Save the Children's charity today from 0.1 cents to $2? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Not at this time but I do appreciate the information you have given me today!"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "May I ask why? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I have a friend who works overseas in an orphanage. She asks for support and I give directly to her. She sends me pictures of what she does with my money and it's clothing those kids and giving them their basic needs. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand. Having a visual of what's being done is very important. However, we have children that are suffering, and even just a penny can make a difference in their lives. Are you sure you couldn't spare one penny? Our website is  URL if you wanted to gather more information"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not at this time. I am maxed out with giving at this point. If I get a raise at my job then I'd think about it."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand that financial restraints can deter us from giving, but these children are dependent on us. They need not only our love, but support. One penny won't break the bank, and you'll know that that one cent, so minute to us, is so rich to them as it provide basic necessities for them to live. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, like I said I can't give any more at this point. I do what I can and I feel that I cannot give anymore at this time."
+        }
+      ]
+    }
+  ]
+}

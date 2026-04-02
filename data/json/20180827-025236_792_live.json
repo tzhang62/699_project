@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-025236_792_live",
+  "persuadee": "user_1195",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 3.4,
+        "conscientious": 4.2,
+        "neurotic": 2.6,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5,
+        "loyalty": 5,
+        "authority": 5.2,
+        "purity": 5.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 1,
+        "benevolence": 1,
+        "universalism": 3,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 3,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, are you familiar with the charity: Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi! I little bit of know Save the children life."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay I would like to tell you a little bit more about it! Save the Children does whatever it takes ¡ª every day and in times of crisis ¡ª to give children a healthy start in life, the opportunity to learn and protection from harm."
+        },
+        {
+          "role": "persuadee",
+          "text": "How much you ready to pay for children?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In this exchange I would like to ask you how much you would be willing to donate to Save the Children. You can donate $0 - $0.30. You can make your choice now or after I've told you more about the charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll pay $0.30 surely "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I want you to know that whatever you decide to donate will be taken from the amount you make from completing this task. You will be helping children from 120 countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes definitely, I ready to help other contry children also"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is so wonderful! You are surely making a difference. Every gift makes a world of difference for a child in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, now days no one willing to help others, but we can change his mental set and try to help others."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Such a wonderful mindset to have. If only more people were more giving like you! "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thanks, especially Syria children affect more so I really worried about his future. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "n 2016, Save the Children helped more than 3 million children in Syria and surrounding countries, providing primary health care, nutrition, education and psychosocial services to child refugees and their families."
+        },
+        {
+          "role": "persuadee",
+          "text": "Great, especially we help to give personal care and health care products to children is necessary "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I personally have family in Haiti. From Haiti to Peru, Save the Children work to save lives every day, ensuring children are protected, healthy and able to learn. In 2016, we reached nearly 3 million children in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes its really appreciated "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Just to let you know the research team will collect your donation and send it to Save The Children. Please confirm the amount you would like to donate out of the money you are making from this task."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok sure, I definitely donate my whole amount for this task.  "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you for being so giving."
+        },
+        {
+          "role": "persuadee",
+          "text": "Welcome, thanks for talking"
+        }
+      ]
+    }
+  ]
+}

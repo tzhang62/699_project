@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180830-174222_391_live",
+  "persuadee": "user_1848",
+  "donation": 0.55,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.4,
+        "conscientious": 2.6,
+        "neurotic": 4,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5.75,
+        "loyalty": 2.333333333,
+        "authority": 3.2,
+        "purity": 4,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Please consider donating at least a small portion of your earnings from this task to a children\\'s charity called \"Save the Children\". This is a non-government organization that promotes children\\'s rights and provides relief and assistance to children in developing countries. Your donation would really be appreciated and can greatly assist with these children\\'s lives. Doing so would ensure you can be part of the solution.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "What kind of issues are these children facing?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are facing mortality, none and minimal education opportunities, and violence"
+        },
+        {
+          "role": "persuadee",
+          "text": "Is it more domestic violence or are these children in war-torn countries?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "These are children in war zones"
+        },
+        {
+          "role": "persuadee",
+          "text": "How old is \"Save the Children\"?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an 18 year old professional organization"
+        },
+        {
+          "role": "persuadee",
+          "text": "Does Save the Children do all the work in these countries or do they allocate funds to other organizations with similar platforms that are located within these countries?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children leads programs and works closely with communities in these countries. Save the Children also uses all program funds effectively with over 85% going directly to program services and only 5% for administrative costs."
+        },
+        {
+          "role": "persuadee",
+          "text": "How many countries is Save the Children located in?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children assists in many different countries as they assist where is crisis. Save the Children is a 501c3 and you donation is deductible to the full extent allowable under IRS regulations. This organization utilizes all funds effectively and even a small donation can help. You are able to choose the exact amount you would like to donate. Imagine if everyone that was asked donated even $.050 how that would add up to help fund this organization and assist children in need. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ah you answered my next question!"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! How much would you like to donate? Remember this is tax deductible and you can choose your amount. The amount you choose will be directly deducted from your task payment. Your chosen amount can be as high as $2 which is the total task payment "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll do $0.50"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! Thank you very much! Since you have the ease of this being deducted from your task payment would you be interested in increasing your donation amount to $1?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No thank you :)"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok, thank you very much for the kind response! Would you be interested in increasing to $0.51? The research team collects all donations and sends them directly to Save the Children on your behalf."
+        },
+        {
+          "role": "persuadee",
+          "text": "Make it $0.55"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok great! Thank you very much for agreeing to donate $0.55! You have made a difference today in the lives of these children. Thank you and please have a wonderful day!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, you too!"
+        }
+      ]
+    }
+  ]
+}

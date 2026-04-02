@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-042538_721_live",
+  "persuadee": "user_1495",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4.4,
+        "conscientious": 3.8,
+        "neurotic": 1.2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5.25,
+        "loyalty": 4,
+        "authority": 2.4,
+        "purity": 2.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi how are you"
+        },
+        {
+          "role": "persuadee",
+          "text": "i'm okay, just taking a break from some work."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "good for you "
+        },
+        {
+          "role": "persuadee",
+          "text": "What's your take on childrens charities, have you ever donated?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "every Christmas I together with my family donate $ 100 for the children in need"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's really good. I donate myself around the holidays and then to thrift stores"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what do you usually donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "If its money i usually just take a bunch of my money thats spare change of the past months and donate whatever that ends up being"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "to have happy children is the greatest sadiskafsion that lives out of life"
+        },
+        {
+          "role": "persuadee",
+          "text": "that's very true. Are you going to be donating again this holiday season?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I give up for the children but not just help everybody who needs me"
+        },
+        {
+          "role": "persuadee",
+          "text": "i'm very much the same way. Have you donated anything recently?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes clothes and money"
+        },
+        {
+          "role": "persuadee",
+          "text": "do you have a specific charity you prefer to donate to regularly?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "save the children i like this organisation"
+        },
+        {
+          "role": "persuadee",
+          "text": "We have a children's hospital i like to donate to "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "very good idea"
+        },
+        {
+          "role": "persuadee",
+          "text": "what do you plan to donate this year for christmas?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes of corse"
+        },
+        {
+          "role": "persuadee",
+          "text": "how much? "
+        }
+      ]
+    }
+  ]
+}

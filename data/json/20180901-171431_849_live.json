@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-171431_849_live",
+  "persuadee": "user_2248",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4,
+        "conscientious": 4.6,
+        "neurotic": 2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 4.5,
+        "loyalty": 4.333333333,
+        "authority": 5,
+        "purity": 4.666666667,
+        "freedom": 2
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 5,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 48,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm good. YOu/"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing fine. I'm talking to people today about donating to an organization very special to me. Are you interested?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Which organization would that be?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children. They aim to provide aid in the form of relief in developing countries. Have you donated to a similar charity before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm familiar with the charity but have never donated to that one before."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you felt inclined to donate to any charity before? If so, what sort of charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I donate to breast cancer awareness, red cross and some locale charities"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you able to set aside a small amount today for Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't think so.  I like to stick with my normal donations"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If you do change your mind, you can donate a portion of your payment for this task. It can be any amount from $0 to $2."
+        },
+        {
+          "role": "persuadee",
+          "text": "No thanks.  It's a good cause but I won't be donating at this time"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you. What is the name of the breast cancer awareness charity that you donate to?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It's Susan G. Komen. The big one.  It's a great cause"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What is your primary mode of donation? Do you donate online, at events, or otherwise?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Both.  I also participate in awareness walks and promotions"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you have a personal connection to the cause?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. Family members and friends have gone through this."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm sorry to hear that. I lost my grandmother to breast cancer and lymphoma."
+        },
+        {
+          "role": "persuadee",
+          "text": "that's sad.  Sorry to hear that"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180807-035644_415_live",
+  "persuadee": "user_219",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 2.8,
+        "conscientious": 3.4,
+        "neurotic": 3.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.2,
+        "fairness": 3.5,
+        "loyalty": 3.333333333,
+        "authority": 3.6,
+        "purity": 4.333333333,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 3,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 12,
+      "religion": "Atheist",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hai hello ..."
+        },
+        {
+          "role": "persuadee",
+          "text": "hey there"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is the best  that works for rights."
+        },
+        {
+          "role": "persuadee",
+          "text": "It's a great organization for sure! "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes the child save vert important conversation.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you often give to charity?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i donate save the children "
+        },
+        {
+          "role": "persuadee",
+          "text": "oh okay. that's really great. how much do you give?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "monthly 1500 amount i donate "
+        },
+        {
+          "role": "persuadee",
+          "text": "oh wow...that's great! that's a lot. I should give more"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "super great ...  "
+        },
+        {
+          "role": "persuadee",
+          "text": "i think they offer you to donate your time aas well, but i am not sure."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "But if you have already ransacked your home for goods to donate."
+        },
+        {
+          "role": "persuadee",
+          "text": "I need to do that. I am sure I have stuff for them. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Make yourself clear."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will gladly give to them. I will make a donation "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You might think you don't need friends, but you do."
+        },
+        {
+          "role": "persuadee",
+          "text": "you are completely right. you definitely do. that's a good way to think"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you so much... "
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you so much! I greatly appreciate this chat"
+        }
+      ]
+    }
+  ]
+}

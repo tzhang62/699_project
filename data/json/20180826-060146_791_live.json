@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-060146_791_live",
+  "persuadee": "user_1005",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 2.2,
+        "conscientious": 4,
+        "neurotic": 2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 2.2,
+        "fairness": 2.75,
+        "loyalty": 2.333333333,
+        "authority": 3.4,
+        "purity": 1.333333333,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 2,
+        "universalism": 2,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 66,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Atheist",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good morning, I am here to ask if you would be willing to donate to the \"Save the Children\" Charity to assist children in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "Where you from?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "North Carolina. We have representatives all across the country!"
+        },
+        {
+          "role": "persuadee",
+          "text": "So you're supposed to convince me to spend my money?!"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not at all. We are only asking that you assist in our Charity to help children in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "Other words for spending my money, no matter how you phrase it!@"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is a matter of perspective. You may choose to assist or not. It is up to you as an individual to make the decision."
+        },
+        {
+          "role": "persuadee",
+          "text": "So you don't argue (any more) that you are trying to get me to spend my money?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have not tried to argue with you at all. All that we ask is that you donate money to our charity. This decision is yours to make."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, simply said, no."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If that is your decision, then we understand and thank you for your time."
+        },
+        {
+          "role": "persuadee",
+          "text": "So we only have five more passages to spend.  What time did you start this task?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "eh...probably about 10 minutes ago. I didn't understand it. You?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Given the poor internet connection, I've been at this longer, but I'm not interested in charities, unless it's for me."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Same. To be honest, I think this gimmick is outdated. I doubt anyone would actually fall for this. Especially since we are both given specific instructions. Sorry about the connection. For some reason, mine isn't working this morning either."
+        },
+        {
+          "role": "persuadee",
+          "text": "My connection is normal - very rural here, and it's always bad.  Bet you're on a cable?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am also in a rural location. Where are you? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ozark woods, county has 15k people, 150k cattle :)"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am from the south. We have nothing but cows, horses, sheep, and chickens. Wonderful area. Right below the mountains so we have a lot of fog and lakes around here. Your county sounds absolutely wonderful. :D"
+        },
+        {
+          "role": "persuadee",
+          "text": "I step outside and all I hear is bugs.  No neighbors, sirens, cars, just bugs."
+        }
+      ]
+    }
+  ]
+}

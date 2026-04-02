@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-122246_544_live",
+  "persuadee": "user_1872",
+  "donation": 0.25,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4,
+        "conscientious": 4,
+        "neurotic": 3,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 5.25,
+        "loyalty": 2.333333333,
+        "authority": 3.2,
+        "purity": 2.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! Thank you so much for taking time to talk to me today. How are you doing?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi. I'm doing good. Thanks.  ANd you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing okay, but I could be doing better."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah.  Same here to be honest.  I'm just glad the weekend is coming"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am very blessed to be able to enjoy my weekend, there are many people in this world who are not so fortunate to enjoy theirs. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah. You can say that again.  A lot of people don't even get them.  THey just work all the time."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I use to be one of those people. I feel bad for children who have little control of their situation and can't even enjoy their childhood."
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree. They are just born into difficult situations.  They don't have a say in it.  It's really sad."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exactly! Have you heard of the Save the Children charity? Tehy provide Health resources, education, protection and emergency relief to children around the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "No. I haven't. But that's very interesting.  They're doing good work it seems"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, they are trying their best but there never seems to be enough. Children are still dieing of hunger and others are growing up in war zones constantly under attack. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah. I know. The numbers are really bad.  It's sad and it feels like sometimes there's nothing we can do about it."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know that is how it feels but their is something we can do about it. We can donate to Save the Children. They are a professional orgization with international impact, it is a trustable fund that uses the money for its intended purposes. Even the smallest donation amount has an impact on an orginization like this one. For the same amount that gets spent in vending machienes at school/work, or the cost of a starbucks coffee, would really help Save the Children's charity. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow.  I didn't know that about the small donations. I always thought only large donations help."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Never discount the small donations, they add up over time. Larger donations make a bigger impact (of course!) but not many people are able to donate such a big chunk at a time. If we were all able to donate our entire income to the charity at least once then we could begin to really Save the Children. Do you think you would be able to do that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "If you think it will help, then yes I will."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are truly an amazing person. How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate 25 cents today."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you so much for your donation today. The reasearch team will collect all donations and send them to Save the Children. Have a blessed weekend!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. Sounds good.  Thanks.  You too!!!"
+        }
+      ]
+    }
+  ]
+}

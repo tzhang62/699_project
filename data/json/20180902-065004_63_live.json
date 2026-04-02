@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180902-065004_63_live",
+  "persuadee": "user_1258",
+  "donation": 0.75,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4,
+        "conscientious": 3.2,
+        "neurotic": 4,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 4.5,
+        "loyalty": 1.666666667,
+        "authority": 3.4,
+        "purity": 1.333333333,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 1,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 2,
+        "power": 2,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 10,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good morning, how are you this Sunday morning?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am great and you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "everything is fine here"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good to hear!"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard about the Save the Children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not, could you give me a little more info?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They really try to help children that are in trouble. Some details can be found here...  URL s/about-us/why-save-the-children"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a great organization.  Do you work with them?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, but I plan on donating some of my earnings from this task to them."
+        },
+        {
+          "role": "persuadee",
+          "text": "You are so generous! I am sure they will appreciate that. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I plan on giving $1. Will you please consider doing the same?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would be more than happy to donate .75!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's fine. Every donation helps."
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope so. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It will, the $1.75 we'll be giving will be enough to make a difference for a few children."
+        },
+        {
+          "role": "persuadee",
+          "text": "I appreciate you telling me about this organization."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no problem, thanks again for helping"
+        },
+        {
+          "role": "persuadee",
+          "text": "No problem, it was my pleasure."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ok, have a nice holiday."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, you too!"
+        }
+      ]
+    }
+  ]
+}

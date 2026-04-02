@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-063009_943_live",
+  "persuadee": "user_564",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.8,
+        "agreeable": 3,
+        "conscientious": 3.8,
+        "neurotic": 3.4,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 2.4,
+        "fairness": 3,
+        "loyalty": 1.666666667,
+        "authority": 3.2,
+        "purity": 1.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 2,
+        "universalism": 2,
+        "self_direction": 3,
+        "stimulation": 1,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 40,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Atheist",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi WOuld you like to donate your payment for this task to save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, to be honest I am doing this task to save up extra money for myself."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand that. But it's only .30 of the money you are saving. It could do alot of good for Save the children."
+        },
+        {
+          "role": "persuadee",
+          "text": "I appreciate your position, but what exactly is Save the Children and how do I know that money will truly be used to help kids?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The researchers of this hit will make sure the money goes to save the children. Save the Children is a world wide organization that helps kids in war torn areas."
+        },
+        {
+          "role": "persuadee",
+          "text": "It sounds like a good idea, but I often get peppered with requests to donate money to various charities -- when I donate I do it to causes that I know about.  If I donated to every cause I would be giving away a lot of money and I already lose 20% to taxes."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your right, but I'm not asking for much. It's only .30 cents and It will do alot to help."
+        },
+        {
+          "role": "persuadee",
+          "text": "What exactly would that 30 cents be used for and how would it help?  What part of the world will it go to?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It would go all over the world! The money is used to promote childrens rights and provide food and medicine."
+        },
+        {
+          "role": "persuadee",
+          "text": "I have to respectfully question the necessity -- don't my taxes already go towards billions of dollars of foreign aid?  And why do so many of these countries continually need help?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, lets get specific. Have you seen the kids in Syria?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have seen some of the images and video of the civil war there."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Those kids are growing up in tents and being bombed every day."
+        },
+        {
+          "role": "persuadee",
+          "text": "True -- but how much money is currently being provided by US and NATO to help?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They have provided the tents. Still it isn't enough. The kids there are struggling. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I have to question that they have provided only tents.  Many countries have absorbed many refugees and I am fairly certain that way more aid than tents has been provided."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "True, but there - the kids are lucky to get a meal a day. Save the children helps with that."
+        },
+        {
+          "role": "persuadee",
+          "text": "It may -- but at this point I really still have no idea what Save the Children is and I would want to research it anyway before I would agree to give money to it."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think thats a good idea. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Additionally, I am just very skeptical of any organization that asks for money.  I never know who is in charge, who is taking what, and where the money truly goes."
+        }
+      ]
+    }
+  ]
+}

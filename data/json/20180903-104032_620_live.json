@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180903-104032_620_live",
+  "persuadee": "user_387",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 3.8,
+        "conscientious": 4.6,
+        "neurotic": 1.6,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 5.5,
+        "loyalty": 3,
+        "authority": 3.6,
+        "purity": 2.666666667,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello I am talking to you to see if you would like to make a donation to Save the Children today"
+        },
+        {
+          "role": "persuadee",
+          "text": "okay, who exactly does this charity benefit?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In the U.S. and around the world, Save the Children does whatever it takes, every dayy star and in times of crisis. To give children a healthy life, the opportunity to learn and protection from harm."
+        },
+        {
+          "role": "persuadee",
+          "text": "I prefer to help charities that help local people, not from different parts of the world"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No worries, Save the Children has been on the ground providing support to the most isolated and underserved children in rural America since 1932"
+        },
+        {
+          "role": "persuadee",
+          "text": "Is it a one time donation, or can I sponsor a specific child?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can do both! There is also a monthly option as well. And if you decide to sponsor a child, you can specifically choose one from the US"
+        },
+        {
+          "role": "persuadee",
+          "text": "Does the charity just supply food? or other things they also provide"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No there is also help with education needs, and emergency relief"
+        },
+        {
+          "role": "persuadee",
+          "text": "I worry about how much money actually makes it to the children. because of overhead costs and waste. I prefer to donate my time. Is there a way to physically help?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes there are many other ways to help out, volunteering is an option. There are also fundraising options. And community events like  road races "
+        },
+        {
+          "role": "persuadee",
+          "text": "it's getting tedious waiting for responses. Yes would be interested in volunteering. Is there a website for Save the Children?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "here is their website  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "great, I may still be interested in donating. I just like to research more about the charity. Are there many people volunteering right now?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes, they have been able to help over 237,000 kids in the US alone this past year"
+        },
+        {
+          "role": "persuadee",
+          "text": "is it just for little children or does it help teenagers also?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Teenagers are also a big part of the program. There is a speical Empowered Teens program that helps them build skills for the future"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok, thanks for the help. Like I said, I would prefer to volunteer my time instead of monetarily. Until I become more comfortable knowing more about the company"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ok no problem. I will say that any amount you donate today from this task. I will be will personally match on my behalf. from 0-$2"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok, thanks for the help. I will be in touch with the charity soon"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your welcome! Thanks you for your time"
+        }
+      ]
+    }
+  ]
+}

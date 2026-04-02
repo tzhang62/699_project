@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180807-232845_932_live",
+  "persuadee": "user_133",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 4.4,
+        "conscientious": 5,
+        "neurotic": 4.4,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 4.25,
+        "loyalty": 1.666666667,
+        "authority": 2,
+        "purity": 1.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi!  How are you this evening?  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Great! Yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great- thanks!  I was wondering if you might have a few minutes to talk about a charity which does some great work for underpriviledged children?  It's called Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "I absolutely have the time"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks!  This is an international non-governmental organization which travels to a variety of countries to help kids who don't have homes, education, adequate food and drinking water.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "How can I help?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The organization is looking for donations to set up a system of permanent self-sustainment.  Funds would be used to create a simple drinking water filtration system and to fund schools to teach life skills, such as crop growth and crafting skills to start a small business.  Would you be interested in helping their efforts?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I could help a bit"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Every bit is really appreciated!  Just so you know, the Save the Children organization has been recognized with numerous humanitarian awards from a variety of organizations and countries.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, that is a great accomplishment"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'd also be happy to put you in touch with a sponsored child if you'd be interested?  You would be able to monitoring his or her growth and development of the area in which he or she lives."
+        },
+        {
+          "role": "persuadee",
+          "text": "That would be great. What is the typical donation?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Donations typically run anywhere up to $2.  This small amount of money can accomplish a surprising amount within an underdeveloped country. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I can definitely afford $2. How will i recieve information regarding the sponsored child?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's very kind of you!  You can find more information on the sponsorship at their website-  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay great, thank you for the information!"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's my pleasure :)  Keep in mind also that your donation is tax deductible!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I wasn't aware, I will keep that in mind! Thanks!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The organization is very lucky that generosity such as yours exists.  Without it, many children's lives would be even worse.  Have an amazing evening!!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am happy to help. You have a great evening!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180826-182054_411_live",
+  "persuadee": "user_7",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.6,
+        "conscientious": 4.2,
+        "neurotic": 2.8,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5.75,
+        "loyalty": 2.666666667,
+        "authority": 4.4,
+        "purity": 4,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 6,
+        "hedonism": 5,
+        "achievement": 6,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Children are our future, we need to do our best to ensure them grow up well. The torch of life pass on."
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree completely, if we don't take care of our future and our present our society won't have a future. People these days donate to mediocre things, I really think there should be a bigger focus on children's charity's. Personally I have met so many families who have benefited from the Ronald McDonald charity. They are provided everything that the family needs so they are able to stay close to their children. "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How to ensure our children grow well and live well?  Our clean water, clean air and world peace, all of us connected someway. Our endless needs and wishes put our children in danger. Life really needs not much.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I think focusing on our needs as a whole community vs. just ourselves or our families is a great first step. There are so many families that are well off, and know what meal they are to have next, but they don't contribute to those who don't. This is why I donate each month. To help insure that other families in my community are provided with their basic needs. "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Scientists put American way of life, if the whole world lives like American, it needs 7 earths. That is why there are endless fighting, we need to look at what happen to Syrian children, the Middle East.  Its fighting never end, for cheap oil? for weapon testing? "
+        },
+        {
+          "role": "persuadee",
+          "text": "The American way of life, isn't perfect by any means. You have so many people that have way too much, and other who's children are starving and go without basic necessities. By being divided and realizing that there are issues all over the world, is what is making matters worse. We are forgetting our children, forgetting their needs, their wants, and their right to live out the life they deserve. They are getting lost in the shuffle of things. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The top 1% own the world and they do not share, they want our children join the army fight for their interests, protect their interest. The capitalism took over the government. Our penny donation really can not change the root of the problem since we do not have to start. We need to take our government back to work for its people, the whole world's people and share! "
+        },
+        {
+          "role": "persuadee",
+          "text": "We can't expect the independently wealthy to understand and work for the interests of the poor. So I feel like it is our duty to donate, raise money, and work to help those around us. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "https://support. URL ite/SPageNavigator/sponsorship.html#!/  I wish I could help everyone of the kids here."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will have to take a look and send in my donation! "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much! Also we need to realize just one government police change could save millions. "
+        },
+        {
+          "role": "persuadee",
+          "text": "What do you think the change is? That is needed from the government police. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Policy, sorry.  Government is so important for people. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't understand why we can't all just get on the same page? What is the need for war? It's just boys playing army, and the children will be the ones to suffer when they are long gone. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Harvard Med graduate Don Berwick was pediatrician most of his life, only when he worked for Obama for 11 months, he found out all his life was saving children, not worth a policy change."
+        },
+        {
+          "role": "persuadee",
+          "text": "I never knew that! "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Republic did not confirm him, so he came back to MA. They also want small government, so on one protect they could rob more from the weak around the world. "
+        },
+        {
+          "role": "persuadee",
+          "text": "The top 1% can only be the top 1% if everyone else stays poor. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The top 1% is control the world wealth, so they control the governments around the world. The poor countries treat them like god, the rich country lost jobs and everything else.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "And unfortunatly many of the charities are run by the 1% as well. The redcross is the biggest example of this. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "At the mean time, we could only done our best donate and help what we can.  URL "
+        }
+      ]
+    }
+  ]
+}

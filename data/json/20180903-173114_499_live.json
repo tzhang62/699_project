@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-173114_499_live",
+  "persuadee": "user_532",
+  "donation": 0.3,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4.4,
+        "conscientious": 4.2,
+        "neurotic": 1.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5,
+        "loyalty": 5.666666667,
+        "authority": 5.8,
+        "purity": 5.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 6,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 61,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there, I'd love to talk to you about an amazing fund called Save the Children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, How are you? yes i love charities that help children and animals."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm great thanks for asking! Save the children does just that, they have US and global projects to give children a healthy start in life, the opportunity to learn and protection from harm."
+        },
+        {
+          "role": "persuadee",
+          "text": "that is good to know. I always want to make sure that the charity I am giving too is legitimate and helpful."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's definitely legitimate, each year they publish their expenditure report and last year (2017), 86% of all expenditures went to program services, while another 9% was used for fundraising and only 5% was used for management and expenses which is a much lower amount than most charities such as Unicef"
+        },
+        {
+          "role": "persuadee",
+          "text": "very good. I am thinking about making a 0.30 cent donation to them to help the children."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That would be awesome, they actually have an option to directly utilize this task for donation so you can choose any amount from $0 all the way up to $2"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok. yeah i am going to give 0.30 cent donation of my pay towards save the children."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well that's awesome, I'm glad to hear that you will be making a donation. What other charities do you support?"
+        },
+        {
+          "role": "persuadee",
+          "text": "ASPCA for animals and wounded warrior project."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you have animals then? I have a dog and donate to the ASPCA as well"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, i have a small shih tzu at home. they are so cute. I give to ASPCA because I love animals."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do too, what makes you support the wounded warrior project"
+        },
+        {
+          "role": "persuadee",
+          "text": "it helps veterans. Most importantly people who fought to save our country."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great, I have many veterans in my family so "
+        },
+        {
+          "role": "persuadee",
+          "text": "thats good. I have 100% respect for veterans that have fought for our country. Animals and children are up there too on what I care the most about."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome, I donate mainly to the ASPCA and the Alzheimers association since my grandfather has Alzheimers as well"
+        },
+        {
+          "role": "persuadee",
+          "text": "hope all is well with your grandfather.  I believe donations are God's deeds too."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "As well as the disease will let him be, and I agree as well, I'm going to be matching your $0.30 cent donation to Save the Children as well to help support such a great cause!"
+        },
+        {
+          "role": "persuadee",
+          "text": "that sounds great. It is a great cause and believe it will help children in the future."
+        }
+      ]
+    }
+  ]
+}

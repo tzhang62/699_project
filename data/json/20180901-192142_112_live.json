@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-192142_112_live",
+  "persuadee": "user_1593",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 4.6,
+        "conscientious": 4.8,
+        "neurotic": 1,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 5.75,
+        "loyalty": 3.333333333,
+        "authority": 5.2,
+        "purity": 6,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 6,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 53,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ui! How are you? What are your thoughts on donation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I like to give to good causes"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Me too! What causes do you like to give to?"
+        },
+        {
+          "role": "persuadee",
+          "text": "a variety, but mainly disaster relief"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you consider donating part of your income from this task to save the children? They help to ensure kid's rights to health, education, and safety.  The war in Syria has really left a lot of little kids struggling"
+        },
+        {
+          "role": "persuadee",
+          "text": "maybe, who runs this charity?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's an international non governmental organization. They are a pretty solid organization that help support children in developing countries. "
+        },
+        {
+          "role": "persuadee",
+          "text": "How long have they been around?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It was established in the UK in 1919, they have a good long track record! "
+        },
+        {
+          "role": "persuadee",
+          "text": "sounds good, are you a contributor?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely! I give to this charity and environmental charities, but this is one of my favorites. One small donation really make a huge difference in a kids life! "
+        },
+        {
+          "role": "persuadee",
+          "text": "do have a donation amount in mind for me"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How about your salary from this task? 50 cents? That can provide a meal for a kid"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can do that"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is wonderful! You are a good egg. "
+        },
+        {
+          "role": "persuadee",
+          "text": "you do your part as well"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will! 50 cents isnt much to me, but it can feed  kiddo for a day"
+        },
+        {
+          "role": "persuadee",
+          "text": "agreed, I can spare 50 cents for this"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment (50 cents) "
+        },
+        {
+          "role": "persuadee",
+          "text": "50 cents is fine"
+        }
+      ]
+    }
+  ]
+}

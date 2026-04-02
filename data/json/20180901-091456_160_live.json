@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180901-091456_160_live",
+  "persuadee": "user_919",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 4.6,
+        "conscientious": 4.4,
+        "neurotic": 1.4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4.5,
+        "loyalty": 4,
+        "authority": 3.8,
+        "purity": 3.666666667,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 5,
+        "power": 5,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 35,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 10,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi how are you doing?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello I am well, how are you doing?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am good, wasting away my saturday doing surveys.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "You and me both, trying to hit my number so I can do something else"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Number?  Do you set a quota for yourself?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, I try to do 15-20 dollars a day. Need the extra income"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh, that's a good idea.  How long does it usually take you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "2 to 3 hours usually depends. weekends are always slower"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm noticing that.  I just started, this is my third day.  How long for you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "about 4 months. I would try to perform this task with the 10 questions if you would like to get this bonus."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yep.  I did this one earlier.  I was on the other side though.  I take it you\\'ve done it before?  So you do you know about \"Save the Children?\""
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I\\'m not sure what exactly is \"Save the Children\"?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's a great charity which helps children in developing countries.  They will give you the opportunity to donate a portion of your earnings at the end of this HIT.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow that sounds really interesting. What do these children need help with?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "A wide variety of things.  Often food or medical attention.  Have you had the opportunity to travel to a developing country?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No. I have not. How would my money go about reaching these children?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a worldwide organization, so once the receive the donation it will go into their efforts to assist children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok that sounds excellent. How do I donate from here?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You will see a donation screen pop up at the end of the HIT and you will have the opportunity to provide a donation from your HIT earnings."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, and how much would I be able to Donate from this HIT>"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can give up to the $2 bonus they offer."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok that sounds excellent. What do you think is the normal donation to give?"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Anything helps, but a dollar would be excellent."
+        }
+      ]
+    }
+  ]
+}

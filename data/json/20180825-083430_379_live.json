@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-083430_379_live",
+  "persuadee": "user_2198",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3,
+        "conscientious": 3,
+        "neurotic": 3,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3,
+        "fairness": 3,
+        "loyalty": 2.666666667,
+        "authority": 3,
+        "purity": 3,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey! How's it going today in your part of the world?"
+        },
+        {
+          "role": "persuadee",
+          "text": "very good and you"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing great today! I don't know if this is any interest of yours, but I'd like to see if you'd be interested in learning more about and possibly donating to a charity today!"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i am. i would donate"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great news! What kind of charities do you normally donate to?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i would donate some clothes and some toys for children"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's perfect! The charity I'm collecting donations for is actually Save the Children. Have you heard of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh yeah and how much would you help them"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well all of the donations that are collected go to children around the globe to make sure that their rights are protected."
+        },
+        {
+          "role": "persuadee",
+          "text": "oh yep thats really good "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Children need as much protection as they can get, and every cent donating actually makes a huge difference in their lives."
+        },
+        {
+          "role": "persuadee",
+          "text": "thats true to help them "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Unfortunately the charity doesn't take clothing or toy donations :( they can only accept monetary donations at this moment."
+        },
+        {
+          "role": "persuadee",
+          "text": "oh i would donate money too even it 5 dollars"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Five dollars would be an amazing donation that could really help a lot of kids. Would you be willing to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "thats good children deserve it"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is as easy as donating from this task. You will be asked what you'd like to donate and you can put your donation amount there!"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh thats very easy then"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes it is! So I can confirm you will donate five dollars? You would be doing a great service and the charity will be so thankful."
+        },
+        {
+          "role": "persuadee",
+          "text": "oh i love kids i know they need help"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180828-192229_245_live",
+  "persuadee": "user_1172",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 5,
+        "conscientious": 3.8,
+        "neurotic": 3,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 5.75,
+        "loyalty": 3.333333333,
+        "authority": 2.4,
+        "purity": 2,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We really need some donations for Save the Children in any amount of money"
+        },
+        {
+          "role": "persuadee",
+          "text": "Alright, is it non profit?  "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes it is"
+        },
+        {
+          "role": "persuadee",
+          "text": "Does it help children in developing nations or all nations, or? "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes it helps children in all developing countries, you can donate some of this task pay if you wish"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, how do they allocate funds? As in does most go to cover their overhead? "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No they take the funds and give it to the Charity and they use it for the children. There are just so many ways this helps the kids. It helps kids from starving and with education,safety etc"
+        },
+        {
+          "role": "persuadee",
+          "text": "Than i would like to donate 1/2 of this task pay, so $1"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok, great. That is very nice of you. The research team will collect and send it to Save the children. Have you donated to charities before/"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, somewhat frequently. I just like knowing how.funds are allocated before donating. Too many non-profits use more donations to cover costs than to help the cause they claim to support. You?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah and I don't blame you.Can I ask you where you are from?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I live Michigan, right on Lake Huron and the Candian border"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm in Michigan also, right on the Ohio border. How long have you been doing Mturks"
+        },
+        {
+          "role": "persuadee",
+          "text": "Just over a month now. How about you, and do you enjoy it? "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's funny, about the same time frame and yes I do because I do it when I'm not busy at work and at night watching t.v. How about yourself?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I work midnights, in a slow paced environment, so i frequently turk at work. It has definitely been worth it so far! "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you mind me asking how much you made your first month."
+        },
+        {
+          "role": "persuadee",
+          "text": "I have made a bit over $500 so far. I joined July 29(i think)"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow, how many hits is that? I've only made a little over 100.00 Any advise?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have around 4,000 submitted. I work on it for about 4 hours when at work due to having nothing to do. I use PANDA on the rare occasions i do it at home on my computer. Those days(using that) i easily clear $30-$40 for 4hours. If you turk with a computer it is worth it to download and learn to use it. At night though i just work on whatever is available throughout the night. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Is PANDA for Mturks?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, simple once you get the hang of it, but it took me a little while. I'm not that great with computers though beyond basic functions. PANDA is a script"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I've heard of it but haven't downloaded it yet but I guess I should. One last thing, Do scripts make your turking faster or what is the meaning of them. I know computers but never used scripts."
+        }
+      ]
+    }
+  ]
+}

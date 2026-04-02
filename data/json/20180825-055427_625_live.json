@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-055427_625_live",
+  "persuadee": "user_89",
+  "donation": 0.3,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4.2,
+        "conscientious": 3.6,
+        "neurotic": 1.2,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.2,
+        "fairness": 5.75,
+        "loyalty": 4,
+        "authority": 4.2,
+        "purity": 5.666666667,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 49,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 12,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi friend.  Have you ever heard of Save the Children?  They're a great charity I support.  I'm earning extra money on Amazon Turk to help support them."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I believe they sponsor children in need.  I do the same for World Vision.  I sponsor 3 children."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's amazing.  When you see all the crazy things happening in the world today, famine, genocide, etc. it seems so important to help.  We are so lucky to live in a country where almost everyone has at least the minimum needed for survival.  So many poor kids around the world don't have food, clothing, shelter. I'm so glad these amazing charities help those kids.   "
+        },
+        {
+          "role": "persuadee",
+          "text": "I appreciate the letters that I receive to see the impact that our donations make.  Although it is not much money for us its makes a huge difference to the children from what I have seen.  How long have you been donating?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "For years.  I started back in college, when an extra few dollars a month was a lot to give, and now that I've moved on in my career and life I'm thankful I'm able to give more. Plus, Save the Children is really high rated on Charity Watch.  You know some charities spend 75 percent of donations back into gathering more money and administration etc.  Save the Children is able to give away nearly everything they gather.  I just read they are going to be helping victims of the Hurricane in Hawaii.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is good.  I've heard good things about Save the Children.  I think my brother sponsors a kid with them.  I believe World Vision is rated highly as well.  I'm glad that I can help others in need since I've been blessed a bit to help others."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely. We are blessed to be a blessing, that's what I believe.  You know what, you've encouraged me.  I think I'm going to donate the money I earn today to Save the Children.  You want to join me?  It won't be much but every penny counts.  We can't do much with 30 cents, but in another country that could make a big impact.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure.  I would love to help.  I would love to make a donation today."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's amazing.  Should we give our whole 30 cents?  It's not like either of us can do much with that either."
+        },
+        {
+          "role": "persuadee",
+          "text": "Probably more.  Do you donate by the catalog or general donation?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I read that the people sponsoring this research study are collecting money, and at the end we have the option of just telling them to keep our payment and give it to Save the Children instead of paying out to us.  Hassle free.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, sounds good.  I'll donate the whole amount."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm so glad I got partnered with you.  With all the negativity in the news, I'm glad to see there are still great people out there."
+        },
+        {
+          "role": "persuadee",
+          "text": "Great.  I've been looking at the Save the Children website so I will likely buy off the catalog, like Emergency Food.  Thanks for sharing."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeap, I think I need to look at the website again and see the new ways to donate.  So we'll both donate the money we earn here, then we can donate extra off the website.  I'm going to blog about you later today.  It will encourage our friends.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Very good.  I glad we can help.  Every bit helps. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Nice to meet you fellow Turker. You've encouraged my heart today."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ditto to you. Have a great day. God bless!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Goodbye.  Have a wonderful day."
+        },
+        {
+          "role": "persuadee",
+          "text": "You.  Enjoy the rest of the day."
+        }
+      ]
+    }
+  ]
+}

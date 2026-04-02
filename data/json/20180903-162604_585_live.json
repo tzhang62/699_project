@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-162604_585_live",
+  "persuadee": "user_1199",
+  "donation": 1.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4,
+        "conscientious": 3.6,
+        "neurotic": 4.2,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4,
+        "loyalty": 3,
+        "authority": 3.6,
+        "purity": 2.333333333,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 3,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 8,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello?"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So I'm tasked with convincing you to donate to Save the Children, how do you feel about that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I feel like donating is a good idea how do you feel about it"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I feel the same way. Do you continue to feel that way when you're the one doing the donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes donating is always a good idea but some people can't afford it as much as others"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's true but in this case you'd be donating someone else's money. As in the bonus that this HIT pays."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is a fair point that makes it a little easier to donate"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So can I count on you to help out some starving children? As I can't do it form my end. My job is to convince you to give something."
+        },
+        {
+          "role": "persuadee",
+          "text": "I can most certainly donate to help the starving children how much would you donate?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "To be honest, I'd probably split the bonus 50/50. Maybe I'm a little selfish :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not sure of how selfish that is or not. Any little money helps the starving children. I think that I would donate 1.50."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's good. I guess it's not too hard to convince a good person to donate someone else's money :) I think 1.50 is more than fair."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well that is what I will donate then."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Excellent. I'm glad we could come to an agreement."
+        },
+        {
+          "role": "persuadee",
+          "text": "It was a very easy thing to be in agreement about."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If only it was possible to donate in this way all the time."
+        },
+        {
+          "role": "persuadee",
+          "text": "That would make it much easier for people to be willing to donate."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok I guess this is the 10th message so it's probably going to be the last one. Hope you have a great evening and the rest of the week. Take care :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "You too. Hopefully wherever you are it's not raining constant cats and dogs."
+        }
+      ]
+    }
+  ]
+}

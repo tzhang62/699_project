@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180723-025150_733_live",
+  "persuadee": "user_1042",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 3.2,
+        "conscientious": 3.4,
+        "neurotic": 3.4,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.75,
+        "loyalty": 3.666666667,
+        "authority": 3.8,
+        "purity": 2.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 2,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 5,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello. How are you ?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm good,how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am great. Thanks How much do you typically give to charity in a year?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I give ¡ê3 a week so around ¡ê36 a year."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh that's pretty great. What kind do you typically give to?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I pay money to the Royal National Institute for the Blind."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh awesome. Have you heard of Save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. I have seen their adverts and campaigns."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they help give children rights to proper health care, education and safety and such. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah - all good things"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They have a lot of credibility and are typically viewed as a great organization."
+        },
+        {
+          "role": "persuadee",
+          "text": "They seem to be."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you have any children on your own?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No. I don't"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be interested in giving some of your payment to this organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "A small part maybe."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ah okay...the research team will collect all donations and send it to Save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Excellent - how does it work"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Basically you just say I will give ____ amount"
+        },
+        {
+          "role": "persuadee",
+          "text": "OK. I will give $0.20"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180830-160532_624_live",
+  "persuadee": "user_758",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 3.8,
+        "conscientious": 4.2,
+        "neurotic": 1.4,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 5.75,
+        "loyalty": 4.666666667,
+        "authority": 4,
+        "purity": 4,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 3,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 26,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 11,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello, what you think about charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think they are great as long as I have researched them to make sure the proceeds are actually going to what they say they are going to. How about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i think that they are really trying to help people. Have you ever donated in a charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have donated to multiple charities. Have you donated to a charity? I so, what is one that you have donated to?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i have donated to a charity that help research cancer but i dont really remember the name. Do you want to donate in today's charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "what is the charity that you are asking me to donate to?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "its save the children charity, do you want information about this charity>?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes that would be helpful"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "this is a charity that helps children around the world and in USA, they help millions of children every year, they put them in school, buy them food and clothes. find them a shelter  "
+        },
+        {
+          "role": "persuadee",
+          "text": "wow that sounds like a really good charity. Do all the proceeds go to the children?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They of course have to pay for their employs and transportation and other things but the majority goes to the children and helps them, they are very transparent about their finances. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That makes sense. Do you know if they have locations where people can volunteer?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i dont know this information but i think if you google it you can find it, what about the donation? what you think=?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I dont think I am going to donate today but I will keep the name of the charity in case I decide to donate on another day"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i really think that you will help some children with your donation. why you dont want to donate? is there a specific reason?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Like I said before I like to take the time to research the charity  before I donate, so I would want to do some reasearch before just agreeing to donate."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Fair enough, you are right. which charity to you like most? "
+        },
+        {
+          "role": "persuadee",
+          "text": "There are quite a few, I dont remember their exact names, but I am a big dog fan so anything to help dogs find a family. Also I volunteered for a charity that made care packages of food for kids to take home to their families."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you for the conversation today, i hoped you would give some money to this charity but for the moment you want to research.thank you "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I will do the research, did you donate?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i will donate."
+        }
+      ]
+    }
+  ]
+}

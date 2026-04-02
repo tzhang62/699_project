@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180830-194201_156_live",
+  "persuadee": "user_786",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4,
+        "conscientious": 4.2,
+        "neurotic": 2.6,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4.25,
+        "loyalty": 2.333333333,
+        "authority": 4.4,
+        "purity": 5,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Atheist",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, may I ask if you already cooperate with a nonprofit organization"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Is that organization currently helping the children in need?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes. they are helping sick children."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, I know an organization that not only cares about sick children, but also for those who don't have anything to eat nor a place to live or study"
+        },
+        {
+          "role": "persuadee",
+          "text": "I believe there is an organization like that. Are they good?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, very, they help a lot of children around the world and work hand in hand with UNICEF"
+        },
+        {
+          "role": "persuadee",
+          "text": "that is good. For every $1 donation, how much will they spent on children? how much will they spend on administration?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Most of it, around 95 cents of every dollar is spent on children"
+        },
+        {
+          "role": "persuadee",
+          "text": "that is good."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So, would you like to cooperate with this organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "sure. I would like to"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can feel free to donate as much as you want, the research team will collect the donations and send it to Save The Children"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can donate $1"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That would be perfect, every dollar count when it comes to help those in need, specially the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes. that is true."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can also be a volunteer if you live near one of their offices"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am in Mclean, virginia"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think they have an office in Virginia, so, you can go there if you'd like to be a volunteer"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok. what is the website for this organization?"
+        }
+      ]
+    }
+  ]
+}

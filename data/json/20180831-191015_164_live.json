@@ -1,0 +1,219 @@
+{
+  "dialogue_id": "20180831-191015_164_live",
+  "persuadee": "user_575",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 3.6,
+        "conscientious": 3.4,
+        "neurotic": 3.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 4.75,
+        "loyalty": 4.666666667,
+        "authority": 4.8,
+        "purity": 4.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 2,
+        "universalism": 2,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 1,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing pretty well. How about yourself?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm doing well too"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome. Do you know a lot about donating to charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not too much, can you tell me more?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Definitely. There's a children's charity called Save the Children that promotes children's rights, provides relief, and helps support children in developing countries. Have you heard about them, or anything similar?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have heard of them, do the donations go directly to the children?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They go towards helping the organization ensure children's rights to health, education, and safety. "
+        },
+        {
+          "role": "persuadee",
+          "text": "For children in the United States?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Both children in the US and in developing countries!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh have they been around for awhile?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes! Actually, they've been around since the 1920's. They started by advocating for the rights of children."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's a very important cause"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's pretty incredible. Have you thought about donating? Even just the money you make doing this here can impact children all over the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't think i'd like to donate today."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You sure? You can donate any amount. Even just $.50! The donations I've made have really given my life meaning, knowing I've made an impact on others."
+        },
+        {
+          "role": "persuadee",
+          "text": "Money is kind of tight right now"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I totally understand. Money is something I think we can all relate to. I'm sorry to hear things are tight right now, too. That can be extremely stressful. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for your understanding"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of course! I like to think of doing something like this a good use of my time (especially since I'm tight on money too) and I like to use it toward donations occasionally so I still know I'm making a difference."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's nice of you"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What do you think of doing something like that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not making a donation at this time"
+        }
+      ]
+    }
+  ]
+}

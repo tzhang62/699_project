@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180723-073352_280_live",
+  "persuadee": "user_1438",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 3.4,
+        "conscientious": 4.4,
+        "neurotic": 3,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 5,
+        "authority": 5,
+        "purity": 6,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 3,
+        "benevolence": 2,
+        "universalism": 2,
+        "self_direction": 1,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 1,
+        "power": 2,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey there, are you one to donate to charities? Because I have a great one that you could take a look at."
+        },
+        {
+          "role": "persuadee",
+          "text": "i usually do donate to charities"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh really? I bet Save the Children could be right for you though. From the task you are doing, you can donate as much or as little as you like. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to know more about this charity"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is and how your donation is essential to help ensuring children's rights to health, education, safety, etc. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm surprised i've never heard about it! how do i know if it's legit and if money really go to help those kids"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's a very legitamate charity. There are millions of children that need help and just as many people that are willing to donate for the children."
+        },
+        {
+          "role": "persuadee",
+          "text": "i understand but i just don't feel comfortable donating yet. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much money do you spend on unnecessary stuff like a bag of snack or candy? Think about that and from what you spend on candy and snacks can be money that goes to a child in real need."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm currently receiving food stamps so i don't buy candy and unnecessary stuff. i'm super broke right now"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I can understand that. Even if you may have a few pennies that are left around can be collected and help the children. Would that be something you are willing to do?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, i guess i can. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is great! Anything, even a few cents, will definitely help in the long run. Even a few pennies tha tyou will earn from this task will help. That sounds wonderful, doesn't it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "it does. i really love helping people"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a wonderful feeling to help someone and I'm glad that you feel the same way. I bet others you know will do the same when they see you donating to a great cause."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, i agree"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is awesome. Well I hope you have a great day!"
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you! You too!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh, one little thing. How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not sure yet, maybe 5 cents"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "5 cents it is. Thanks!"
+        }
+      ]
+    }
+  ]
+}

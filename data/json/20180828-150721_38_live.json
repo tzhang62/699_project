@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-150721_38_live",
+  "persuadee": "user_707",
+  "donation": 0.75,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4.6,
+        "conscientious": 4.4,
+        "neurotic": 1.4,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5,
+        "loyalty": 3.666666667,
+        "authority": 4.6,
+        "purity": 3.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 3,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 43,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Atheist",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi there, what are your feelings on the donation?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I feel that the organization is wonderful. It's called Save the Children. Have you heard of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have, what a great cause."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yep! It's essential to ensure a children's right to health, education, and safety. How do you feel about those things?"
+        },
+        {
+          "role": "persuadee",
+          "text": "There is really nothing more important than those things to ensure our future is bright."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I completely agree with you! Would you be willing to donate any of your task payment to it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am considering it, what are your thoughts on donating?  Have you donated before?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Donating makes me feel like I've done good, when I can't do a lot. Especially when every bit truly counts."
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree, what do you think would be a fair donation from your task payment?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm willing to do all of my $2, just because although it's not much to me, it can mean the world of a difference to a child. What about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would probably do $.75.  Unfortunately I am trying to save some extra money to pay some medical bills, but I feel I could help a little."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand. I will keep mine the same."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is really nice of you.  I am sure everyone will appreciate the donation."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I sure hope so! I will donate $2, and you will donate $.75. We will be able to make a difference!"
+        },
+        {
+          "role": "persuadee",
+          "text": "No doubt.  Do you often give to charity?  I try as often as I can, it is so hard to help everyone in need."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I volunteer more!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I have done habitat for humanity before, it made me feel like I really made a difference."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree with you!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Anyway, I think we have an agreement, it has been a pleasure speaking with you."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180808-045404_162_live",
+  "persuadee": "user_2",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3,
+        "conscientious": 3,
+        "neurotic": 2.6,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.2,
+        "fairness": 3.5,
+        "loyalty": 3.333333333,
+        "authority": 4,
+        "purity": 4.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! Do you donate to charaties?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes and ive done this hit 12 times, lets be super quick!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "HAve you heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i sure have"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The children really are our future and it is important to give them all a chance to succeed"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok lets donate our money"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "im going to give 2 dollars"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow,that is very generous"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes im like jesus"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "the research team will collect all donations and send it to save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "that is very helpful of them"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Think of all the children they can help"
+        },
+        {
+          "role": "persuadee",
+          "text": "i think of kids constantly"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "One of them could be the one who cures cancer!"
+        },
+        {
+          "role": "persuadee",
+          "text": "or even invents a new type of spoon"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "interesting. Do you ever do volunteer work?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, i work with large chested  female volleyball players for free"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "interesting, well hopefully your 2 dollars helps save some children"
+        },
+        {
+          "role": "persuadee",
+          "text": "i hope so"
+        }
+      ]
+    }
+  ]
+}

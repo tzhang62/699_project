@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180719-182453_233_live",
+  "persuadee": "user_454",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 4.2,
+        "conscientious": 3.6,
+        "neurotic": 2.8,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 4.75,
+        "loyalty": 1.333333333,
+        "authority": 1,
+        "purity": 1,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 2,
+        "power": 1,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 24,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hey"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So, are you interested in charities that help save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Which children? What does the charity do exactly? "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Instead of the typical charities that help children in a far away land, we here use state of the art location technology to help children in need right in your own community so you can see your money at work personally"
+        },
+        {
+          "role": "persuadee",
+          "text": "What would my money do exactly"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It would go to the three most important things that a child need. Food, shelter, and education. The majority of your donation would go towards education as that is often the most difficult to provide for the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "How would I know that the money is actually being used to help children and not just pocketed by the people that run the c harity"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We are completely transparent with our records, when you donate you will be given an account so you can track where every bit of your money goes, from your account all the way to the community."
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, that sounds reasonable "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We appreciate your willingness to donate to this local cause, how much of a gratuity will you be offering today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll donate $10 "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Perfect, we will be sending over an email to setup your account info so you can track it and make any future donations if you desire. Thank you and have a nice day"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good luck with your charity"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Need a couple more chat turns"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah lol "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "And another :D"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have to make it more than 3 words "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This should be the last one, adios o7"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah hopefully "
+        }
+      ]
+    }
+  ]
+}

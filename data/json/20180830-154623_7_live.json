@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180830-154623_7_live",
+  "persuadee": "user_1388",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.6,
+        "conscientious": 4.6,
+        "neurotic": 2.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5.5,
+        "loyalty": 2.333333333,
+        "authority": 4.6,
+        "purity": 5,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 3,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi.  How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am fine, and yourself"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good, thank you for asking.  Have you ever heard of the Save the children organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I don't believe that I have"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If its ok, I'd like to tell you a little bit about it."
+        },
+        {
+          "role": "persuadee",
+          "text": "Awesome I would like to hear about it."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is an international non-governmental organization that promotes children's rights and provides relief and helps support children in developing countries.  I have four children myself and this organization is very important to me and important to the children over seas."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know the countries that it aids?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes actually it aids all over the world including the united states. This isn't just an over seas program.     Just in syria alone 1,000 children were reportedly killed or injured by violence in the first two months of 2018.  Wow!  Wouldn't that be so awesome if we could help all these children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes if the money donated really goes to the children then it would be perfect."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh. I totally get where you are coming from and agree with you 100 percent.  Have you personally ever sponsored a child?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have and my father sponsored one from 2 until she was 18"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow.  That is amazing and I thank you personally for doing that!    In 2017 this particular organization has helped over 155 million children in  120 countries.  237,000 right here in the united states!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow that is a lot of children"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes it is and I believe even more children can be helped if everyone did just a little.  What do you think about that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think that is awesome"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So, I am asking you if you'd like to donate to this charity?  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Is this monthly donations because I already donate to an organization"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely Not.  This is a one time very small donation.  50 cents from your earnings that you will be paid from this task!  How does that sound?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hmmm what about 20 cents."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That would be amazing and so appreciated!  You have such a good heart!"
+        }
+      ]
+    }
+  ]
+}

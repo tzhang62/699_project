@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180830-183859_317_live",
+  "persuadee": "user_648",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4,
+        "conscientious": 4.2,
+        "neurotic": 3.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5.25,
+        "loyalty": 5,
+        "authority": 4.8,
+        "purity": 4.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 2,
+        "achievement": 4,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 23,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The Save the Children charity desperately needs your help, would you consider donating to this cause?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm sorry I do not know anything about the charity"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They provide services to vulnerable children around the world.  Clean water, vaccines, etc... would you donate .15 cents? It is a small amount but added to other worker's donations it will go far in saving lives."
+        },
+        {
+          "role": "persuadee",
+          "text": "Is there any link or page I can visit to get more information on the charity? I am currently donating already to another charity and I am extremely picky on who I donate to."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, Save the Children.org  The researchers will deduct any amount you would like to donate from your pay and make the payment for you."
+        },
+        {
+          "role": "persuadee",
+          "text": "Alright, to whom does the money go to"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children.Your donation is really appreciated.  Recently for instance, millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence."
+        },
+        {
+          "role": "persuadee",
+          "text": "Does the charity only service children outside of the US?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No they also help children in the U.S. For instance they help children affected by natural disasters in the U.S."
+        },
+        {
+          "role": "persuadee",
+          "text": "Is the charity a non profit group?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes they are a non-profit"
+        },
+        {
+          "role": "persuadee",
+          "text": "What are your annual goals, needs, and results?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In fiscal year 2017, 86% of all expenditures went to program services, 5% went to management, and 9% went to fundraising.  The goal is the more money raised the more services can be provided to children going through different disasters and crisis."
+        },
+        {
+          "role": "persuadee",
+          "text": "Who are your main competitors and how do your results in recent years compare to theirs?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In 2017 Save the Children helped 155 million children.  I don't know the statistics for other organizations.  The nice thing about this organization is the high percentage of money that goes directly to helping children and not overhead management costs. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Alright I have made a decision on how much to donate. I think overall the donation would not go to waste even if it is such a small amount."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you very much it will make an impact."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate $2.00 to the charity."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's wonderful, Thanks again :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "Its no problem. I did my own research on the charity, and I believe that it is a solid charity."
+        }
+      ]
+    }
+  ]
+}

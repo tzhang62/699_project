@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-101814_540_live",
+  "persuadee": "user_2028",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 4.6,
+        "conscientious": 3.4,
+        "neurotic": 1.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5,
+        "loyalty": 3.333333333,
+        "authority": 4.6,
+        "purity": 4.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am good. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Doing great thanks.  Have you heard of a charity called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I have not. What do they do?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "I was hoping you would say that the help our children right here in American. We never seem to have any that think about our children."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is very true.  This organization is great. Making a donation is essential to help ensuring children's rights to health, education, safety, etc. "
+        },
+        {
+          "role": "persuadee",
+          "text": "It is great that they want o help children all over the world, but I am looking for something that helps our children."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "International is helping children all over the world.  This isn't just for one specific location."
+        },
+        {
+          "role": "persuadee",
+          "text": "But does it say it helps children in America also. Most times an international charity doesn't help right here in America."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Please feel free to check out their website.  It will help you gather a lot more information if you like.   URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "I just did a quick look and the first thing I see is that it is still on the ground in Texas after Hurricane Harvey. So that is great to see that means they do care about our children."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, its wonderful that such an organization cares about all the children all over the world. Taking care of children is one of my passions.  I have 4 extra that I care for in my home.  Would you be willing to make a donation today from the payment of this task today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't know. It seems like a great charity, but I do have to think about my own children and if I donate the money I'm making then it means I'm taking something away from them"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Even just a few cents today will go along way for those children.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "If it is coming from my payment today it is something that I don't have yet...so maybe I can do 0.20."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That would be a huge help.  Thank you so much for your contribution. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Your very welcome....I\"m glad I could help even if it is so little"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The world needs a better place for our children.  We don't realize how so little goes a long way when a child goes without."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, we do need to make this place better for our children they are our future"
+        }
+      ]
+    }
+  ]
+}

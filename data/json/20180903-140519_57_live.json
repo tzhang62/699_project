@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-140519_57_live",
+  "persuadee": "user_903",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 2.8,
+        "conscientious": 4.6,
+        "neurotic": 3,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 2.6,
+        "fairness": 3.25,
+        "loyalty": 3.333333333,
+        "authority": 3.6,
+        "purity": 3,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 5,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, How Are You"
+        },
+        {
+          "role": "persuadee",
+          "text": "good how are you"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Pretty good, its a nice day today. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Right on, where are you located?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Im In Georgia,and you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am in Tennessee"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh, ok...So I was wondering if you, Do You Donate to Any Charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not actively, no"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ok,Thats ok, how would you like to Start Today, by Donating to Save The Childrens  Fund?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think i'd rather keep my payment for this task"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh, i understand completely.......I tend To donate, a few dollars here and there, The children can really use it."
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand, i could use it as well though and, not havig children myself, i don't feel particularly resposible for them.. No one's helping me out either"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yeah, i here you, i have one of my own, and i would feel,completely hopeless, if i didnt get help, ever now and then. Whe i was young, i didnt really have a lot,but as an adult, i can understand,that, sometimes help is needed..I kind of feel responsible for all kids."
+        },
+        {
+          "role": "persuadee",
+          "text": "everyone needs a little help now and then, unforseen circumstances and such, life throws you a curve ball every now and again.. I'm not interested in donating though"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are You Sure a couple cents wont hurt, but i understand if you cant, you might need it more, than the children, but i would donate for you if i could,and i would say its from you, thats if i could, God You Will bless you anyway."
+        },
+        {
+          "role": "persuadee",
+          "text": "I feel like now, it's a matter of standing my ground. I've already stated that i'm not interested.. If i allow myself to be worn down and say yes to you then I have to say yes to all the others and that'll add up real quick.. Sorry, I do not want to donate at this time."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ok, sweetie, its ok..its ok"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sorry, maybe next time, how do we end this task?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i think, this is the last of the convo, lol. Be Blessed."
+        },
+        {
+          "role": "persuadee",
+          "text": "You too, have a good day"
+        }
+      ]
+    }
+  ]
+}

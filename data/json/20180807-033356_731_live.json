@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180807-033356_731_live",
+  "persuadee": "user_541",
+  "donation": 10.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 3.2,
+        "conscientious": 3,
+        "neurotic": 4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 5,
+        "loyalty": 5,
+        "authority": 5.6,
+        "purity": 6,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 2,
+        "benevolence": 1,
+        "universalism": 2,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 1,
+        "power": 2,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 35,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 1,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "would you be willing to donate to the save the children. your donation will really help"
+        },
+        {
+          "role": "persuadee",
+          "text": "helo"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "can you help the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i will be doniated"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you...how much would you like to donate? every little bit helps"
+        },
+        {
+          "role": "persuadee",
+          "text": "i willl be doniated in $15"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you. we appriciate the $15 donation"
+        },
+        {
+          "role": "persuadee",
+          "text": "u will  be intersted ."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i will"
+        },
+        {
+          "role": "persuadee",
+          "text": "thank u for this interst"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you for your interest as wll"
+        },
+        {
+          "role": "persuadee",
+          "text": "k im also to be donitaed  to happy"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "awesome we look foward to it"
+        },
+        {
+          "role": "persuadee",
+          "text": "which charity u will be prefered"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "save the children charity"
+        },
+        {
+          "role": "persuadee",
+          "text": "i will preferd for senju"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is perfectly ok"
+        },
+        {
+          "role": "persuadee",
+          "text": "k how many $ u will pay the charity"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i will donate $400"
+        },
+        {
+          "role": "persuadee",
+          "text": "k u charity name please"
+        }
+      ]
+    }
+  ]
+}

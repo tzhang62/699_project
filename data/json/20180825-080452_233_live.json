@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-080452_233_live",
+  "persuadee": "user_965",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4,
+        "conscientious": 4.8,
+        "neurotic": 3.2,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5.75,
+        "loyalty": 1.333333333,
+        "authority": 2,
+        "purity": 2.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 5,
+        "achievement": 6,
+        "power": 6,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what you think about charity? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I think that it is good for people to donate to charity, especially one that will help children."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes, do you think the money goes to the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it depends on the charity. I think there is sometimes charities that are not as transparent about where the donations go. "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "so some charities steal and some do the gods work?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't know that I would consider it stealing. I think that some charities use funds for things other than direct support. I think it is the donaters responsibility to research ahead of their donation"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "if they get couch what would be the sentence? "
+        },
+        {
+          "role": "persuadee",
+          "text": "If they got caught stealing from a charity? or if they just don't use the funds correctly. I think it would be two different things"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "the firs question, If they got caught stealing from a charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "If they got caught stealing from a charity they should go to jail. For how long depends on how much money they stole though"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "and if they dont manage the funds correctly ?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't think there should be a legal punishment for that. That would result in them losing their position"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you think that the money managing and where the money go must be transparent?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. If much of the donation goes to overhead costs, then people who are donating should be aware of that"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "did happen something recently about a charity fraud? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Not that I am aware of. I have not heard anything about that"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what was the most amount collected in a charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "The most amount ever? A lot - Paypal raised like 48 million online for charity a few years ago. But any long running charities that are successful probably far exceed that "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "last question, what is your impressions about save the children charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think they are a good organization that does important work "
+        }
+      ]
+    }
+  ]
+}

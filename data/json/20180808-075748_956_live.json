@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180808-075748_956_live",
+  "persuadee": "user_917",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 1,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5,
+        "loyalty": 2,
+        "authority": 2.6,
+        "purity": 2.333333333,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 5,
+        "power": 2,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! "
+        },
+        {
+          "role": "persuadee",
+          "text": "HI there!  Are you having a good day?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Doing well! I hope your day is the same! So I gave been assigned the role here to get you to make a donation to the Save The Children Foundation. "
+        },
+        {
+          "role": "persuadee",
+          "text": "OK, i have donated to them before!!"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh really! That's great. I am checking out their website and they look like a great organization. Much of the funds donated go to help children dealing in the war torn violence of Syria.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds fantastic!  How do I make the donation?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to donate 20 cents"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! That's awesome. I am going to donate as well. We get $2.00 for this HIT so let's donate $1 each and make serious impact for children! "
+        },
+        {
+          "role": "persuadee",
+          "text": "I actually really need the money that I am making from this hit, so I would only like to donate 20 cents"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How about $.50? With mine and yours together we'll donate a $1! "
+        },
+        {
+          "role": "persuadee",
+          "text": "THat sounds good, deal"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! Thanks for helping me help children. This has been a great HIT! "
+        },
+        {
+          "role": "persuadee",
+          "text": "THis has been a great hit."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team will get collecting the money. So, I guess they'll view the chat. "
+        },
+        {
+          "role": "persuadee",
+          "text": "ok, i also read we have to communicate atleast 10 times for the chat to end"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh nice! "
+        },
+        {
+          "role": "persuadee",
+          "text": "I think we have a few turns to go"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think this is my last. (Or at least I hope) Thanks again for donating. Have a great day! "
+        },
+        {
+          "role": "persuadee",
+          "text": "Have a great day!"
+        }
+      ]
+    }
+  ]
+}

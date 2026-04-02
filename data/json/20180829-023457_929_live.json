@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180829-023457_929_live",
+  "persuadee": "user_1360",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 3.2,
+        "conscientious": 3.4,
+        "neurotic": 4,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 5.25,
+        "loyalty": 5.666666667,
+        "authority": 5.6,
+        "purity": 5.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 6,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 6,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hai, I am fine and you"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Am great, happy in speaking with you"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh..thank you.. I am proud of myself. I am also like to chat with you."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard about charity for children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok.. I make it more than 3 words"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you have any idea of donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Never, Ever surprise Your Prospect. I have some idea about donating."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how much will you donate from this hit? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I donate 100 dollars for this hit"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thats Great, but here you an donate upto 2$ in this hit, kindly select the range between 0$ to 2$"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh..sorry....OK I will donate 1$."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thats great, let me donate the same"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok...I am very glad to speak with you"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thats great speaking with you"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh...thank you. anything else..."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank You, Nothing else"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok.. can I leave from this chat? "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes, Bye Take Care"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok...Bye..You Take care."
+        }
+      ]
+    }
+  ]
+}

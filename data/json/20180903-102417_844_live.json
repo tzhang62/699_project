@@ -1,0 +1,219 @@
+{
+  "dialogue_id": "20180903-102417_844_live",
+  "persuadee": "user_2149",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 3.8,
+        "conscientious": 4.2,
+        "neurotic": 2,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.4,
+        "fairness": 5.25,
+        "loyalty": 2,
+        "authority": 3.2,
+        "purity": 2.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 2,
+        "power": 3,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 51,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How was your day?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good!  How about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how important is charity to you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, I believe that we have an obligation to help the less fortunate."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great, I have a question. How important is charity to you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "As I said before, Well, I believe that we have an obligation to help the less fortunate."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree completely. Charity is important whether it be toward types of cancer or rights for certain groups of people"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure, the problem is knowing whom to help.  Resources are always finite."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "\"Save the Children\" are a charity that promotes children\\'s rights and helps support children in developing countries. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I've neer heard of them."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you? Everyone knows about them! Donations help them keep going!"
+        },
+        {
+          "role": "persuadee",
+          "text": "How much have you personally donated to them?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "1000 bucks. I do everything to support charities and you should too! Whether it be $10,$50, or even $100!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good for you!  How do you evaluate if a chairity is worthy of your money or time?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Research them. Learn about the starving children that they help and continue to help. \"Save the Children.\""
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure.  How much of the money that they get goes to the children, and how much goes to administration, as a percentage?  If you have given them 1000 bucks, you probably checked them out first."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "90% goes to the children, while the leftover is for the administration"
+        },
+        {
+          "role": "persuadee",
+          "text": "I see.  "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I really recommend this charity for you. Children all around the world need help and you as one can help the cause."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am so glad that you feel your money was well spent."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are youwilling to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "If I research them, and they are doing good things, then yes I would be willing to donate."
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "just 77 cents a day can shelter a refugee family"
+        },
+        {
+          "role": "persuadee",
+          "text": "Certainly. Are you in the UK?"
+        }
+      ]
+    }
+  ]
+}

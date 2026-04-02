@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180903-081910_674_live",
+  "persuadee": "user_91",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 5,
+        "conscientious": 4.4,
+        "neurotic": 2.2,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 3.25,
+        "loyalty": 4,
+        "authority": 5.6,
+        "purity": 6,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 5,
+        "universalism": 2,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 9,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, Have you ever heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi there. Yes I know a little about it."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great! How much do you know about it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Most just that they do things for kids. Not sure what exactly."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's right. Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they like feed kids or do stuff with education? What areas?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They sure do! And all donations are essential to help ensuring children's rights to health, education, safety, etc"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds like they do some good things.  Kids are important."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exactly! And they do. The good thing is no matter how much is donated the amount is very tangible and can feed a family for a week or more!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I always wonder about charities though and how much really goes to the people they are claiming to help. I always want to make sure a good percentage of my money is going to help and not to bureaucracy."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is completely understood too. And the researchers have made it very clear that all proceeds obtained are sent directly to the charity and to the childrens' needs."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well that makes me feel better. You want to make sure your money is doing the most good."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exactly, and not to just someones pocket. So when was the last time that you have donated to a charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "A couple months ago I donated and did a fundraiser for CF."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is awesome and you got to give as little as you wanted?"
+        },
+        {
+          "role": "persuadee",
+          "text": "You have to raise a certain amount to compete in the 5k."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ohh ok so it has its draw backs if you dont reach your goal. Well, with Save the children you can donate any amount and you will have instant relief of the good that it does! Sounds freat huh?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah that does sounds like an easy way to help."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exactly. Would you like to make a donation today? It can be as little as $0 and as much as $2."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I will make a donation, however it might be small."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great! i will match your amount too."
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds good. Nice talking to you."
+        }
+      ]
+    }
+  ]
+}

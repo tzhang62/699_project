@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180829-013801_68_live",
+  "persuadee": "user_1062",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.2,
+        "agreeable": 4.2,
+        "conscientious": 3,
+        "neurotic": 3.8,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 5.5,
+        "loyalty": 2.333333333,
+        "authority": 1.8,
+        "purity": 2,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 2,
+        "power": 2,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 41,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello."
+        },
+        {
+          "role": "persuadee",
+          "text": "Good morning, how are you/"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Pretty good, how about yourself?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not to bad"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So, have you ever donated to a charity for children before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've dropped a few coins in the jar at the grocers, but nothing more than that"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well even that is very helpful. All those coins really add up!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I imagine it does, how about you"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I sponsor a little boy in India. It's about $40 a month. I would sponsor so many more, but it's really all I can afford."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's quite the humanitarian effort, good on you"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks! It's really gratifying. They send me pictures and videos of him and his family, and let me know exactly where my money is going. I was hoping you would be interested in supporting another great organization, Save the Children. They are also really trustworthy. Your donation to them helps ensure children's right to health, education, safety, etc."
+        },
+        {
+          "role": "persuadee",
+          "text": "My willingness to donate to charities is always reliant on my current financial situation, currently my finances are fairly unstable and I need every penny that I can scrounge up. Perhaps in the future when I have more disposable income I would be willing to undertake such a proposal, but sadly right now I cannot."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know exactly how you feel. I've been sick with cancer for about 12 years now. We pretty much live paycheck to paycheck. But I felt so useless sometimes, I decided I would make it work. So I do these little side jobs in order to pay for sponsoring my Indian boy."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, paycheck to paycheck, the story of my life, and imagine doing this in order to eat, But that's not what we are here to discuss, we need to come to some sort of resolution about this donation. How do we go about that?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, just so you know, they are not looking for a large donation. You can donate any amount, up to your total payment, which will be $2 after bonus. Even just 5 cents would be acceptable. Would that be okay with you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure 5 cents is fine"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's awesome. The research team collects all donations and sends them directly to Save the Children. And like I said before, many small donations adds up to a lot. Thank you so much!"
+        },
+        {
+          "role": "persuadee",
+          "text": "No problem. If I could ask, before we end this, are you a random person or someone who works for the researcher"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The rules of the survey keep me from answering. But thank you again. And I sincerely hope your financial situation improves big time for you!"
+        },
+        {
+          "role": "persuadee",
+          "text": "It was nice talking to you either way, you seem like a cool person. Have a great day."
+        }
+      ]
+    }
+  ]
+}

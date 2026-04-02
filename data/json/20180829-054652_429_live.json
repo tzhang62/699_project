@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180829-054652_429_live",
+  "persuadee": "user_1514",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 1,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 5,
+        "authority": 6,
+        "purity": 6,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am great and yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i am doing wonderful!"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is great! Whats your name and where are you from?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sam, and I live in Kentucky. you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "DeMonte, from Detroit. I have family in KY. My father was from Hazard. I also have family in Lexington and friends in Louisville! Nice to meet you Sam"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome! Well, DeMonte, have you ever donated to charities before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have. Share a smile is very big at my job. I donate almost twice a week. I also feed the less fortunate. Are you with amazon turk?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am, have you heard of Save the Children foundation."
+        },
+        {
+          "role": "persuadee",
+          "text": "I have. I havent done much research on them though. Do you often donate?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I usually donate to places like St Jude. Save the children promotes children's rights, provides relief, and helps support children in developing countries. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thats a great cause. I wonder why they are not as big here in Detroit. I will look them up and try to get my job to add them to our support list."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is great, and here soon you will have the opportunity to donate to this cause. IF you wanted, you can donate any of your base pay, between $0-$2, to this foundation and help the children in these countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "I read that on the side here. I am checking them out. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! The research team will take care of everything for you! All you will have to do is choose an amount to donate, and if you choose not to, no biggie!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Nice. Seems to be a seamless process. I would definitely donate. Any time i can help children i will."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree! It is definitely a wonderful thing to do and makes me feel better!"
+        },
+        {
+          "role": "persuadee",
+          "text": "For sure! Well Sam, as we are closing the discussion I hope that you have a great day!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You as well! Spread a smile today!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You too! See ya!"
+        }
+      ]
+    }
+  ]
+}

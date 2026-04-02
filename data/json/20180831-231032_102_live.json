@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-231032_102_live",
+  "persuadee": "user_1297",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4.4,
+        "conscientious": 3,
+        "neurotic": 3,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 5.666666667,
+        "authority": 6,
+        "purity": 5.333333333,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi Michel, How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "im doing well how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Doing good. Would you like to contribute for \"Save the Childern\"?"
+        },
+        {
+          "role": "persuadee",
+          "text": "what is that?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Please refer the site -  URL  Around 150 Million Children are being helped around the world through our organization.  It would be great if you are also a part of contributing to children to make their life happier"
+        },
+        {
+          "role": "persuadee",
+          "text": "How do I know this is legitimate?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Please refer the link -  URL s/about-us/awards-and-rankings and you will find its a legitimate organisation"
+        },
+        {
+          "role": "persuadee",
+          "text": "Can you tell me more of your personal experience with the organization?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am sponsoring two children from India for their education and I am in contact with them through phone and I used to visit them often and take care of them"
+        },
+        {
+          "role": "persuadee",
+          "text": "interesting. so where do i sign up to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you for your consideration.  Please refer the link - https://support. URL ite/SPageNavigator/login.html?nexturl=https%3A%2F%2Fsupport. URL 2Fsite%2FSPageNavigator%2Fsupporter_center.html to sign up"
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you for the info"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hopefully you will help the children by making donations?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes  i will"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great of you.  Looking forward to pass the information to your near and dear ones and ask them to help the Children to eradicate Children's sufferings around the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you for all your help!"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Please let us know when do you have the plan to make contribution? It would be great if you can contribute right now ( Since good things should not be postponed :) )"
+        },
+        {
+          "role": "persuadee",
+          "text": "i do plan to contribute right now"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much"
+        },
+        {
+          "role": "persuadee",
+          "text": "you are welcome"
+        }
+      ]
+    }
+  ]
+}

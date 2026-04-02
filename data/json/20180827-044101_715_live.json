@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-044101_715_live",
+  "persuadee": "user_680",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 3.4,
+        "conscientious": 3,
+        "neurotic": 3.4,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.75,
+        "loyalty": 4.666666667,
+        "authority": 4.8,
+        "purity": 4,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 3,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 3,
+        "power": 3,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 35,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 10,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello..."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, welcome."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you...Are you interested in children's charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, Are you a member in children's charity? "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes,what about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I like to get details about your charity."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure,i will give details about the charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "how many children are in your charity ?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There are nearly about 3000 children's."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's sounds great.are you collecting donation from people?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes ,are you interested in donating?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, But how you get the amount from me?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You just transfer from your bank account."
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, fine then Do you gave any donation to your charity?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes,i donate some of the funds."
+        },
+        {
+          "role": "persuadee",
+          "text": "what are the services provided in your charity?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We provide free education to most of the children."
+        },
+        {
+          "role": "persuadee",
+          "text": "rather than education what about others?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Apart from that we provide uniforms and stationary items."
+        },
+        {
+          "role": "persuadee",
+          "text": "Your are doing a great job."
+        }
+      ]
+    }
+  ]
+}

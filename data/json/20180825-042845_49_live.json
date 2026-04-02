@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-042845_49_live",
+  "persuadee": "user_132",
+  "donation": 0.3,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 3.2,
+        "conscientious": 4,
+        "neurotic": 2.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 5,
+        "loyalty": 2.333333333,
+        "authority": 2.6,
+        "purity": 1.333333333,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 2,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 57,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, are you interested in protection of rights of children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, definitely. What do you have in mind?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There is organisation called Save the Children and donations are essential to ensure children's rights to health,education and safety."
+        },
+        {
+          "role": "persuadee",
+          "text": "Is this the same group where people used to \"sponsor\" a child?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Here is their website, URL  They help children all around the world.For instance, millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence."
+        },
+        {
+          "role": "persuadee",
+          "text": "I can't imagine how terrible it must be for a child to grow up inside a war zone. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "As you mentioned,this organisation has different programs,and one of them is to \"sponsor\" child.You choose the location."
+        },
+        {
+          "role": "persuadee",
+          "text": "Are you connected with the NGO yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No,but i want to donate some amount from this survey.Research team will send money to this organisation."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds great. Does it come from our reward/bonuses?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes,the amount you want to donate is deducted from your reward."
+        },
+        {
+          "role": "persuadee",
+          "text": "What do you have in mind?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know that my small donation is not enough,so i am asking you to also donate some small percentage from reward."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am willing to match your donation."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Cool,the reward for this task is 0.30$ so i am  thinking about donating like 0.15$"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's fine with me.  I could even go for the whole $.30 if you want. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, if you go for full 0.30 i will have no moral right to donate less."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is kind of you. My husband and I have a small NGO in Mindanao, Philippines, and it is amazing what a little bit of money can do to make things better."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Agree,small amount of money for US can mean a lot for people in third world countries.So agreed?We donate full reward each??"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, let's donate $0.30 each. That's a whole lot of rice and flour.  Or a whole lot of bandages."
+        }
+      ]
+    }
+  ]
+}

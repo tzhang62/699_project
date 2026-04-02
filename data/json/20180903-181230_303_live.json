@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-181230_303_live",
+  "persuadee": "user_1776",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 3.8,
+        "conscientious": 4,
+        "neurotic": 4,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 5,
+        "loyalty": 3.666666667,
+        "authority": 2.8,
+        "purity": 1.333333333,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 1,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 25,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Atheist",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good evening! How are you doing?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am doing well! how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! I am working on an awesome project and I am in need of some help!"
+        },
+        {
+          "role": "persuadee",
+          "text": "What is the project?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "How do they go about making that happen?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We're in need of donations in any amount."
+        },
+        {
+          "role": "persuadee",
+          "text": "How are donations used?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. Your donation can address such problems. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh my goodness, thats terrible.  How are the donations used to help solve the problems?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children provide heath care for about 120 countries in emergency situations such as violence and war. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they get any help from anywhere besides donations?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can also donate your services if you're interested in volunteering"
+        },
+        {
+          "role": "persuadee",
+          "text": "Are they partnered with anyone?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are partnered with several organizations. check out their website.  URL Your donation will indeed help a lot of children and their families. I would really like for you to say yes to donating part of what you will be earning today. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, I'd like to donate 50 cents"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much for your generous donation of 50 cents"
+        },
+        {
+          "role": "persuadee",
+          "text": "You're welcome. Have a great night!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will and you as well!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I sure will!"
+        }
+      ]
+    }
+  ]
+}

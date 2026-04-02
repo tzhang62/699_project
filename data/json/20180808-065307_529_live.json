@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180808-065307_529_live",
+  "persuadee": "user_922",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.4,
+        "agreeable": 2.2,
+        "conscientious": 4,
+        "neurotic": 2.8,
+        "open": 2.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 2.75,
+        "loyalty": 1.333333333,
+        "authority": 3.6,
+        "purity": 2,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 5,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 1,
+        "stimulation": 6,
+        "hedonism": 1,
+        "achievement": 4,
+        "power": 4,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 40,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 12,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello therehow are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am good. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm pretty good, just trying to get ready for work soon."
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand that.  So tell me about this charity."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard of Save the Children?  They do work around health, education, etc."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm not sure that I have."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They work mostly in developing countries.  I would appreciate it if some of the funds could be donated.  The researchers will pass that donation on to the charity at the end."
+        },
+        {
+          "role": "persuadee",
+          "text": "What kind of work do they do?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They do emergency hunger relief, are engaged with Syrian children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, that sounds good.  How do I know it is a legitimate charity?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you can check their website  URL   They are highly rated by Charity Watch."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's good to know.  How long have they been around?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Almost 100 years!"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's pretty impressive."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you think you would be willing to donate a portion of your earnings?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I just can't see doing that."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Why do you think that?  There are children dying in Syria who can benefit from the donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand that.  But, I choose my own charities independently."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ok, I understand that.  i hope you have a good day "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, you too!"
+        }
+      ]
+    }
+  ]
+}

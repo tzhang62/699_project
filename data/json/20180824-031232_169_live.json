@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180824-031232_169_live",
+  "persuadee": "user_219",
+  "donation": 0.02,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 2.8,
+        "conscientious": 3.4,
+        "neurotic": 3.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.2,
+        "fairness": 3.5,
+        "loyalty": 3.333333333,
+        "authority": 3.6,
+        "purity": 4.333333333,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 3,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 12,
+      "religion": "Atheist",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi. I am wondering if you have heard of the Save the Children campaign which is an awesome charity that is always looking for new donors to help them out. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I have..."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I just found out that this charity is actually still on the ground in Texas helping kids that were devastated by hurricane Harvey. I think that is pretty cool, don't you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "that's very cool! "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, I think so! They are also active right now helping parents out with hurricane Lane. which I thought was pretty eye-opening. The more I read about them, the more I am thinking that they are a very worthy charity organization. It looks like they do fantastic work right here at home as well as globally."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's pretty awesome. I think everyone kind of forgot that those affected still need help"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah. You know once the news media goes away I think people have a tendency to forget about how severe the impact was, but it took years and years after Katrina, remember that. Kind of sad how bad it got down there, but also amazing how everyone came together to help out."
+        },
+        {
+          "role": "persuadee",
+          "text": "Exactly. I agree. if there isn't coverage then people tend put it out of their minds. but this group sounds great! Glad they are helping out"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely, and actually you have an opportunity to donate some of your HIT to this charity to help these kids out, and you can donate any amount  up to the total amount of your HIT to help these kids out, interested?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am thinking about it. I dont see why I wouldn't"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think it would be really touching if you did and a great little one of those 'be kind to others' moments kinda like sneaking a quarter into someones parking meter just because, and every cent goes to those kids. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh for sure. Is there like, an average donation or something?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "However much you want to donate up to the .30 but of course the more you give, the better off the kids will be and the better off these entire families will be. Imagine how much can be raised if everyone donated a single HIT to these kids."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh i see. That makes sense. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome! I am so excited that you agree! "
+        },
+        {
+          "role": "persuadee",
+          "text": "I will give .20"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is fantastic! The researchers will collect all of these donations and send them to Save the Children and what a great way to start the day. Thank you on behalf of these kids."
+        },
+        {
+          "role": "persuadee",
+          "text": "Awesome. I am glad to help! Have they raised a lot so far?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't have statistics for how much these researchers have raised so far, but since this is a charity for children, I am sure they will pull together a good bit of money to send to them, and your donation will be a part of that effort."
+        },
+        {
+          "role": "persuadee",
+          "text": "Great! Thanks so much. Glad to help"
+        }
+      ]
+    }
+  ]
+}

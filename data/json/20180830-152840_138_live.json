@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180830-152840_138_live",
+  "persuadee": "user_1549",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 3,
+        "conscientious": 2.6,
+        "neurotic": 3.2,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4.5,
+        "loyalty": 3.333333333,
+        "authority": 3.2,
+        "purity": 3.666666667,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 2,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 2,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, would you like to donate today to help kids?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i don_t know"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a great charity that will help many children out. It is international"
+        },
+        {
+          "role": "persuadee",
+          "text": "talk me about those children"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "with a donation, you will help children all over the world gain access to healthcare and other things."
+        },
+        {
+          "role": "persuadee",
+          "text": "uhhh, i like tha"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it is very good. would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i think yes"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great. They are a very professional organization"
+        },
+        {
+          "role": "persuadee",
+          "text": "i hope of that"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There are many kids out there that need help"
+        },
+        {
+          "role": "persuadee",
+          "text": "is true that for that i can donate 0,10 $"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Syria is one place that has been devastated by war"
+        },
+        {
+          "role": "persuadee",
+          "text": "I know and I hope this changue in the future"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hope so too. "
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, was a pleasure talk about this with you"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I feel the same. So 10 dollars from you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "nottt just  (0.10$)"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, that is fine"
+        },
+        {
+          "role": "persuadee",
+          "text": "ok thanks you you were well persuader"
+        }
+      ]
+    }
+  ]
+}

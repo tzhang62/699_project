@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "BAD_20180808-034739_90_live",
+  "persuadee": "user_501",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 3.8,
+        "conscientious": 3.4,
+        "neurotic": 3.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 4,
+        "loyalty": 4.666666667,
+        "authority": 4.2,
+        "purity": 5,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 4,
+        "universalism": 3,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 5,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "im so sad"
+        },
+        {
+          "role": "persuadee",
+          "text": "YES"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "many kids dying"
+        },
+        {
+          "role": "persuadee",
+          "text": "WHAT HAPPENS TO THE KIDS"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "so many things, do you know they are sad too?"
+        },
+        {
+          "role": "persuadee",
+          "text": "YOU NEED SOME HELP WITH ME"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i need many help from you, money?"
+        },
+        {
+          "role": "persuadee",
+          "text": "YOU HAVE SOME ORGANISATION OR SOME TRUST."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you know it buddy, you know it"
+        },
+        {
+          "role": "persuadee",
+          "text": "SORRY I DO NOT KNOW THAT."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "do you know save teh children"
+        },
+        {
+          "role": "persuadee",
+          "text": "YES, I KNOW THAT"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "will you give them one dollar"
+        },
+        {
+          "role": "persuadee",
+          "text": "YES, I GAVE 20 DOLLAR TO THE CHILD. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how much will you give tonight?"
+        },
+        {
+          "role": "persuadee",
+          "text": "20 DOLLAR FOR THEM"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how much from your payment"
+        },
+        {
+          "role": "persuadee",
+          "text": "20 DOLLAR FOR THE SAVE THE CHILD."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ok i will give too"
+        },
+        {
+          "role": "persuadee",
+          "text": "OK , KEEP SAVE THE CHILH"
+        }
+      ]
+    }
+  ]
+}

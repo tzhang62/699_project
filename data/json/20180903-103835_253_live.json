@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-103835_253_live",
+  "persuadee": "user_729",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 4.8,
+        "conscientious": 4.4,
+        "neurotic": 2.8,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 6,
+        "loyalty": 4,
+        "authority": 6,
+        "purity": 5.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello there, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you know about Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I know that it is a charity.  I think I have seen some commercials for it in my lifetime."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Were you aware that Save the Children assists both children in the U.S. as well as foreign countries?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No.  I figured they just tried to help children in under developed countries.  That's great that they help people in the U.S. as well!  I think it's important to help children from our country and also others.  "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, not only do we help out with literacy and school related causes, but also with feeding, shelter, and disaster relief for children all over the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's wonderful!  Are you a top rated charity?  How much goes to administrative costs?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We are a top rated charity, and have been around for nearly 100 years! Nearly 90% of our funds go straight to children, with the remainder going to fundraising costs and only 5% for admin costs."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow!  That's really great!  I've seen companies go to 70% and I can't help but judge them for it.  I think this is a fair percentage to have."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We try our best to keep the children first, and have done so in aiding millions of children over the years."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think that's great!  What country is in the most need right now?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Both Africa and USA currently have the highest number of children in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's sad that a country as powerful as the USA still has problems with children in need."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is very sad, but with the help of so many millions of caring people we are able to enrich the lives of so many."
+        },
+        {
+          "role": "persuadee",
+          "text": "What is the money used for mostly?  Food?  Toys?  Clothes?  I think this is all very interesting stuff.  I've never had the chance to talk to a charity before."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Monies go to sustain the lives of children in environments in which basic necessities are lacking. For example,Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That's terrible.  I hope this kind of environment changes for them.  Children deserve to be in a safe place and to feel secure."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, each day children are able to get such needs met by the generosity of those even with donations as small as the cost of about $1 a day. A little goes such a long way!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can imagine!  I hope lots of people donate to you.  I bet it's especially good around Christmas when people are in the spirit of giving."
+        }
+      ]
+    }
+  ]
+}

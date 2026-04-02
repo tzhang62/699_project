@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180808-030454_242_live",
+  "persuadee": "user_870",
+  "donation": 0.25,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.4,
+        "agreeable": 4.6,
+        "conscientious": 4.2,
+        "neurotic": 2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.25,
+        "loyalty": 4.666666667,
+        "authority": 4.6,
+        "purity": 4.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 2,
+        "self_direction": 2,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 2,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi,it was another day"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I see, same here for me. Have you every tried donation through HITs?"
+        },
+        {
+          "role": "persuadee",
+          "text": "ya recently i too tried children's charity regarding their studies.it makes me good"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I usually donate a good part of my bonus in different studies, but I specially have a soft heart for children. Have you ever heard about \"Save the Children\" before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "children must be educated i didn\\'t heard about  \"save the children\" what is the procedure of giving donation?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They work on different issues in almost 120 countries. They work on education, hunger, health and emergency issues."
+        },
+        {
+          "role": "persuadee",
+          "text": "really it is pleased to hear this who s taking care of this charity?how they managing in 120 countries?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they either have parties, or they travel to those countries. There are big groups working with them, like IKEA and Walt Disney Studios. you can read more on this link:  URL s/about-us/leadership-and-trustees "
+        },
+        {
+          "role": "persuadee",
+          "text": "sure i will check this link.is there any procedure to join as a member in that group?even a normal people from middle class can join in that group?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I believe everyone can join to help. I've talked to someone who worked there and she already traveled to Africa. I would be so pleased to try it but I do not have enough off days to join."
+        },
+        {
+          "role": "persuadee",
+          "text": "people who have king heart must join as a member or sponsor a child i too refer some friends in m y circle"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know right, It is a big thing to do. some people donate whole their life and time. I like how they managed to donate through HITs too, since website has minimum amount option, but through HIT you can even help 1 cent and more"
+        },
+        {
+          "role": "persuadee",
+          "text": "i asked in the previous chat what is the procedure to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "On the website there is a link to donate: https://support. URL ite/Donation2?df_id=1620&1620.donation=form1"
+        },
+        {
+          "role": "persuadee",
+          "text": "okay i have a check is it any discloser of our identity in donating low or high amount"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, itt will be anonymously. You can also donate at the end of this HIT, It can be any amount even 0, You'll be asked."
+        },
+        {
+          "role": "persuadee",
+          "text": "whetehr i acn trust this charity?from the begining you ae talking about this chaarity only not others are you a member of this charity?there is no other children charity ?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I donated before, since they have very clear financial reports on their website and they are connected to other big organizations I trust them. I am not a member, but i donate. I mean I am not aware of other charities i can trust. There are a few for sure."
+        },
+        {
+          "role": "persuadee",
+          "text": "ohh thats nice of you surely i too have an opinion in this charity and i will donate as much i can possible and share with my friends"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you for your time and effort. It was such a pleasure to chat with you. Have a good night, take care :)"
+        }
+      ]
+    }
+  ]
+}

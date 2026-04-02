@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180829-065704_482_live",
+  "persuadee": "user_1810",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4,
+        "conscientious": 3.8,
+        "neurotic": 2,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 3,
+        "loyalty": 2.333333333,
+        "authority": 4.4,
+        "purity": 4.666666667,
+        "freedom": 1
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 50,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 10,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hows it going"
+        },
+        {
+          "role": "persuadee",
+          "text": "good! how about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "great, are you planning on donating any of your payment for save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Can you tell me about the organization?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "its called save the children a great orgizanation, i donate about every month"
+        },
+        {
+          "role": "persuadee",
+          "text": "What kind of help do they provide?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they provide a little bit of everything, clothing, education, safety items, and medical care"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they help kids all over?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "of course they do check out the website"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you have their information?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes i do, go to  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay I checked them out, I like what they do."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i know they are great and this is a very important cause did you know in the first 2 months of 2018 1000 children were killed or injured becasue of intense violence?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh that really is sad. I hate to hear things like that, don't you?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know especially after being a person that loves children, they are so innocent i don't know how anyone could do something like this, thats why i donate regulary to this fund"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can probably only make a small donation. Is that okay?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "anything would be helpful to this cause, we should donate shouldn't we? Most of us are better off at least here in america and i feel we have a moral obligation to help these children, dont you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do feel a moral obligation. Would a donation of $0.05 help out at all?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that would help out, but don't you feel like you could donate a little more?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Maybe I could donate $0.10. Will that be better."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": ".20 cents would be better but if .10 cents is all you can afford that would still help, please just confirm once more how much you would like to donate to the charity now?  Your donation will be directly deducted from task payment you can choose up to $2"
+        }
+      ]
+    }
+  ]
+}

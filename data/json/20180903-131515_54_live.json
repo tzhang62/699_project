@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-131515_54_live",
+  "persuadee": "user_1374",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4,
+        "conscientious": 3.8,
+        "neurotic": 2.2,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 3.75,
+        "loyalty": 4,
+        "authority": 3.2,
+        "purity": 3,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi.  Have you heard of Save the Children"
+        },
+        {
+          "role": "persuadee",
+          "text": "no i have not tell me about and what makes tyhem special?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they help children all over the world, including the US.  They help them with education, medical treatment, food"
+        },
+        {
+          "role": "persuadee",
+          "text": "where does the money go for the children directly or to their schools?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "neither.  it's a charity that provides resources for the children.  would you like to donate $1 today"
+        },
+        {
+          "role": "persuadee",
+          "text": "well i need more information like how long have they been helping children and  which parts of the US do they help?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm really not sure how long they have been helping.  they help children over all parts of the US"
+        },
+        {
+          "role": "persuadee",
+          "text": "how would my dollar be divided if I was to donate? like which amount will go where can I choose?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "88% of donations goes towards programs and services.  as an individual donor you can choose a child to sponsor"
+        },
+        {
+          "role": "persuadee",
+          "text": "that sounds like a good idea could i get to write to the child or talk to them?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes, you would be given a welcome kit which would include a photo and contact info on the child"
+        },
+        {
+          "role": "persuadee",
+          "text": "what else would be done to help the children? will there be a way to video chat with them?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you can't video chat with them but you would receive video updates on how they are doing.  Would you like to donate $1 today"
+        },
+        {
+          "role": "persuadee",
+          "text": "i would probably liek to donate less than that maybe about 25 cents since I am not familiar with the organization."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great.  ANy amount will help.  THanks"
+        },
+        {
+          "role": "persuadee",
+          "text": "no problem hope that it can go to a good cause to see it benefit from it at all."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So good of you. I hopemore people contribute"
+        },
+        {
+          "role": "persuadee",
+          "text": "yea me too . since it would help kids but I feel they would need more infomation so they feel it is legit"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thanks for your donation"
+        },
+        {
+          "role": "persuadee",
+          "text": "no problem thanks for explaining to me about it and going in depth a bit to answer questions that I have had."
+        }
+      ]
+    }
+  ]
+}

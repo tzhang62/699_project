@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180826-174957_757_live",
+  "persuadee": "user_2185",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4.8,
+        "conscientious": 5,
+        "neurotic": 2.8,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 5.5,
+        "loyalty": 4.333333333,
+        "authority": 4.6,
+        "purity": 4.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think out of all charities saving the children is most important one as children make the future. Hope you agree"
+        },
+        {
+          "role": "persuadee",
+          "text": "I definitely agree"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "this is good as you agree with opinion as everyone should do the same"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes - providing funding for children is a top priority, whatever the need may be"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I usually put some money for this cause yearly"
+        },
+        {
+          "role": "persuadee",
+          "text": "What kind of children's charities do you think are the most important?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think children below the poverty line is most important"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes - someone needs to be looking out for those children! I say, if you have enough than give to others"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "basic education is very important to have a good future"
+        },
+        {
+          "role": "persuadee",
+          "text": "Important to make sure their basic needs are met too -- food, clothing and shelter"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what is the good amout you think"
+        },
+        {
+          "role": "persuadee",
+          "text": "It depends, should this be a monthly donation or annual?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "annually one time payment"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, sounds good. I think a range between $100 - $250 would be appropriate"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "would you like to donate something from your task payment for this cause"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not without knowing the exact organization"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " URL   Also I will donate the same amount whatever you decide"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am unclear as to whether or not this is a real donation or just discussion for the sake of the task"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Whatever you want to donate from your task money"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate 20 cents"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thanks will do the same"
+        }
+      ]
+    }
+  ]
+}

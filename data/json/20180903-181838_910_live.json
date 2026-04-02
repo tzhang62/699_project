@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180903-181838_910_live",
+  "persuadee": "user_1191",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 2.4,
+        "conscientious": 5,
+        "neurotic": 3,
+        "open": 4.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 1.6,
+        "fairness": 2.5,
+        "loyalty": 2.333333333,
+        "authority": 3.6,
+        "purity": 1,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 4,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 18,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello there.  It's evening here.  How are you?  Hope you had a wonderful day!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes it has been a great day, thank you for asking."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome.  I'm just settling down for the evening with my children after a late Labor Day meal preparing for school week. Do you have children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I am 18. "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I remember when I was 18 some years ago.  Enjoy those years and make them the very best years.  Are you active in your community?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I am in college and volunteer to help feed the poor in my city."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's awesome.  Every time I am out and about I look for ways to bless someone somehow. Every day is an opportunity to help someone less fortunate.  Have you heard of the Save The Children organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have. Can you tell me how much of the donation actually reaches the children in need?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children donates nearly 90% of every dollar to their mission.  They are very upfront with letting you know where your donation is going."
+        },
+        {
+          "role": "persuadee",
+          "text": "Can I choose where my donation is sent to?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes not only are you able to choose.  You have the ability to take part in their Sponsor A Child program by either choosing someone in the US or in another country.  I love the idea of staying connected to one or two so that i can see the progress and how I can specifically make a difference."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do I have to make recurring payments?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There's multiple ways to make payments.  Although recurring payments are recommended, it is completely optional.  Would you consider Sponsoring a Child on a long term basis during college?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Possibly. I'm not sure if I can afford a long term plan."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The great thing about Save the Children they have the option to even send a gift such as a water kit, a soccer ball and even a rabbit.  I really like this idea because it makes it not all about the money."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's very nice, I like the idea of sending food or water."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it is so sad that we have children that still are in need of food and water.  As a single parent of 5 children, I know how rough it can get to provide even the basics but I am still moved to help others because of my own experiences.  Many don't realize just a little can go a long ways."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes that's very true. How much should a donation be? $1? $10? $100?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Of course the more the greater.  I'm the type of give even when it hurts.  I definitely trust Save the Children to do what they say they will to make sure to reach the children.  How much would you be willing to donate?  I remember you saying that you are in college even $2 would help a lot."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah I could do a dollar or two."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's awesome.  Your donation would be directly deducted from your task payment.  You can choose any amount from $0 to all your payment ($2).   "
+        }
+      ]
+    }
+  ]
+}

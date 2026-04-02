@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180826-055352_947_live",
+  "persuadee": "user_1249",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 5,
+        "conscientious": 4,
+        "neurotic": 3.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 5.25,
+        "loyalty": 5,
+        "authority": 4.6,
+        "purity": 4,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 4,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So it looks like you have the option to donate some of your earnings from this task to Save the Children. Have you heard of that charity before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Know I have not. Please explain to me in detail"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's an international organization that supports children in developing countries. It helps children get access to health, education, safety, etc."
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay. What is the organization called?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's called Save the Children. It's a rather large organization and well known, you can search for it outside this chat. It's not just a made up organization for the sake of the chat. Do you donate much to charity now?"
+        },
+        {
+          "role": "persuadee",
+          "text": "O I have heard of Save the children. I think I have seen commercials on tv advertising the charity. Currently I do not donate to charities. I wish to and I like the idea of charity donantions, but personal donations is not within my current budget. I am a single mother and fiances are pretty tight at the moment."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand. I'm in a similar situation, and I'm hoping to buy a house soon with my boyfriend. I'd guess that's why we're both on mechanical turk early on a Sunday. However, donating to charity does help those even less fortunate than me, so I try to carve out some money here and there to help out. It seems like this would be an easy way to send some money to organization that could really use it, and it wouldn't take any extra time, either."
+        },
+        {
+          "role": "persuadee",
+          "text": "I really do want to participate but I can't make any donations today. I hope I can still participate in the chats without donating."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't think you have to donate by the rules of the chat, but when you think about it, it's often the first, smallest donation that can be the hardest and the most rewarding. If you donated less than a dollar you might not notice that in your own household budget, but combined with all the other donations from this task it could make a huge difference in the life of children who have no parents to take care of them, or children who are fleeing violence or starvation"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay. So if I decide to make a small donation, do I donate by using my mturk earnings?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I believe so. Based on what I'm reading in the directions, you'd donate from the earnings you'd get from doing this task"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay that is nice and simple. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely! I agree. I really enjoy when things like this are easy to do. I don't know how much time we have left to chat, but it's been great to (electronically) meet you!"
+        },
+        {
+          "role": "persuadee",
+          "text": "It has been great to electronically meet you too. I am not sure how much time we have left and I don't know what to next ha ha."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh wait, we need at least 10 minimum chat turns. So we'll need to chat a little bit more about donations; is there any particular issue going on with children in the world today that you've been following in the news or that you care more about?"
+        },
+        {
+          "role": "persuadee",
+          "text": "So when it comes to issues, a specific issue that I really care about is the problem with the poverty issue in the United States. To be specific I worry about the homeless rate with children. For example, myself being from Albuquerque New Mexico, the number of homeless children and teenagers is heartbreaking. And what about you?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree. I grew up in California, lived in Louisiana, and then moved to Massachusetts. There's different kinds of childhood poverty between those three states and I wish there was more I could do to help. If you're an adult and you're homeless it's a very different situation than being 6 years old and homeless. We talk a lot about children in other countries, but there's a lot of need for American children too. I'm hoping you'll keep half for you and your own child, and half for Save the Children too!"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is cool that you lived in three different states. Before I lived in New Mexico I also lived in Wisconsin and Minnesota. There is a poverty problem in all three states, but out of the three states that I lived,  New Mexico is definitley the top state for the poverty issue.  I completely agree with you. I feel like our country does not focus enough on our issue with poverty. Especially with children. The issue with children poverty has to change.I will take the option of donating into consideration."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely! It was great meeting you, and I hope you enjoy the rest of your morning."
+        },
+        {
+          "role": "persuadee",
+          "text": "You as well. Thank you for the chat :)"
+        }
+      ]
+    }
+  ]
+}

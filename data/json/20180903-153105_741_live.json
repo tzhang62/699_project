@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-153105_741_live",
+  "persuadee": "user_718",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4,
+        "conscientious": 5,
+        "neurotic": 2.8,
+        "open": 2.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 5.5,
+        "loyalty": 1.666666667,
+        "authority": 2,
+        "purity": 1,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 1,
+        "hedonism": 4,
+        "achievement": 1,
+        "power": 1,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 55,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, I'm good, just relaxing.  How are you"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing alright, thank you. I would like to talk to you about a charity. Do you donate at all?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I do some donating."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is great, have you heard of save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think so. Is that the one with the commercials f a man in another country with skinny children "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hm it might be, but it is an organization that raises money for children's rights to health, education, safety, etc. all around the world"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok well, I  think I  have heard of it but have not donated to this specific charity."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Woulld you be intrested in donating today? for the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would. Are you donating as well?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I may give a few cents. i am broke and its hard these days, but even a few cents can go a long way!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, well I can donate part of my earnings. Am I supposed to tell you how much?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, how much would you like to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I w9uld be willing to donate fifty cents."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is very generous of you! the children will thank you"
+        },
+        {
+          "role": "persuadee",
+          "text": "Im more than happy to."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I thank you for your time and service today"
+        },
+        {
+          "role": "persuadee",
+          "text": "It was nice chatting with you. Have a good day!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You have a good day as well"
+        },
+        {
+          "role": "persuadee",
+          "text": "Im not sure what I am supposed to do now."
+        }
+      ]
+    }
+  ]
+}

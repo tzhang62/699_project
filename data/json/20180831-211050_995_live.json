@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180831-211050_995_live",
+  "persuadee": "user_2078",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 4.6,
+        "conscientious": 3.8,
+        "neurotic": 3,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 5.75,
+        "loyalty": 1.333333333,
+        "authority": 2,
+        "purity": 2.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 4,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! How are you doing?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am quite good. How about yourself? "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing absolutely wonderful! Do you have any children or nieces\\\\nephews?  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I have none of the above. Do you? "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do I just had a beautiful little baby girl. She is now 1 month old. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That's wonderful.  Congratulations. I would like to come back to that if there is enough time. What social issue are we supposed to be discussing? I don't see that information anywhere. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I was just leading into that. To be honest I could never imaging if anything happened to my daughter. And there are some non governmental organizations out there that help children like my daughter who are in trouble in developing countries. Would you like to know more about this organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Of course. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This organization is called Save the Children. They provide relief and help support any child in need in developing countries. They go where they are needed. Personally I think this organization is needed especially being a new father I know how vulnerable children are now. And sometimes they just need help. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds like a noble cause, for sure. People need as much help as they can raising a child, I think. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely! I can attest to that! Organizations like this primarily operate off of donations. Have ever contributed to non profit organizations?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Indeed I have. I do it as much as I can, which is admittedly not as much as I would like to. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know what you mean! sometimes it is hard to find the extra time or money to help those that need it. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Definitely. If I wasn't worrying about getting by so much myself, I would be able to do much more. It's very rewarding. Gives you a great feeling inside. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be willing to entertain the idea of donating some or all of the 2 dollar bonus received by completing this hit?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would prefer to keep the bonus this time, given how bad my finances are at the moment. I'm sure you understand. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I absolutely do. Even the smallest amount would go a long way in helping this organization. I was thinking of doing even .15 of my bonus to this organization. That way I still get a majority of my bonus and hopefully others will donate as well so those tiny amounts add up so something of value for Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, to tel you the truth, there is another reason I don't want to do it.  I like to vet charities extensively before I donate to them. As a result, I have a preferred list of charities that I give to regularly. I don't have time to properly vet this one at the moment. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is understandable. My thought is its only .15 of my bonus and it would take more time to vet the organization then the donation is worth. Sometimes you have to go with that gut feeling and looking at my daughter sleeping right now I do not want any child to go without help that needs it. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm just not interested, especially given the amount of time we spent on this hit, I think we should get more. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is understandable. Thank you for your time and intelligent responses. Have a wonderful evening. And in the end if you feel like donating please do!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180904-001208_706_live",
+  "persuadee": "user_527",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3,
+        "conscientious": 4.2,
+        "neurotic": 1.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.5,
+        "loyalty": 3.333333333,
+        "authority": 2.2,
+        "purity": 2.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " Given to the needed and less privileged in our society makes a better world "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, how are you. yes that's right"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i am very fine and would want to know if you have considered  giving to support a good course before.... "
+        },
+        {
+          "role": "persuadee",
+          "text": "I donated through HITs. what is this organization about?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Smile first or First Smile ...this is non governmental organisation established by Snipess Jessey Armah to help put a smile on the face of children in west Africa  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I thought thin HIT belongs to Save the Children. It is smile first for first smile now?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "well All for a good Course i will give and never regret it.....if donations are giving for the  helped  needed any where in the world i do not really mind how about you...?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I know but I want to know where my donation to this HIT goes and I wanna know about the organization"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "this donation is purposefully for Save the Children "
+        },
+        {
+          "role": "persuadee",
+          "text": "okay so please tell me more about \"Save the Children\" is it an international charity?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes this is an international Children Charity organisation "
+        },
+        {
+          "role": "persuadee",
+          "text": "in how many countries do they work, what are the main issues they work on?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "this organisation cut accross 12 countries like India, Mexico , Libya , Ghana among many other Countries ....but the main goal is that  we put nutritious amount of food on the table for this children  some part of this donations also is water and Clothing  and more of this goes females to have sanitary pads among other useful  domestic needs  "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is interesting. Is it possible to join them in person? and help them?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes , your help in any other way is possible ."
+        },
+        {
+          "role": "persuadee",
+          "text": "is there any big company cooperating with them?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "none that i know of but trust me you and i and the world as a whole is the Big Company we are each others keeper that is why we are asking you to make a change when you look in that mirror starting with you the person you see in the mirror by doing so we are closer than a brother or a sister to one another  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate anyway, it's okay. IKEA and Disney cooperate with them and I know a little help can make a difference"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you so much for the Faith and the good heart of yours we are closer than a brother or sister we are each others keeper...Smile First or First Smile...thank you"
+        },
+        {
+          "role": "persuadee",
+          "text": "thanks, sure I will donate "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you once again indeed the world can be a better place through Donations a little kindness at a time.....SMILE FIRST OR FIRST SMILE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180902-060425_57_live",
+  "persuadee": "user_2079",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.4,
+        "conscientious": 3.6,
+        "neurotic": 1.4,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5.5,
+        "loyalty": 4.333333333,
+        "authority": 5.2,
+        "purity": 4.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 52,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you ever donate to charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes.  I have donated to several charities."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I believe I have.  The charities that I have donated to are mainly cancer charities."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a charity that helps ensure children's rights to health, education, and safety."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a type of charity that I would be interested in helping out.  I like to find out as much as I can about how they use the money before I donate."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children helps children around the world especially in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know how much of the donation is actually used to help the children?  With all the scams out there, I like to get as much information as I can about the charity to make sure it is a sure thing."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a completely transparent charity that puts most of donations directly toward helping children."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like it is a good charity.  Children need all the help they can get.  All children do not have someone that cares about them and makes sure that they are taken care of."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The lack of help to children around the world has been very tramatic.  In the first two months of 2018, 1,000 children in Syria were reported killed or injured.  Your donation can help address these problems."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is so sad.  Innocent children having their lives taken from them for no reason at all and others having to fight for their lives.  I would make a donation."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is a professional and longstanding organization that has a record of helping children around the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "I feel that we need more organizations like this one.  All children need a chance to be a child and not to be rushed into being an adult at a young age."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The money that you spend on stuff like a bag of candy can be used to help feed and protect children.  Would you like to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I would be willing to donate $1.00 today.  Is there a website I can go to to find out more information about this charity?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can donate directly from your bonus.  You can also go to their website."
+        },
+        {
+          "role": "persuadee",
+          "text": "I like helping out any way I can.  I do a lot of volunteer work in my area to help out those in need."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation is very appreciated and you can feel confident that it will help tremendously.  Thank you very much and have a wonderful day."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for informing me of this charity.  I will do a search on it and see how much more I will be able to help.  You have a wonderful day as well."
+        }
+      ]
+    }
+  ]
+}

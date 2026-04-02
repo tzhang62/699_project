@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180825-053711_81_live",
+  "persuadee": "user_62",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.6,
+        "conscientious": 4.6,
+        "neurotic": 1.8,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 6,
+        "authority": 6,
+        "purity": 6,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 1,
+        "universalism": 1,
+        "self_direction": 1,
+        "stimulation": 1,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 1,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 69,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there! Can I tell you about a charity important to me?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i suppose"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "My favorite charity is Save The Children.  Have you heard of them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "is this crowdfunding, yes i have heard of them"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well hopefully I can convince you to donate to them..even if it's just 25 cents.  They make sure children have access to health resources, education and a safe environment.  Can you imagine living in extreme violence?"
+        },
+        {
+          "role": "persuadee",
+          "text": "if they are so important what about the killing of babies thru abortion."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's a serious issue too, but this charity focuses on children that have been born.  Did you know that in Syria, 1,000 children were killed in just the first two months of 2018?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i would not doubt that all. sorry i have too keep my money, i am very poor man"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what is great about this donation is you can donate a portion of your earnings from this conversation...any little bit will help."
+        },
+        {
+          "role": "persuadee",
+          "text": "this is my full time job and i depend on every penny from it. So no"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand but these children have even less than us.  This is your chance to do some good.  Can you try to even donate 1 cent?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i said I do this for a living. What I give away takes food from my mouth. You have plenty of rich people out there"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Everyone can help.  All of us should be in this world together.  I agree that rich people have more to give, but can't those of us with very little also help in a way? Would you rather donate your time?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i cant do that either. I am semi-crippled with very bad feet. i can walk but that is all can do. I cant stand very long"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm sorry to hear you are having a hard time.  I have hard circumstances too, but I know there are millions of children that are worse off.  I feel like I do some good by even just being willing to give a penny when I can."
+        },
+        {
+          "role": "persuadee",
+          "text": "take your penny then"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "are there any charities that you favor?"
+        },
+        {
+          "role": "persuadee",
+          "text": "save the children but hurt me"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think you can help Save the Children but also help yourself by knowing you are helping others, even during your low times."
+        },
+        {
+          "role": "persuadee",
+          "text": "i have my own low times. constant pain in my feet"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hope things get better for you!"
+        }
+      ]
+    }
+  ]
+}

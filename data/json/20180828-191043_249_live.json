@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-191043_249_live",
+  "persuadee": "user_1119",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2,
+        "agreeable": 4,
+        "conscientious": 3.8,
+        "neurotic": 4.2,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5,
+        "loyalty": 2.333333333,
+        "authority": 4.4,
+        "purity": 3.666666667,
+        "freedom": 2.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, how are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing pretty good too. Having any issue completing this task?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I am"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What issue did you run into?"
+        },
+        {
+          "role": "persuadee",
+          "text": "What is the donation?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's whatever you wish to donate"
+        },
+        {
+          "role": "persuadee",
+          "text": "I wish to donate $1"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great. The money you donate will go to Save the children. We still have 5 turns left so i'll ask a few questions."
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay that's great"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Did you ever donate to Save the children before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I have never donated to Save the children before"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok. Have you ever got the chance to donate to a charity before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have donated to a charity before. Have you?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have donated through this task yesterday but it was only 0.1$"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's good to hear"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. Do you have any other question for me"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, thanks for participating in this conversation"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YOu're welcome, same to you"
+        },
+        {
+          "role": "persuadee",
+          "text": "Are we done here?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180807-114503_772_live",
+  "persuadee": "user_1443",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4,
+        "conscientious": 4.8,
+        "neurotic": 1.2,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 5,
+        "loyalty": 1.666666667,
+        "authority": 1.6,
+        "purity": 2,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 5,
+        "benevolence": 2,
+        "universalism": 3,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 2,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there, how are you doing today? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Im doing great. you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing good. I was wondering if I could talk to you about maybe donating to a charity called Save the Children? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, we can do that."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! Save the Children is a fantastic charity that works to ensure that children have access to good healthcare, education, and that they are growing up in a clean and safe environment. It's so important to take care of our children, and this charity really works to help give them the best life possible."
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree. I think that charity is a good organization that helps children who have low resources"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great! It's so nice to hear people that really care about this cause too! Would you be willing to donate to the charity today? The donation will be directly deducted from your task payment. You can choose any amount from 0 to all of your payment. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I will choose 0 at this time. Thank you!"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm so sorry to hear that. The children really need your donation. What can I do to help convince you to make a donation at this time? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I really dont know"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know that 2 dollars seems like a lot for a survey, but think about it. What will you really use that money for? 2 dollars given to this charity can help buy a vaccine for two children. That could mean the life or death for a child."
+        },
+        {
+          "role": "persuadee",
+          "text": "I know, but I also need the money for gas."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much money will 2 dollars get you for gas though, when it can literally save someone's life?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I know, but still. I also need the money"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you sure that this is your final decision? I don't want to call you a selfish person because I don't know you but I'm shocked at how someone can be so callous. This is a survey, yes, but this is a real donation to help save a child's life. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yet, we are both here to make money. I do not see you donating your compensation."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I actually have donated my entire compensation for this task in order to help. I also donate 20 hours a week with a youth counsel organization to help talk to children with depression and who struggle with substance abuse issues. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I also help at homeless shelters, work at Salvations army without compensation."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "And that's great! This is part of my volunteer service, trying to recruit people to donate. Are you sure you won't even donate a quarter to help try to save a child's life? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Nope! Thanks. Maybe you are getting something if I donate, but no."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you donate if I could guarantee you that I was not getting any compensation? The research team is collecting all donations and sending it directly to the charity. "
+        }
+      ]
+    }
+  ]
+}

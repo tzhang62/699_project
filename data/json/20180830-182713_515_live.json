@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180830-182713_515_live",
+  "persuadee": "user_828",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4.8,
+        "conscientious": 4.6,
+        "neurotic": 2,
+        "open": 4.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 5.25,
+        "loyalty": 3,
+        "authority": 3.4,
+        "purity": 1.333333333,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 5,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "do you like children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I like children individually, groups of children not so much."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "are you worried about poor children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I think taking care of children is important"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "are you worried about children not getting enough to eat?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Of course, everyone has the right to food."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how about education, are you worried about children growing up ignorant?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, education is extremely important"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "do you think children should have a roof over their heads?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I think any decent person would"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how much does it take to feed a child without a family in the third world per day?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I really have no idea. Maybe 5 dollars?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "can you believe it is less than that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ya i guess I could believe that"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "are you interested in helping a poor childe with a contribution?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I am"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "have you heard about save the children fund?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, tell me about it"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it is a program to help poor children around the world with basic needs. do you want to help them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I do"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "look them up in the web and make a dontation please! ..thanks in advance!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, I will"
+        }
+      ]
+    }
+  ]
+}

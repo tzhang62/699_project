@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180903-192449_648_live",
+  "persuadee": "user_1781",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 3.8,
+        "conscientious": 5,
+        "neurotic": 1.4,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 5.25,
+        "loyalty": 4.666666667,
+        "authority": 4.4,
+        "purity": 3.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 6,
+        "benevolence": 4,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 5,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 53,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good evening. Have you heard of the charity \"Save the Children\"?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I have heard of that charity."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great. I think their international focus is really persuasive. They help the people that need it the most."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's true, I recently donated to their cause after seeing a commercial on television. It's well worth the money and time."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Interesting. I actually have only recently learned of them. Do you plan to continue supporting them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I do. the commercials featuring actual recipients has convinced me to do so."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Did you know that this chat is an opportunity to make a donation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I actually read that in the above instructions."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What a coincidence that you already support them! That probably skews the research."
+        },
+        {
+          "role": "persuadee",
+          "text": "What do you mean by \"skewing the research?\""
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, I'm assuming the researchers want to know how to convince new people to donate."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's what I figured after erasing your comment on skewing."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What did you like about their commercials?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Discussions about giving children in need a healthy start in life."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Children are the future I suppose! And it would be easy to support them here, just have to give up some of the task payment..."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, they are our future. With my donating to their causes, before participating in this \"research,\" I\\'m willing to give up a few cents here to go along with what I already do. GREAT way to convince me!"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I might have even convinced myself. How much of your $2 do you plan to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can give 0.10"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is better than nothing, I suppose. Don't you think you should give more though? It's really somebody else's money."
+        },
+        {
+          "role": "persuadee",
+          "text": "The instructions state that I can choose any amount from $0 to all of the payment of $2. I'm choosing $0.10"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your choice of course!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180901-055511_376_live",
+  "persuadee": "user_1976",
+  "donation": 0.4,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2,
+        "agreeable": 3.8,
+        "conscientious": 4,
+        "neurotic": 3.4,
+        "open": 2.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 4,
+        "loyalty": 2.666666667,
+        "authority": 3,
+        "purity": 2.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 40,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, how are you doing this morning?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Pretty good. Got up early and ate breakfast. Watching cartoons with my daughter. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "doing good, just watching some television and relaxing. Glad its the weekend."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, me too. Long weekend for me, hopefully for you too. Any plans?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "just going to a movie to see mile 22 this afternoon."
+        },
+        {
+          "role": "persuadee",
+          "text": "I haven't heard of that movie. What's it about? My wife wants to see Crazy Rich Asians."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "its an action movie that consists of military operation of transporting someone to get them out of the country. its pretty good. My husband does not want to see Crazy Rich Asians lol."
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't want to see Crazy Rich either lol. That sounds like a good movie. My wife doesn't like action movies. She walks out if they are dumb. She does like the Marvel movies though."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh nice. I have a question for you. Have you heard of a charity called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have. I've donated to the charity before. Seems like a legit charity."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it is. they help with children that are sick and homeless. They are one of the good charities that I like and trust. Would you consider making a small donation to them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure. I would consider donating. I would donate 40 cents."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "perfect that is a good amount. it makes a difference to help children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope the charity helps children in the US. It seems to me that kids that are homeless in America may not get as much attention as kids in other countries."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it does, they are a great organization. 40 cents is a great amount for a donation. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Cool I agree to the donation. Is there anything I need to do to make it official."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "at the very end of the chat after we do 10 turns you can make that donation of your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok! I will make the donation. Not sure if we've reached 10 turns. I hope you have a good weekend!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "almost, the chat will tell us and we are very close to it. But thank you for your donation. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure thing. Glad to help! I hope the movie you're going to see is good. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you. yeah it supposed to be real good. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Great! Well we've reached the 10 turns. Have a great day and weekend!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180823-021454_370_live",
+  "persuadee": "user_1163",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 4.2,
+        "conscientious": 3.4,
+        "neurotic": 2,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 3.5,
+        "loyalty": 4.333333333,
+        "authority": 3.8,
+        "purity": 4.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "How's it going?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Pretty good "
+        },
+        {
+          "role": "persuadee",
+          "text": "So we're supposed to talk about a childrens charity? I'd give all your money to the children."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How about we both decide to donate to the charity"
+        },
+        {
+          "role": "persuadee",
+          "text": "No. Just you."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If we both donate then we both get a bonus and help the charity"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hmm... I'll donate $1 if you donate $1000."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok.. that's a deal"
+        },
+        {
+          "role": "persuadee",
+          "text": "Beautiful. We're both wonderful caring people."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes we are"
+        },
+        {
+          "role": "persuadee",
+          "text": "How do you think we should solve the hunger issues in the world?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have a good day"
+        },
+        {
+          "role": "persuadee",
+          "text": "But we must finish!"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "More people should go on a vegetarian diet"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think we should feed one half of the hungry people to the other half."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's a silly idea"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, just joshing. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So when is this talk ovah"
+        },
+        {
+          "role": "persuadee",
+          "text": "NOW THE TALK IS OVER!"
+        }
+      ]
+    }
+  ]
+}

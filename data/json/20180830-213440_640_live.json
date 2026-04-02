@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180830-213440_640_live",
+  "persuadee": "user_2178",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 1.6,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 4.5,
+        "loyalty": 3.666666667,
+        "authority": 4.4,
+        "purity": 3.333333333,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 1,
+        "stimulation": 1,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 3,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 63,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 10,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you heard about Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have, seems like a good org"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It really is. Donations help individual children and their families.It ensures health, education and safety."
+        },
+        {
+          "role": "persuadee",
+          "text": "I always wonder about the overhead and admin costs that come off the top of donations"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "A lot of organizations seem to have issues with overhead. I was amazed to see that over 86 percent goes into their programs. Only 5% is for management and 9% to fundraising."
+        },
+        {
+          "role": "persuadee",
+          "text": "Those are good numbers, shows that most of the money goes to the kids and not big salaries."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "44 percent alone goes to health, nutrition, and hunger. In 2017 alone, they reached 155million children. 237K in the U.S"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's fantastic, they've helped a lot!"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "And sadly, there is still so much more to do. In just one area, Syria, millions of Syrian children have grown up facing the daily threat of violence. n the first two months of 2018 alone, 1,000 children were reportedly killed or injured!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would be afraid aid meant to be given to the children would be seized by those in power and never reach the kids."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I had wondered about that myself. They work closely with the U.N  and other organizations in the local area to be sure it gets to those in need and not the aggressors. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hopefully those organizations aren't as corrupt as has been reported in the media.  You just don't know what to believe any more."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is true. This one seems to have been around for awhile and seems to be highly rated though. Have you ever had a chance to donate to Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, years ago I remember a presentation and we did donate then.  I have since been donating to local animal rescue groups.  They really need the help."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, I have donated little amounts here and there as I can. Though the shelters everywhere seem to need help as well! I give little bits when I can. Would you be interested in giving a small donation??"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would definitely consider it."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Any little bit helps any of these organizations. Everyone's little bits add up to so much more!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You are right.  How much do you think I should donate to Save the Children?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There is a way to have one deducted from your task payment. You can choose any amount from $0 to all your payment ($2). I personally do a little when I really need the money. Anywhere from a dime to a quarter. When I read something devastating, earned a good amount at work or feel better financially, it is more. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, thanks for your input.  I will donate $1.00"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow! That is amazing! They will be glad to have it!!! "
+        }
+      ]
+    }
+  ]
+}

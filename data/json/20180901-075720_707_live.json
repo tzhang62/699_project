@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-075720_707_live",
+  "persuadee": "user_1479",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3,
+        "conscientious": 3,
+        "neurotic": 3,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 3.5,
+        "loyalty": 3.333333333,
+        "authority": 3.4,
+        "purity": 3.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 45,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! Do you have kids?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do. 2 of them. Do you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not yet but one day! Have you ever heard of Save the Children>"
+        },
+        {
+          "role": "persuadee",
+          "text": "I might have. I am not sure. Why?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am a member of STC myself and hope to inform you of how great our organization is!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh nice. Please do. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "STC is an international organization promoting children's rights, especially children in developing countries. Have you ever done a mission trip or vocational trip to a third world country?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh I have not. I think people that do are very interesting. Have you? "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not yet but I am traveling to Uganda with STC in March! Have you ever wanted to do something like that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It would be quite exciting I bet. What will you do when you get there? "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We will be setting up a pseudo- children's hospital. More like a nurses station to help sick kiddos in remote villages."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's awesome. I bet they can use the help."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They definitely can! And you can help, too!"
+        },
+        {
+          "role": "persuadee",
+          "text": "How could I do that?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "By supporting STC! Would you like to learn how?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure. I would like that."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There is no such thing as a small donation. If you'd be willing, you could donate some or all of your incoming payment for this task to STC! It'd be nothing more than a bag of chips at the store. Less than, even!"
+        },
+        {
+          "role": "persuadee",
+          "text": "How about .50. Will that be ok?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That would be amazing! The research team will collect all donations and send them to STC. I am so appreciative!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Wonderful. Thanks for the info."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180901-212528_32_live",
+  "persuadee": "user_108",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.8,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 1,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 4.75,
+        "loyalty": 2,
+        "authority": 3,
+        "purity": 4,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello, how are you ?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi :)  I'm well, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm good. so i was wondering if you would be willing to donate some of your earnings along with me to this charity ?"
+        },
+        {
+          "role": "persuadee",
+          "text": "What earnings are you talking about?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "the earnings from the surveys we just took. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I have no idea what you're talking about, I didn't take a survey?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ok, well would you be willing to donate to the charity called save the children ? even just 5 cents "
+        },
+        {
+          "role": "persuadee",
+          "text": "What can you tell me about it?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "well the main goal of the organization is to help ensure childrens rights to health, education, safety etc. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Where is it based?  Do they have a website?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "this is the website if youd like to check it out  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Also a very interesting Wikipedia page."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i didn't send a Wikipedia page? but they're based out of fairfield Connecticut. they aim to help children all over the world not just in the US"
+        },
+        {
+          "role": "persuadee",
+          "text": "Is it really cost-effective to solicit donations through Mechanical Turk?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "well every bit that is donated helps. that's why we ask for a donates as small as just a penny because eventually it adds up. we realize that not everyone who would like to help can afford much which is why we don't push for much. "
+        },
+        {
+          "role": "persuadee",
+          "text": "How much do you get?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do not receive any, actually i match every person who donates anything under $20, i also have another job that i work and do this in my free time. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Really, what's your other job?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i work for a company called gordon food service "
+        },
+        {
+          "role": "persuadee",
+          "text": "Is that related to save the children?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no it isnt. ive worked that job since i was 16, and started helping with save the children when i was 20 2 years ago. so if you would like to donate we appreciate it if not sorry for wasting your time."
+        }
+      ]
+    }
+  ]
+}

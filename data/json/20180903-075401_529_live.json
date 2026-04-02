@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-075401_529_live",
+  "persuadee": "user_574",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4.4,
+        "conscientious": 3,
+        "neurotic": 3,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 3.5,
+        "loyalty": 1.333333333,
+        "authority": 2.8,
+        "purity": 3,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 2,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 67,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello. How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am great how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing okay. Enjoying this long weekend. Have you done anything fun over the weekend?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I did my first 5K Marathon to benefit ALS. What about you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow. That is awesome. I did my first 5k last year and I really want to do another one. I have been at home this weekend taking care of my newborn. Do you have any children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes but they are grown, I am with my Grandsons today.  All of three of them."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How wonderful. Kids and family make life great. Have you ever heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have, is that what you did the Marathon for."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, actually I did run for the Cystic Fibrosis Foundation. But the Save the Children is another great organization that does a lot to help kids. Would you consider making a donation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not at this time because I just did a donation to ALS yesterday, maybe another time."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well do you mind if I tell you a little bit more about the foundation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure go ahead."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What a lot of people don't realize is how much they do. They help kids all of the world, including the US. They help with nutrition and education and safety. Sometimes it is easy to forget how wonderful it is to have you basic needs met without worry. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm sure they are very good, just that I'm spent out right now, that's why I do Amazon turk to earn a little extra money."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I totally get it. That's why I do it too, to help with all of the extras. But what we sometimes forget is that a little can do a lot. Could you even spare 10 cents, less then you would spend on a can of coke?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't drink soda can't afford it just water, but not today thank you, hope you have a good day though."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well i hope you enjoy the day with your grandsons and in the future you think about donating."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you enjoy your Newborn, and have a great day, goodbye"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you. She sure is a blessing and her health is a gift."
+        },
+        {
+          "role": "persuadee",
+          "text": "Enjoy, they are precious, Nice talking to you.  "
+        }
+      ]
+    }
+  ]
+}

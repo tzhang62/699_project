@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180807-193534_716_live",
+  "persuadee": "user_2120",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 3.8,
+        "conscientious": 4.2,
+        "neurotic": 2,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 6,
+        "loyalty": 4,
+        "authority": 4.4,
+        "purity": 3.666666667,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are you doing tonight?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, I'm good, thank you, how about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm doing all right. A lot going on in the world right now. Seems like there a lot of children in need. Sometimes I feel a bit guilty sitting here while some people, including young people, suffer."
+        },
+        {
+          "role": "persuadee",
+          "text": "I know what you mean, and it would be nice to be somehow useful for who is suffering, with much regard to children"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There are some ways. Even small contributions make a big difference. Charities like Save the Children are doing good work all over the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I agree with you, many times even a drop of water in the ocean can makes the difference"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's so nice to hear. So many people turn their heads at the thoughts of hardships. You have a great attitude."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for your words, the truth is that it's enough to do very little to make a difference"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "If we all band together, we can make a difference. That's why today, through Mturk, you can support Save the Children directly by giving 50 cents from your task payment. Like we talked about before, they promote children's rights and support in developing and war-torn countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would be happy to do it, but the requester should have thought the HIT differently: he/she cannot pay me less than the $2.00 that the HIT is worth so I could get $1.50 and donate .50 cents, I should have the HIT rejected and then have another HIT made for me with the value of $1.50"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think this is more about your willingness to participate. You can actually donate anything from nothing to the full amount listed on the hit."
+        },
+        {
+          "role": "persuadee",
+          "text": "How could I do this?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can state specifically how much you like to donate, and the research team will collect donations and sent them to Save the Children after the hit."
+        },
+        {
+          "role": "persuadee",
+          "text": "Would my HIT get rejected in that case?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No. There won't be any rejection. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Then it's okay, I didn't understand that the 50 cents would have been a bonus on top of the payment. I'd be happy to donate them to the association you prefer"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, the donation goes to Save the Children as mentioned before. Thank you for the contribution."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for giving me the opportunity to contribute, I appreciate your initiative!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No problem. Have a wonderful evening."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you so much, have a nice evening you too! :)"
+        }
+      ]
+    }
+  ]
+}

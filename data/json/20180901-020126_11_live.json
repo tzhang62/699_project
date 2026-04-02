@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180901-020126_11_live",
+  "persuadee": "user_1277",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 3.8,
+        "conscientious": 5,
+        "neurotic": 3.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 5,
+        "loyalty": 4.666666667,
+        "authority": 4.8,
+        "purity": 4.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 5,
+        "universalism": 2,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 38,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It would be a great deal to donate all or some the extra payment to children's charity"
+        },
+        {
+          "role": "persuadee",
+          "text": "What children's charity is it?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children "
+        },
+        {
+          "role": "persuadee",
+          "text": "Could you tell me more about them?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is an organization that provides relief and helps support children in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh do they not do any work in the United States?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good question, although we have many charities in the U.S., these children are dying from hunger and your donation will make a great impact"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't like to hear about kids starving, but I would prefer to take care of kids in the U.S. first."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's caring of you, I'm sure there is a reachable charity in the U.S. that you can get involved in, but there is a great lack of support for these kids, especially in war zones"
+        },
+        {
+          "role": "persuadee",
+          "text": "So what countries have they helped kid out in?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Millions of Syrian children have to grow up facing the daily threat of violence, 2018, 1000 children were reportedly killed or injured. Your donation will help address this problem"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do donate to charity already so I'm not sure how much I can afford to donate to them, if I decide to donate at all."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, think about how we spend on unnecessary things, money that we can't account for. A fraction of that amount can make a drastic change"
+        },
+        {
+          "role": "persuadee",
+          "text": "What is the minimum amount that I can donate?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "$.77 a day can shelter a refugee family"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's crazy that a small amount like that can make such a difference."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it sure can"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay I will make a donation."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome! How much would like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate .50."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you for your donation"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180829-114825_64_live",
+  "persuadee": "user_2228",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.6,
+        "conscientious": 3.4,
+        "neurotic": 1.8,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 5.75,
+        "loyalty": 3.333333333,
+        "authority": 3.6,
+        "purity": 4.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 61,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, I have an offer you would not want to refuse."
+        },
+        {
+          "role": "persuadee",
+          "text": "What might this offer be?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you a fair person?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I try my best to be fair."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever stopped to think about the true meaning of life, liberty and the pursuit of happiness? I meant to really think about what those words mean to you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "To me, life, liberty, and happiness means doing what is right and being grateful for what I have, no matter how little it is."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is a noteworthy and insightful answer. Yet for some how little the have is not enough to eat. The most basic of human necessities can not be met because they are so impoverished. That is not very fair in this world of plenty, is it? "
+        },
+        {
+          "role": "persuadee",
+          "text": "There is enough in this world so that everyone's basic needs should be met. Greedy people make sure that doesn't happen, just so their banks accounts have more and more."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, exactly right! So here is the offer to you, it is entirely your decision as to whether you wish to accept because you feel it is the right thing to do. What If I told you that you can help a child direly in need of the most basic need for survival for as little as 1 cent, and for up to two dollars you can help deliver what we so vigorously live by, a life of liberty and a pursuit of happiness. To this offer what would your response be? "
+        },
+        {
+          "role": "persuadee",
+          "text": "I would donate $1.00, because every child should have enough to eat."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your are the light of hope that stays in ones eyes through the darkest of times. I can not thank you enough for your generosity. The research team will collect all donations and send it to Save the Children. Thank you again. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Save the Children is a worthy cause. They do a lot for children."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is great that you know of the cause. Since you are familiar and support it, how would you feel about increasing your donation to two dollars to really brighten someone's day?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm facing a month where money is going to be short and I have 3 grandsons to feed. We pretty much are living on a poverty level income with no help from social services."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm sorry to hear that. But something to consider is that as an American Citizen you are entitled to a wide range of social services as that you might not be aware of. I would highly suggest to look into the details of every available option in your state.  Remember that is we who are the people that _ We the people"
+        },
+        {
+          "role": "persuadee",
+          "text": "The problem is that they want proof of everything, and I am getting social security for the kids from my sister, who is the legal guardian. She merely sends me the money, and there isn't any way for me to show proof of what is sent."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Most unfortunate indeed. I am however tying to secure the well being of many many more children right now and that means my time needs to be wisely allowed. So can I make an agreement now that you will donate one dollar to Save the Children? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I will definitely donate $1."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are most generous, and even in hour time of need you still consider others. Myself and the Children thank you."
+        },
+        {
+          "role": "persuadee",
+          "text": "We have to share what we have, because everything that we have is a gift from God. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Indeed and thank you again. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Have a nice day!"
+        }
+      ]
+    }
+  ]
+}

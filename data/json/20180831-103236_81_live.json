@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180831-103236_81_live",
+  "persuadee": "user_1040",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 3,
+        "conscientious": 5,
+        "neurotic": 1,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 5.25,
+        "loyalty": 4.333333333,
+        "authority": 5.6,
+        "purity": 6,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 6,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 53,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello, how are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "fine so far..."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thats good... what did you think of this survey so far... kinda long!"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes indeed, don't even know what I'm supposed to do here.."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "lol... I wasn't sure when I started, but I think I'm catching on.... have you heard of an organization called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Something about donations, and yes I have heard of them.."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What do you think of the group?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not sure, but there are plenty of children who need saving right here in the US."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's true... but it IS hard to think of any child going hungry. Regardless of where they live, it's not their fault, wouldn't you say?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Pretty much I guess, ...I would donate locally to help the kids here in my town."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "But you don't feel that kids in other countries deserve our help?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not much, the money I give needs to stay and help right here !"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What if you could do both? "
+        },
+        {
+          "role": "persuadee",
+          "text": "lol, ok $1 to African kids and $2 for the kids here in my neighborhood !"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey any little bit helps I'm sure! What about donating money you haven't even seen yet, like a portion of the profits from completing this HIT? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Nah not yet I need a new hiking backpack !"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you think you'd really miss even the $1 you could donate to these kids, when you're out on your hike, eating all of the yummy snacks you had easy access to, and looking at our beautiful countryside, free from war?"
+        },
+        {
+          "role": "persuadee",
+          "text": "lol, probably not, but I would be willing to take a bunch of kids hiking in these beautiful mountains of mine I live in."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm sure they"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm looking for the submit button....?? said we have to do 10 chat turns..."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "there it is... how about we split it? You donate fifty cents and I'll donate fifty cents... win for the kids?!"
+        }
+      ]
+    }
+  ]
+}

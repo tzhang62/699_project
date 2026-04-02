@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-145511_480_live",
+  "persuadee": "user_73",
+  "donation": 0.25,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.2,
+        "agreeable": 4.8,
+        "conscientious": 4.8,
+        "neurotic": 3.4,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5,
+        "loyalty": 3.333333333,
+        "authority": 2.8,
+        "purity": 2.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 3,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 7,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You want to donate to a children's charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "If it is a reputable one, for sure. "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's called Save the Children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yea, I've hear of them"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are very reputable"
+        },
+        {
+          "role": "persuadee",
+          "text": "I know, they do a lot of good stuff and most of the donations actually goes towards the programs "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)"
+        },
+        {
+          "role": "persuadee",
+          "text": "Split it 50/50"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sounds good.  So you are saying $1 "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, sorry if that wasn't clear"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I just wanted to clarify"
+        },
+        {
+          "role": "persuadee",
+          "text": "$1 or $2 isn't much in the scheme of things but it all adds up I suppose"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes it all helps, the children will be thankful"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think my mom's church actually did the sponsor a child thing for while. but that was a long time ago"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "sounds like you are from a caring family"
+        },
+        {
+          "role": "persuadee",
+          "text": "haha more than some, less than others! "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it all really helps, it takes a community"
+        },
+        {
+          "role": "persuadee",
+          "text": "no doubt. children should have all the opportunity to thrive that they can. not their fault if they were born into tough circumstances"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you for your donation, have a blessed day"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, you too"
+        }
+      ]
+    }
+  ]
+}

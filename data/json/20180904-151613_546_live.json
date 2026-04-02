@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180904-151613_546_live",
+  "persuadee": "user_756",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 4,
+        "conscientious": 4.2,
+        "neurotic": 3.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.75,
+        "loyalty": 2,
+        "authority": 3.8,
+        "purity": 5.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm good. How is your day going?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "good. Would you like to donate to help save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't think I am currently able to give anything. "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what do you mean? why not?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Things are so tight at home that I can barely make things work as it is. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "seriously? You can't even donate 0-2 dollars for other kids?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not if it takes away from my own kids that are my responsibility. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "what about the kids that really need it though? why don't you think about them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well I am thinking about them. I don't really know what kids this is even going to though. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "but people donate all the time without knowing who it is going to"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well that seems silly. You wouldn't know if your money is going to a child or some random people's pocket. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "can you please donate? one of the children in this group is my child"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well that doesn't really legitmize the operation. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how about just a dollar?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would need to know what organization it was going to. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "here: Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "What percentage of the donation actually goes towards helping the children?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "one hundred percent; why would someone take that money for themselves?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Because all organizations take a percentage to pay for overhead costs. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "how about just 75 cents then?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I won't be contributing today ."
+        }
+      ]
+    }
+  ]
+}

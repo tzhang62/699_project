@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180825-044613_233_live",
+  "persuadee": "user_1479",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3,
+        "conscientious": 3,
+        "neurotic": 3,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 3.5,
+        "loyalty": 3.333333333,
+        "authority": 3.4,
+        "purity": 3.666666667,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 45,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello. Do you have children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, 2. You?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, but I do enjoy their company. Are you aware of the large amount of children in developing countries that could use assitance?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am. I tend to read news articles from aboard. BBC, ect. I read that their are quite a few places that could use help. "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes there are. Have you ever heard of the organization Save the Children and are you aware of what they do?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have heard of them, but have not looked into what they do. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well they have a presence in every continent except Antarctica. Domestically, they provide early education, literacy, and health and disaster preparedness programs.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "That's very interesting, sounds like they do good work. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are very renowned. Internationally, they are pioneers in health education and protection programs. They create long lasting results to save lives and the quality of those lives. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know anyone that has worked for them?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I do not know anyone personally but but they are easily contacted through their website. They are also involved in emergency response and global advocacy.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds like they do a lot of good for a lot of people around the world. Are you involved with them at all?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am not personally but I would happily volunteer my time for this organization. Have you ever donated to a charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have. I donate to my local charities, plus the United Way. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am very glad to hear that. Charity is very important and everyone should have a fighting chance in life. Is this an organization you would consider donating to?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I might. I wonder sometimes how much of the actual money that gets donated goes to helping people and not into the pockets of those running the charity. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "86% of expenditures for this organization go directly to program services. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Well that seems better than some I have read about. Have you ever donated to them?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have in the past. I believe they an amazing organization. How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I would donated to donate .50"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I appreciate that and so does Save the Children. Thank you so much. It truly will go to a good cause. "
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-005217_168_live",
+  "persuadee": "user_1195",
+  "donation": 0.3,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 3.4,
+        "conscientious": 4.2,
+        "neurotic": 2.6,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5,
+        "loyalty": 5,
+        "authority": 5.2,
+        "purity": 5.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 1,
+        "benevolence": 1,
+        "universalism": 3,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 3,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi there"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Please talk about donation to charity "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't give any donation to charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok please what you about children charity "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Children Charity gives Good education and Good Health."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok please help to children without parents and realtives"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok surely I will help to Children without parents and relatives. What you think about children charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "I already help children charity with WE CARE organization, How much you willing to pay?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have no idea."
+        },
+        {
+          "role": "persuadee",
+          "text": "If I pay 100$ to you, now say how much you willing to pay?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I pay fully. Anything else."
+        },
+        {
+          "role": "persuadee",
+          "text": "no, please talk until conversation end"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok What is your Name?"
+        },
+        {
+          "role": "persuadee",
+          "text": "My name is Franklin, what about you? "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "My name is Gail. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Where you from?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm coming from Virginia, What about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, I am from Arizona.. "
+        }
+      ]
+    }
+  ]
+}

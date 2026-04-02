@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-151602_271_live",
+  "persuadee": "user_483",
+  "donation": 1.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.4,
+        "agreeable": 4.4,
+        "conscientious": 3.4,
+        "neurotic": 2.8,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5.25,
+        "loyalty": 3.333333333,
+        "authority": 4.8,
+        "purity": 5.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "would you be willing to donate to save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes i would! $1.00 children are the future "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That sounds great.  Your donation will be directly deducted from your task payment.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Glad i could be of help!"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you usually donate to these causes  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I believe in working to help others. I come from a very traditional family and was taught to always help others"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thats great.  Every little bit helps.  Save the children is a great fund.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you have more detail about the cause you can share?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure,  They are a international non governmental organization that promotes children's rights"
+        },
+        {
+          "role": "persuadee",
+          "text": "Non governmental is even better in my opinion"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They also provide relief and  and support children in developing countries "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thats great! I have very close family in parts of the world that are less fortunate, my goal is to travel and help in anyway i can"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh that sounds great any chance I get you to double your donation.  Children are the future "
+        },
+        {
+          "role": "persuadee",
+          "text": "sure Ill donate up to $1.50!"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is so amazing!  This will help so much. Where is your family from?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Glad to help! My family originated in India, then migrated to East Africa and then to the US, I was fortunate to be born in the US however, My family keeps us very humble by sharing their stories and experiences"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh thats great well this money will go to help with Health education and safety for a child.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Well im glad to have been apart, even if its just a little- hopefully it adds up!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It does.  Thanks again for the 1:50 and it will be deducted from your task payment.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds good, This is my first time taking part in this so I wasn't quite sure how it works"
+        }
+      ]
+    }
+  ]
+}

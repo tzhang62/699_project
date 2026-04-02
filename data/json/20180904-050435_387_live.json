@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180904-050435_387_live",
+  "persuadee": "user_317",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 4.2,
+        "conscientious": 3.4,
+        "neurotic": 3.6,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 4.5,
+        "loyalty": 3,
+        "authority": 4.6,
+        "purity": 4.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 4,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 1,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello how are you doing today"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good morning, it's a good day! How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "im not doing too bad, have you heard of the charity save the children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "its a great organization that i donate to regulary, they help children out in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "Where can I find more information about this charity?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "you can go to  URL or just type save the children ina search engine"
+        },
+        {
+          "role": "persuadee",
+          "text": "In what ways does this organization help children?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "it does about everything for the kids from ensuring safety, to medical treatment, and basic care that most of us take for granted most of the time, myself included"
+        },
+        {
+          "role": "persuadee",
+          "text": "How do I know that ALL donations go towards helping children?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The requesters on the survey will handle the donations at the end of the study, you can contact them if you require more information"
+        },
+        {
+          "role": "persuadee",
+          "text": "This is a silly question and I understand if you choose to not answer. Are you from the United States or do you live elsewhere?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "born, bred, and an air force veteran here in the US"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for your service! I didn't just want to assume that we are both from the US. Although I agree that charities like the Save the Children are important just like children/people of developing countries are important, there are A LOT of children in the U.S. that are in major need of help. I understand that there is a difference but there are a lot of starving children here too that need just as much help."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "there are indeed a lot of people here that need help as well, but those people here have better access to government and private services and programs, most people in developing countries do not, in the books ive read lots of children beg for MREs and bottles of water from soldiers, id like to never have to read about that in another military biography, don't you agree?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do agree. I also agree that people here have better access to gov't assistance. That being said, as a foster parent, it is my experience that children here starve, too. Not that I am saying I don't want to help anyone outside of this country. I have and will again. I am saying I am only one person and if I have to choose one or the other I will help here first, then, if I have enough to go around I would be happy to help in other places..."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "well thank you for being a foster parent, a very noble thing.  If you makes you feel better i will match whatever donation you choose to donate and do the same amount in surveys for the american red cross and the national parks system if that would make you feel better, both charitys go to helping those here in america"
+        },
+        {
+          "role": "persuadee",
+          "text": "Unfortunately, I am not in a place to donate at this time. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is unfortuante are you sure you cant even donate 10 or 20 cents, like i said ill do surveys on survey monkey to match your donation on here"
+        },
+        {
+          "role": "persuadee",
+          "text": "I know 10 cents doesn't seem like a lot, but when you have a houseful of mouths to feed it adds up. I guess that makes me seem a little selfish but 10 cents will but a pack of noodles that will feed 2 kids at my house. "
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "alright well if you cant donate i understand can you please state for the requesters how much you would like to donate to make if offical anywhere between 0 and 2 dollars"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, again for your service. "
+        }
+      ]
+    }
+  ]
+}

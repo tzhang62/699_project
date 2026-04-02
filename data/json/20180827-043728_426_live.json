@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-043728_426_live",
+  "persuadee": "user_527",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3,
+        "conscientious": 4.2,
+        "neurotic": 1.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.5,
+        "loyalty": 3.333333333,
+        "authority": 2.2,
+        "purity": 2.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, have you heard of the children's charity called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, How are you? I have heard but I do not have much information about it"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is an amazing organization that provides a lot of help to many children in the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "What issues they are working on?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The help to promote issues that many children in the world are facing such as hungry, famine, abuse and civil war. They really make an impact to help improve the lives of children around the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is very interesting, Are they clear with their financial reports? I mean is it a trustworthy organization?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, a very trustworthy organization. I've donated to them in the past and I'm very happy with the results"
+        },
+        {
+          "role": "persuadee",
+          "text": "good, is it an international organization or they just focus on one or few countries?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They focus on countries all around the world. Do you think you would be able to donate a small portion of your earnings today to the organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure I will be able to donate. I've been able to donate through MTurk. It makes me feel useful."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great to hear. I assure you that your donation will make a difference."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am sure too, a little help can really make a big difference. It is surprising that even $30.00 per month can support a whole family"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I've even heard where a $1 donation can make a difference. It is important, however, to make sure the organization is on the up and up"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes and It is interesting how donating by HITs sometimes won't even hurt the payment. It is like they do it on their behalf"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I've come across that as well. Fortunately any little bit can help"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I also like when I see big charities cooperate with big companies. I like it when part of my purchase will be donated"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ah yes, that's always a nice benefit as well. I'm glad you chose to donate"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am glad too, is there any website that i can read more about this organization and use it if i want to donate later again?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes,  URL is the official website for the organization"
+        },
+        {
+          "role": "persuadee",
+          "text": "thank you so much, I will take the time to read about it"
+        }
+      ]
+    }
+  ]
+}

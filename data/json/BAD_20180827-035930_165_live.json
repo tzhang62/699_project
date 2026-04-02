@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "BAD_20180827-035930_165_live",
+  "persuadee": "user_804",
+  "donation": 3.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 3.4,
+        "conscientious": 3.6,
+        "neurotic": 2.6,
+        "open": 2.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5.5,
+        "loyalty": 5.333333333,
+        "authority": 5.4,
+        "purity": 5.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 1,
+        "benevolence": 2,
+        "universalism": 1,
+        "self_direction": 2,
+        "stimulation": 1,
+        "hedonism": 2,
+        "achievement": 1,
+        "power": 2,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "hi how are you"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i'm fine, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "know about the saving childrends charity?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes i know about children's charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "are willing to pay children's charity?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I will, Are you know about children's charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes i know that charity. That charity is very helpful to poor children's"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ok, are you donate any children's charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no i will not donate. but i plan to donate"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much did you donate children's charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i will plan to donate 2$"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh! its very useful for children charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "yes. are you plan to donate charity"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I like to donate charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "HOW MUCH YOU DONATE"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I like to donate $10."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok very nice. when you donate "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you very much to chat with me."
+        },
+        {
+          "role": "persuadee",
+          "text": "OK FINE CHAT WITH YOU"
+        }
+      ]
+    }
+  ]
+}

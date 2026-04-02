@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180828-150559_96_live",
+  "persuadee": "user_616",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 3.8,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 6,
+        "loyalty": 3.666666667,
+        "authority": 3.6,
+        "purity": 2.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 1,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 61,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, I would like to talk to you today about a Charity called Save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Wonderful, I have heard of it but don't know too much about it."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is wonderful work."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It really is, there are a lot of children that arre in a lot of need. they really need your support. "
+        },
+        {
+          "role": "persuadee",
+          "text": "How did you get involved with this organization?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well you can start by helping out today, I know we are both going to get a bonus today for this hit. but millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is horrible, what can I do?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Is there anyway that you could see fit to donate part of all of your bonus for this hit?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I will gladly donate all of my bonus."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thats fantastic, I will be donating mine as well"
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope many people do as it is a good thing to do."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Here is a website for you to look at later.  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you so much.  I will read about them."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They also have a very high percentage rating which is great"
+        },
+        {
+          "role": "persuadee",
+          "text": "Where is the organization based?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Its in The US but they help everywhere"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they receive a lot of donations?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They do but there is so much need. They helped Texas when the hurricane hit there."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is so wonderful, what devastation!"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you for donating"
+        },
+        {
+          "role": "persuadee",
+          "text": "You are welcome!"
+        }
+      ]
+    }
+  ]
+}

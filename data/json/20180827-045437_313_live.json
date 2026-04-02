@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180827-045437_313_live",
+  "persuadee": "user_1810",
+  "donation": 0.01,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4,
+        "conscientious": 3.8,
+        "neurotic": 2,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4,
+        "fairness": 3,
+        "loyalty": 2.333333333,
+        "authority": 4.4,
+        "purity": 4.666666667,
+        "freedom": 1
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 50,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 10,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "heyy. how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi there I am doing well. How about you today?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i am good here.. do you like to donate money in save the children concept?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well I do like to help kids."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "oh that the great...i am donating some of the money in this concept. how much do you want to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know anything about the STC charity?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " URL this is the website you can refer."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well it does look like they do really help."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yess. they do help very well. even i am not donating money without knowing about the concept..so what do you think to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well how much were you asking for?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i can not force you for the amount. i am going to donate $50 as off now"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well I  think I can donate some of my pay."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "can you please let me know the amount?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope the money will really help out if I donate."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes that is for sure. i am also donating my money on this surity only."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, I am sure I could give a little something."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that is good. approx how much?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Just to confirm it is for the charity Save the Children, right?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes. i already sent a link to you"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok would $. 05 help?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "nice to talk with you.."
+        }
+      ]
+    }
+  ]
+}

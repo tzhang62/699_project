@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-053544_897_live",
+  "persuadee": "user_748",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 4.4,
+        "conscientious": 4.4,
+        "neurotic": 3,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 4.75,
+        "loyalty": 2.666666667,
+        "authority": 4.4,
+        "purity": 4,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 4,
+        "power": 5,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! Good morning!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good morning!  How are you doing today?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am good! I am trying to get my friends and others to donate their payment from this task to Save the Children. Save the Children is reputable and every dollar they raise goes to feed families."
+        },
+        {
+          "role": "persuadee",
+          "text": "What else can you tell me about the charity?  Which countries do they work in?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children works for 18 countries in Africa, 5 countries in the Middle East and India and Pakistan. "
+        },
+        {
+          "role": "persuadee",
+          "text": "How much of a donation would one have to make to feed a family for a week?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "5.00 a week would feed one family for a week. Do you spend 5.00 a week on a coffee?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's crazy! I spend more than that on coffee every week!  "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Then would you be willing to donate all of the money you make on this hit to the organization? You could always donate more. It is our moral responsibility to help feed the hungry."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would do that"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's awesome! We are so lucky to live in a country where there is help available to us such as Medicaid, food banks and other organizations to help us. It is so unfair that any person in any country can go hungry,"
+        },
+        {
+          "role": "persuadee",
+          "text": "We really are.  We have SO many places to go to for help"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, we do. I hope that each of us can make a conscious decision to start donating some of our paychecks each week to help children and families around the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm going to tell more people about the charity"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is great!! That is what we need! Do you live in the United States?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I do"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Me too! I am going to Kenya in December and I may try to see if there is anywhere there that I can donate some money. Wait, I should just go through Save the Children since I know they are reputable."
+        },
+        {
+          "role": "persuadee",
+          "text": "I always prefer going through organizations I have researched to make sure they're reputable as well"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Exactly! Well, it was nice to meet you and thank you for agreeing to donate today!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, have a great day!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-032231_430_live",
+  "persuadee": "user_197",
+  "donation": 0.01,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 3.4,
+        "conscientious": 3.4,
+        "neurotic": 4.2,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 6,
+        "authority": 6,
+        "purity": 6,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi how are you"
+        },
+        {
+          "role": "persuadee",
+          "text": "good thanks.What about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " what do you know about this organization"
+        },
+        {
+          "role": "persuadee",
+          "text": "save th Children help kids in need around the world"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The Save the Children Fund, commonly known as Save the Children, is an international non-governmental organisation that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "They do an awesome labor "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " you donate for this children"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do sometimes whe I have extra money"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "very good for you "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes children should have access to healthcare and basics needs"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " this is the most important thing for them and to make some happy ones"
+        },
+        {
+          "role": "persuadee",
+          "text": "are you thinking about donate to the cause?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " I give each end of the year $ 100 in the help of these children"
+        },
+        {
+          "role": "persuadee",
+          "text": "It is very kind of you.Please spread the word on your family and friends"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " this is very important for my life and for my family to help not only our own people but also everybody who needs tons of help"
+        },
+        {
+          "role": "persuadee",
+          "text": "Specially kids in need.There are some living in very bad conditions"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "this is true"
+        },
+        {
+          "role": "persuadee",
+          "text": "Many of them lives on a war zone"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "there are needs for my help"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes.i am sure you can do more.there might be things you can cut from your budget"
+        }
+      ]
+    }
+  ]
+}

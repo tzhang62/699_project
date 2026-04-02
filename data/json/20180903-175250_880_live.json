@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-175250_880_live",
+  "persuadee": "user_532",
+  "donation": 0.75,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4.4,
+        "conscientious": 4.2,
+        "neurotic": 1.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5,
+        "loyalty": 5.666666667,
+        "authority": 5.8,
+        "purity": 5.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 5,
+        "achievement": 6,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 61,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello. Would you like to donate some money for some starving children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "sure I would be very interesting in donating to a charity that helps children."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "im leaning towards 0.30 cents for my donation. I feel that is a good amount to donate."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Are you sure you would not like to donate more?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Maybe 0.50 I would consider for a donation. I have to find out more about the charity."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "as long as they are legitimate and help children I will consider making a 0.50 cent donation to them."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I see. Would you rather not round it up to a dollar instead?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I might consider. But for now I am thinking about donating 0.50 cents as my donation to them."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I see. Donating 1 dollar would help feed twice as many children as 50 cents would."
+        },
+        {
+          "role": "persuadee",
+          "text": "how about if I do 0.75 cents. I will consider moving it up. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "75 cents seems like reasonable amount."
+        },
+        {
+          "role": "persuadee",
+          "text": "ok. i will donate 0.75 cents as my payment"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Very well. That is acceptable."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. That is the amount we compromise on. I accept 0.75 cents."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Very well. Is the 10 messages over yet?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think we got either 1 or 2 more to go. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In that case what should we talk about?"
+        },
+        {
+          "role": "persuadee",
+          "text": "just about how charities make us do good deeds."
+        }
+      ]
+    }
+  ]
+}

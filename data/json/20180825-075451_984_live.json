@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180825-075451_984_live",
+  "persuadee": "user_1465",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 4.2,
+        "conscientious": 3.8,
+        "neurotic": 1.6,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 5.75,
+        "loyalty": 2.666666667,
+        "authority": 4,
+        "purity": 3,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 2,
+        "achievement": 3,
+        "power": 3,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever considered donating to Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "helping children without parents is the most altruistic thing we can do"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They can't do it without help. They promote children's rights and provide much needed relief."
+        },
+        {
+          "role": "persuadee",
+          "text": "in my church we help people no matter their age, but children are special for us"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The donation would be 100% tax deductible too"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's right, how do you help children?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Nearly 5.6 million children die each year due to preventable causes. I help by giving money to them so that doesn't happen so often."
+        },
+        {
+          "role": "persuadee",
+          "text": "in one occasion trip to Latin America and there the situation is very sad, many children live in the street without anyone"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There are many different ways to help. You can make a one time donation, become a monthly donor, sponsor a child or even shop their catalog."
+        },
+        {
+          "role": "persuadee",
+          "text": "On what foundation can I sponsor?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The organization is called Save the Children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "This is,  URL  ??"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, but you can make a donation here today. "
+        },
+        {
+          "role": "persuadee",
+          "text": "yes, I will do it"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You just have to let me know how much. You can choose any amount from your payment. If you donate 50 cents, I will match that 50 cents as well."
+        },
+        {
+          "role": "persuadee",
+          "text": "What is my payment? I want to donate everything"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I believe your bonus is $1.70"
+        },
+        {
+          "role": "persuadee",
+          "text": "you make me feel sad :( it hurts me to see the picture of the children, I want to donate everything"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know it is sad, but be happy there is such a great organization that is trying to help and that you are making a difference"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's right, thanks for showing me the page, I will help many children, today I want to sponsor 3"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you want to donate on the chat today?"
+        }
+      ]
+    }
+  ]
+}

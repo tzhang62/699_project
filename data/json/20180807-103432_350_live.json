@@ -1,0 +1,228 @@
+{
+  "dialogue_id": "20180807-103432_350_live",
+  "persuadee": "user_620",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 2.2,
+        "conscientious": 3.6,
+        "neurotic": 2.8,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 1.6,
+        "purity": 1,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 3,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 39,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello, how are you!"
+        },
+        {
+          "role": "persuadee",
+          "text": "good how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Very well, thank you. The research team has asked me to collect donations for \"Save the Childen\". Everyone has given a bit. How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "What will my money be used for/"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The money is for a charity called \"Save the Children\". Everyone has given some money towards helping out. The researchers have put this together. "
+        },
+        {
+          "role": "persuadee",
+          "text": "what does save the children do?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good question. Many children are killed in intensly violent situations and the charity helps with these terrible situations."
+        },
+        {
+          "role": "persuadee",
+          "text": "that's really vague, I don't think I want to donate"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The money is helpful especially in war torn countries like Syria. Everyone else has given some. It would be the right thing to do."
+        },
+        {
+          "role": "persuadee",
+          "text": "I already donate to charity. I don't need to give more just because other people did."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand. So just give a small ammount. Buy a child a bag of chips. If you were hungry in a war torn country you would appreciate the gesture."
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't think junk food helps kids in war torn countries. This sounds like a scam."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The researchers put this together. The bag of chips was simply a metaphor. you can buy them a piece of fruit. It's the idea that we all have a global responsibility to donate a small ammount to help these children in disaster areas."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm skeptical about where the money is going. You've given me very little info, but plenty of guilt trips."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The researchers have given us all an opportunity to give a little bit of money to \"Save the Children\". They are a global charity helping children in war torn countries. A small bit from everyone goes a long way. It\\'s your choice, but everyone is going to wonder why you couldn\\'t spare a small bit. I believe you have a big heart though."
+        },
+        {
+          "role": "persuadee",
+          "text": "This doesn't feel right to me. I don't think I'm going to donate."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What exactly doesn't feel right? The fact that the researchers put this awesome opportunity together or that savesthechildren.org is a reliable charity helping children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "The info seems vague and sketchy. Sorry."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What kind of information would you like? I imagine just being able to help as a moral responsibility is enough. Everyone is part of the solution and we need you too!"
+        },
+        {
+          "role": "persuadee",
+          "text": "So far you've told my the money goes to buy chips for kids in Syria. If I wanted to be a part of the solution, I would contribute to an organization with a better plan."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Savethechildren.org helps provide food for children in war torn countries. The researchers have organized this effort. Everyone has given a little bit to help out. If a small donation is too much to ask please feel free to decline, but I imagine you to be a man of integrity."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will not be donating. Do some research next time."
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good sir this will be very disappointing to the other people. You are the only one who was not willing. Please help me understand?"
+        },
+        {
+          "role": "persuadee",
+          "text": "First, I\\'m not a \"sir\" and I\\'ve already given my reasons."
+        }
+      ]
+    },
+    {
+      "turn": 12,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are not impressed by  URL  You do not trust the research team?"
+        }
+      ]
+    }
+  ]
+}

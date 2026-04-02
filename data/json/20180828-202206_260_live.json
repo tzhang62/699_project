@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-202206_260_live",
+  "persuadee": "user_46",
+  "donation": 0.75,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 5,
+        "conscientious": 3.8,
+        "neurotic": 2.2,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 5.5,
+        "loyalty": 4.333333333,
+        "authority": 6,
+        "purity": 6,
+        "freedom": 1
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 1,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 1,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Think about a child, he/she doesn't have comfortable place to live.  He/She needs to worry about their meal everyday.  it is time we should give them a hand.  You only need to donate part of your payment to them and can make the different to them."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am willing to donate because I have a six-year-old and a baby boy due in 3 months. I agree with you. I am so thankful to God they are blessed with food and clothes and home but not all are."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know that some child in other countries they are facing the health issue.  So, I believe your donation will help to save their lives."
+        },
+        {
+          "role": "persuadee",
+          "text": "What kind of health issue are they facing?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are lack of medicine when they are sick.   They don't have money to see the doctor."
+        },
+        {
+          "role": "persuadee",
+          "text": "How much would they need to help them?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would say instead of eating out one night, you can save those money and donate to those children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes those meals do add up fast I realize. I feel guilty knowing how others in other countries are less fortunate."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "For me, instead of taking the bus for a short distant, I would take a walk and save those money and raise a child in another country.  I believe you can do it."
+        },
+        {
+          "role": "persuadee",
+          "text": "What charity that you know of needs help the most in other countries?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "How long have they been in business helping children out?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This non-profit organization has been established for years."
+        },
+        {
+          "role": "persuadee",
+          "text": "What services do they provide for children?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they are building them teh school"
+        },
+        {
+          "role": "persuadee",
+          "text": "Will thirty cents of a donation help them build it?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "More or less will also help. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I can make it $0.75 to help out this cause."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "once again, thank you for your donation.  :-)"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. I am going to donate $0.75 to Save The Children."
+        }
+      ]
+    }
+  ]
+}

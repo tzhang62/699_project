@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-181717_640_live",
+  "persuadee": "user_2007",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 5,
+        "conscientious": 4.2,
+        "neurotic": 1.2,
+        "open": 4.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 6,
+        "loyalty": 2,
+        "authority": 2.8,
+        "purity": 4.333333333,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 6,
+        "hedonism": 4,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 27,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hii"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "good are you going to make a donation"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am definitely thinking about it! How about you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am I'm going to donate 5 dollars"
+        },
+        {
+          "role": "persuadee",
+          "text": "5 dollars is a good amount! How much time do you think 5 dollars would be if I wanted to donate time?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm not to sure honestly"
+        },
+        {
+          "role": "persuadee",
+          "text": "What would you ballpark?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't understand"
+        },
+        {
+          "role": "persuadee",
+          "text": "Could you take a guess on how much t ime"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "maybe 2 hour's"
+        },
+        {
+          "role": "persuadee",
+          "text": "2 hours would be good. I will donate two hours of my time then."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that's a great idea"
+        },
+        {
+          "role": "persuadee",
+          "text": "What charity are you going to donate to?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "save the children is a great one!"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yeah and you"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would like to find one that has a focus on childhood cancer"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that's really good"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you! Just want to keep the children healthy and safe"
+        }
+      ]
+    }
+  ]
+}

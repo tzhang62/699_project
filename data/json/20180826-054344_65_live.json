@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-054344_65_live",
+  "persuadee": "user_753",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.2,
+        "conscientious": 3.6,
+        "neurotic": 2,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5,
+        "loyalty": 4.666666667,
+        "authority": 5,
+        "purity": 5,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 2,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 57,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be willing to donate your proceeds to the Save the Children organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Certainly as long as I know the donation will help the children "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is a fine organization.  I have done some research and the majority of the proceeds go directly into helping the children. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I would certainly be willing to donate then"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much are you willing to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I would be willing to donate $200"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is very generous.  Would you be willing to donate a bit more.  Say $500? From what I have learned, by donating $500, another organization will match the donation with a minimum $500 donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would certainly increase my donation if it would be matched since the majority of it is going directly to the children"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's wonderful!  So I can count on you for the $500 donation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes you can count on my donation"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much,  you have no idea how much this will help the children in need! "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you Glad I was able to help  this organization with my donation"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you have any friends or coworkers you might be willing to donate as well?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I could certainly ask some of my coworkers and tell them about the match if they donate at least $500 and tell them what a worthy cause it is."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Or how about an office pool to raise money?"
+        },
+        {
+          "role": "persuadee",
+          "text": "We really dont have a big office so I dont think an office pool would get very much in donations"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Ok, that makes sense.  Anything you could get in donations would certainly help.  It doesn't have to be a full $500 donation. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Alright I will ask my co-workers"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you again for your willingness to help with this wonderful organization!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Glad I was in a position where I was able to help"
+        }
+      ]
+    }
+  ]
+}

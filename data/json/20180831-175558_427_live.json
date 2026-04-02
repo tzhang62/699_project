@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-175558_427_live",
+  "persuadee": "user_1670",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 4.2,
+        "conscientious": 5,
+        "neurotic": 1,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 6,
+        "authority": 6,
+        "purity": 6,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 3,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "happy friday! do you have any fun plans this weekend?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Happy Friday to you too :) No I do not have any plans, just having a relaxing Friday. How about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I went to the movie theater earlier and now I am just watching tv while it rains outside. I am volunteering tomorrow morning."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like fun, What movie did you watch? I haven't been to a movie theater in years!"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I saw crazy rich Asians. it was pretty good. It was based on a book. I have to heard to bed early for volunteering tomorrow morning. Do you ever volunteer?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have heard of that movie, and even seen the trailer. I have volunteered in the past but I have been thinking of doing that again. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am active in Save the Children. Have you heard of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I haven't, tell me more about it!"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is amazing! I will have to check it out sometime. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am fdoing a 5k tomorrow with all proceeds going to the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is great, and it such a good cause for the Children. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is really rewarding to know you are making a difference. That would be generous of you to donate. You can have it deducted from your HIT."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I would love to donate, it would make me feel great to make some kind of difference."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Every penny counts! and for people that can't donate money they can donate their time. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is true, everyone can make a difference. I would love to donate because I hope someone would do the same for me. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "great point! "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes it sure is. :)"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "have a great weekend! Thanks again for your donation!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You have a great weekend too, and you're welcome. :)"
+        }
+      ]
+    }
+  ]
+}

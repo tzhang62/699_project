@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-152549_306_live",
+  "persuadee": "user_1683",
+  "donation": 0.03,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4,
+        "agreeable": 4.6,
+        "conscientious": 5,
+        "neurotic": 1,
+        "open": 4.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 6,
+        "loyalty": 2.333333333,
+        "authority": 2.2,
+        "purity": 2.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 63,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello, what is your opinion about charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It depends on the charity."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "todays charity is called save the children."
+        },
+        {
+          "role": "persuadee",
+          "text": "What is it and what does it do?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they help children around the world and in usa , do you want more details?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I would appreciate more details."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They help the children by providing them with food, clothes, medical care, shelter and school them."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know who the head of the charity is?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no i dont know him, but they are very transparent."
+        },
+        {
+          "role": "persuadee",
+          "text": "How much of every donation, percentage wise, go for administrative costs?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "10% usually, if some extra money is needed for casual events they take 15%."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's pretty high if you ask me.  Do you have numbers on how many children they help a year?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they helped last year 2 million children, they now are helping Hawaii with the hurricane ."
+        },
+        {
+          "role": "persuadee",
+          "text": "I didn't know Hawaii's kids were impacted.  What are they doing to help them?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "in this case they are helping everyone who is affected, They provide food and all kind of resources ."
+        },
+        {
+          "role": "persuadee",
+          "text": "So, it's not just kids they help?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no they help just kids but now they are helping everyone who is in Hawaii. i have to ask, are you willing to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I might be willing to donate a very small amount."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thank you for you kindness , if you want in the end of the survey you can donate."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate .03 cents."
+        }
+      ]
+    }
+  ]
+}

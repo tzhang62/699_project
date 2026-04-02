@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-221232_645_live",
+  "persuadee": "user_674",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4,
+        "conscientious": 4,
+        "neurotic": 2,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.4,
+        "fairness": 4,
+        "loyalty": 3.333333333,
+        "authority": 4.2,
+        "purity": 3.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 2,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello it's important to save the children and it most important charity. do  you agree"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't know that I'd say it's the most IMPORTANT charity, but it is an important one, yes."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "children are future and saving them should be priority"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, so how do we make them a priority?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "if children doesn't have a future no country can progress"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, and how do you plan to help to give children a future?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i think we should donate some money for this cause"
+        },
+        {
+          "role": "persuadee",
+          "text": "Can you tell me anything about this cause? What is their mission? What do they do? Who do they help (besides children)? Where are these children they're helping?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "the have a website  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "But you specifically are the one asking me to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes if you agree they same you donate I can donate also and it will be from task money"
+        },
+        {
+          "role": "persuadee",
+          "text": "but you can't tell me anything about the cause...that doesn't make me feel like what you're saying is truthful as in you're going to match my donation"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "this money goes for a cause one example is millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence"
+        },
+        {
+          "role": "persuadee",
+          "text": "Question, is it just for oversea's children?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no children in need all over the world. It's US based website please see"
+        },
+        {
+          "role": "persuadee",
+          "text": "You as a \"spokesperson"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "if you are interested we both can donate some money out of our task money"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I am interested in donating directly through the website that you directed me to - I'm not sure if you are aware, but they have several means of donating. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "that's fine. it's up to you"
+        },
+        {
+          "role": "persuadee",
+          "text": "Unfortunately, having to research the charity myself - seems like the better option. But, you are right it is a good cause and if you are serious I hope you still donate."
+        }
+      ]
+    }
+  ]
+}

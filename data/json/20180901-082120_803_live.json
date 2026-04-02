@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-082120_803_live",
+  "persuadee": "user_198",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 5,
+        "conscientious": 2.8,
+        "neurotic": 1,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 6,
+        "loyalty": 4,
+        "authority": 3.8,
+        "purity": 4,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 1,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how's your day going?"
+        },
+        {
+          "role": "persuadee",
+          "text": "not too bad yours?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good so far, been busy with HITs this morning which is a nice change for the usual weekend lull of HITs"
+        },
+        {
+          "role": "persuadee",
+          "text": "don't disagree with that.... at least it's cooled off a bit here anyway"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yea the weather is looking up today, might have to get out to a park or something fun today."
+        },
+        {
+          "role": "persuadee",
+          "text": "sounds like fun :)"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey have you ever heard about an organization called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no. haven't heard of them..... what do they do?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They help kids all over the globe in dire situations by providing relief and aid to them, they're pretty awesome!"
+        },
+        {
+          "role": "persuadee",
+          "text": "have you ever donated to them?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have a few times, through this HIT actually. At the end the researchers let us donate any amount of our task payment directly to the organization."
+        },
+        {
+          "role": "persuadee",
+          "text": "how much have you donated? I mean I can only afford a little otherwise I wouldn't be doing HITS...;)"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I usually donate just a small amount between like 10 and 30 cents, even just a small amount makes a big difference because there are so many of us each helping a small amount."
+        },
+        {
+          "role": "persuadee",
+          "text": "sounds like a good idea, you think $.10 is good enough?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It most certainly is - every bit is appreciated! The kids will benefit greatly from this as the researchers have been doing hundreds of HITs so it really does add up when everyone donates a small amount."
+        },
+        {
+          "role": "persuadee",
+          "text": "are you going to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm going to donate $.30 - today has been a good day for HITs so it won't kill me heh. And just think how many other pairs of people are making the same decision! "
+        },
+        {
+          "role": "persuadee",
+          "text": "I know I hope the researchers raise a lot of money through this..."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It'd be cool if they showed us at the end of the study how much has been raised so far, I'd really like that."
+        },
+        {
+          "role": "persuadee",
+          "text": "I know it would make all the people who did this HIT feel good unless their not really caring people then well..."
+        }
+      ]
+    }
+  ]
+}

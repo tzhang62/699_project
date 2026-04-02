@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-094620_889_live",
+  "persuadee": "user_1905",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 3.2,
+        "conscientious": 4.8,
+        "neurotic": 3.8,
+        "open": 4.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5.5,
+        "loyalty": 5,
+        "authority": 5.4,
+        "purity": 4.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 2,
+        "universalism": 3,
+        "self_direction": 3,
+        "stimulation": 2,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 2,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Happy Labor Day! Ever heard of an organization called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Happy Labor Day and yes I have! Its wonderful organization"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yea they are one of the better charities I've seen around. Did you know we can donate to them directly via this task?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, that is great! I can donate any amount "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yea at the end of the task it will let us select any amount from our task payment to donate directly to Save the Children!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, ok and is this where kids are located over seas in horrible living conditions."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yea they focus their efforts on children in particularly dire circumstances. A lot of their work is done in Africa."
+        },
+        {
+          "role": "persuadee",
+          "text": "Bless those childrens hearts, when can i donate to them. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Once we finish the chat it'll give us a short survey and than the donation option. I think I'm going to donate 50% of my payment to the kids, how much do you think you'll give?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I was thinking the same thing! "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great minds think alike! With enough of us giving it can make a huge difference in their lives."
+        },
+        {
+          "role": "persuadee",
+          "text": "Im sure it can and Now im even more interested in actually checking out the webpage."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You most certainly should check them out, I was happy to see how much of a % really goes to the children with this group. Some not-for-profits focus way too much on their CEO's paycheck for my tastes - but not this one!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You are right! its too easy for big companies to get away with it. It was great chatting with you. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It was nice chatting with you as well, glad to find someone of a similar mind set on these chat HITs. Yea when I heard about how much some of the management makes  at some charities it really boils my blood. They deserve a salary and all, but they shouldn't be making insane money at the cost of the charity"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, that is insane, Wish you a great one on Labor Day, enjoy the day. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's such a beautiful Labor Day, soon I plan to take my son out to the park and later I think we'll grill some food up outside. Do you have any plans for the day?"
+        },
+        {
+          "role": "persuadee",
+          "text": "How nice!! Unfortunately, I live in the south, and it has been and will be raining all day. So a good movie and good food is our plan now to spend the day. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Aw sorry to hear that, but at least you'll still have the good food! I hope you enjoy the day and maybe before it's over there will be a beautiful rainbow to cheer everyone up!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hopefully, but family time is what matters right, rain or shine! I actually love the rain, so for me its not that big of a deal. "
+        }
+      ]
+    }
+  ]
+}

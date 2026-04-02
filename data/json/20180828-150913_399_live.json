@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-150913_399_live",
+  "persuadee": "user_1432",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 4.8,
+        "conscientious": 3.6,
+        "neurotic": 3.6,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 4.5,
+        "loyalty": 3.333333333,
+        "authority": 3.2,
+        "purity": 2,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 3,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 29,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey! You should donate part of your payment to the charity Save the Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "What does Save the Children do? "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They help educate needy kids and help them with health care costs."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a good education. I will donate $1. "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome! The children will greatly benefit from that help!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Fantastic! I hope they do! Is it for children in the US or other countries? "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's a worldwide charity. One of the places they work is Syria, helping children who have been victims of all the terrible violence over there."
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh yes! It is horrible there! I hate to see and hear all that is going on!"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, there are so many needy children in the world. I wish there was more we could do to help."
+        },
+        {
+          "role": "persuadee",
+          "text": "Absolutely! But every little bit helps!"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Right! If you want to learn more about the charity, their website is  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you very much. I will check that out!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm glad you decided to donate to the charity. It's definitely a worthwhile cause."
+        },
+        {
+          "role": "persuadee",
+          "text": "Me too. Are you passionate about any other charities?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm a strong supporter of animal rights charities. What we do to them is just monstrous."
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree. I am very passionate about animal rights as well. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I always wish there was more we could do to fix all the problems in the world. Charities are great, but there's always so much more to be done."
+        },
+        {
+          "role": "persuadee",
+          "text": "It gives me hope knowing there are good people who care! "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Same here! The world's looking rough these days, so it's nice to see people who are trying to make things better."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes indeed! It's horrible what people do to each other!! There are more of us good people than bad people...I like to think :)!"
+        }
+      ]
+    }
+  ]
+}

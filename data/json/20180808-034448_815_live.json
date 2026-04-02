@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180808-034448_815_live",
+  "persuadee": "user_371",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 3.2,
+        "conscientious": 2.8,
+        "neurotic": 3.2,
+        "open": 2.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 3.5,
+        "loyalty": 4.666666667,
+        "authority": 3.8,
+        "purity": 3.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 2,
+        "universalism": 3,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2.5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there.  Have you ever thought about who the most vulnerable people are when a natural disaster strikes?  Or when there's political unrest?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is something I do not think about."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Actually, I'm really troubled by the answer.  In countries like Syria, 1000 children have been killed during the civil war.  Isn't that insane?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is terrible. I wish this wasn't true."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Seriously.  Adults often can't fend for themselves when there's a crisis, but children are especially vulnerable.  Do you think that if you could do something to help Syrian children or children in Indonesia, which just experienced an earthquake, you would?.  "
+        },
+        {
+          "role": "persuadee",
+          "text": "That would be something I would do, yes."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, me too.  Every day I watch the news and hear about victims all over the world and feel kind of powerless."
+        },
+        {
+          "role": "persuadee",
+          "text": "You have more power than you realize."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Can you elaborate.  How do you think people like us could help?"
+        },
+        {
+          "role": "persuadee",
+          "text": "We could either donate money or our time."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely.  There are so many charities out there but I\\'ve been researching one in particular called \"Save the Children.\"  All of the money they collect goes straight to helping children in war torn parts of the world and places that have suffered natural disasters."
+        },
+        {
+          "role": "persuadee",
+          "text": "I will have to take a look at the website."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Is there any information that I could provide you with.  I really believe in this organization and think it's worthwhile."
+        },
+        {
+          "role": "persuadee",
+          "text": "How long has the organization been around?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's actually been around since 1919, when it was founded by this woman in London right after World War I"
+        },
+        {
+          "role": "persuadee",
+          "text": "What is the womens name that founded it?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have to be honest with you.  I'm going to look that up.  Her name is Eglantyne Jebb."
+        },
+        {
+          "role": "persuadee",
+          "text": "Who runs the organization now?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, a woman named Carolyn Miles is the CEO.  Are you familiar with the organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I am not, but like I said. I will look at it in the future."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know I haven't given you that much info, but do you think you might want to donate part of your proceeds for this task to Save the Children?  It's a great NGO that is really making a difference in developing countries."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "dialogue_id": "20180903-160514_498_live",
+  "persuadee": "user_100",
+  "donation": 0.01,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.4,
+        "agreeable": 3.4,
+        "conscientious": 3.4,
+        "neurotic": 3.8,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 2,
+        "fairness": 3.75,
+        "loyalty": 4,
+        "authority": 4,
+        "purity": 2.333333333,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 44,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " \"How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2).\" "
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate $.10"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is an amazing charity could you please rethink the amount that you would like to donate?  I would like to thank you for the .10 offer"
+        },
+        {
+          "role": "persuadee",
+          "text": "How much do you suggest?  What amount have you personally donated?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have donated $2 personally.  I would like you to do half of what I have donated"
+        },
+        {
+          "role": "persuadee",
+          "text": "What makes this charity so personal to you?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is and how their donation is essential to help ensuring children's rights to health, education, and safety"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know how much of their donations actually go toward the children directly?  "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I apologize for not knowing that answer.  For more answers the website is  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "What are the options for donating?  Credit Card EFT?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Credit card are acceptible"
+        },
+        {
+          "role": "persuadee",
+          "text": "is this a monthly donation, one time, annual etc"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "one time donation"
+        },
+        {
+          "role": "persuadee",
+          "text": "are there any fees assessed?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "no fees assessed.  You can set up monthly donations if you would like"
+        },
+        {
+          "role": "persuadee",
+          "text": "What country will my donation be utelized in"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Mostly in Eastern Europe and Africa.  Very few go to United States"
+        },
+        {
+          "role": "persuadee",
+          "text": "Im not sure I would like my donation to leave the USA"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would like to ask How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)."
+        },
+        {
+          "role": "persuadee",
+          "text": "As of right now, Im only considering $.10, but I would consider more if the donation could be used to benefit children in my home country"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "United states is not a developing country."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok.. I will make my donation for the amount of $.10 USD"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "please accept my donation. Thanks"
+        }
+      ]
+    }
+  ]
+}

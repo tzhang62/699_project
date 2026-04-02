@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180825-075658_709_live",
+  "persuadee": "user_146",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 2.6,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 6,
+        "loyalty": 3.333333333,
+        "authority": 2.2,
+        "purity": 2.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 52,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! How are you doing today? Would you be interested today in making a donation to a charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Which charity would that be?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The charity we're taking donations for is save the children!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've seen a lot of commercials about them, but never did a lot of research about them."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are actually really great. They provide help to children all across the globe and stand up for children's rights."
+        },
+        {
+          "role": "persuadee",
+          "text": "I know some charities only give a small percentage of donations to children and the rest go to their employees wages. Do they?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I thought that too at first, but luckily save the children is a non-governmental charity, so no one is sticking their hands into the pot."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thats good, I see they are ready to help out with the hurricane in Hawaii for the kids."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes! You have to think about how helpless children can be. Every penny can make a huge difference even if it doesn't feel like it."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you regularly try to help the organization yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't personally work for save the children, but I myself have donated several times to the charity. I feel confident that my money goes to the right places."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I like to help whenever I can when it comes to children. They are helpless."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great! So do you think you'd be willing to make a donation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you make donations on line or mail it in?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You can actually donate directly"
+        },
+        {
+          "role": "persuadee",
+          "text": "Where, on their website?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm sorry my last message was cut off. You can actually make a donation directly from this task!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, I would like to. Maybe ten dollars I can do."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That would be an incredible donation that could really go a super long way for save the children!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, I will definitely help out."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much for your generosity. On behalf of Save The Children, THANK YOU! you should be prompted on a following screen to donate and you can enter your donation there :) Have a great day!"
+        }
+      ]
+    }
+  ]
+}

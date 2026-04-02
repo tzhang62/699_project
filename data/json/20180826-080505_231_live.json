@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-080505_231_live",
+  "persuadee": "user_1074",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3,
+        "conscientious": 3.8,
+        "neurotic": 3.2,
+        "open": 2.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.4,
+        "fairness": 2.75,
+        "loyalty": 5,
+        "authority": 4.4,
+        "purity": 2.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 5,
+        "benevolence": 2,
+        "universalism": 3,
+        "self_direction": 5,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 4,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 4,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You care for children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i do very much yes"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's very commendable"
+        },
+        {
+          "role": "persuadee",
+          "text": "i think we should all care for children"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you like to help them out?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I would be interested in doing so"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Could you make a small donation of 25 cents?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes that is an amount I feel comfortable with."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That would be great, It's to the Save the Children charity and it goes a long way."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is a good charity it makes me happy to donate"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are a good person my friend"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for your kind words."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome.. How do you end this study."
+        },
+        {
+          "role": "persuadee",
+          "text": "I hope my donation helps a lot of people."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It will everything helps"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes it is good to try and help in any way possible"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It certainly is"
+        },
+        {
+          "role": "persuadee",
+          "text": "Helping people makes people feel good"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes it does and thank you for the donation"
+        },
+        {
+          "role": "persuadee",
+          "text": "It was my pleasure"
+        }
+      ]
+    }
+  ]
+}

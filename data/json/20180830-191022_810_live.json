@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180830-191022_810_live",
+  "persuadee": "user_2225",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1,
+        "agreeable": 3.8,
+        "conscientious": 2.2,
+        "neurotic": 1.8,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 1,
+        "purity": 2,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 1,
+        "achievement": 1,
+        "power": 1,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 76,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Catholic",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hey :) Today I\\'m representing an organization called \"Save the Children\", an international group that aims to provide aid to children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Save them from what?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "from poverty and from disaster mostly. If you choose to donate money, it goes to providing food to impoverished children"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can think of a lot more worthwhile charities."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That may be true, but Save the Children has been recognized as reliable by charity rater. Additionally, this one has a high percentage of money raised going directly to helping support the cause. hundreds of thousands of children are dying every week due to lack of food"
+        },
+        {
+          "role": "persuadee",
+          "text": "There are three kinds of charities I never donate to:   children, diseases and veterans"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Maybe this could be an exception for you then? I can understand your reasoning, but famine is a huge problem especially right now. More crop harvests are failing reducing the already low amount of food to near-nothing"
+        },
+        {
+          "role": "persuadee",
+          "text": "Maybe thats nature limiting overpopulation."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "True, although higher populations in famine-ridden countries are necessary. There needs to be more people that are able to farm. Additionally, it's good karma. Every cent helps"
+        },
+        {
+          "role": "persuadee",
+          "text": "my cents go to worthwhile charities not the ones in those three categories."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's understandable. What would you consider a worthwhile charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Homeless shelters, food pantries, environmental stuff...."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Food pantries? A lot of food worldwide comes from countries such as Zimbabwe or Haiti (countries that work with Save the Children). Right now there's famine, but by donating it will ultimately increase the worldwide food, and reduce the need for food pantries as a whole. Even though it's marketed at children, it's moreso helping the areas that have a high child poverty rate"
+        },
+        {
+          "role": "persuadee",
+          "text": "There are too many children.  "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Makes sense, but countries like Italy or Japan are experiencing a population shift. Even in countries like USA and France, more doctors and scientists are retiring than graduating. So we need kids to supplement all of those areas"
+        },
+        {
+          "role": "persuadee",
+          "text": "There are probably less doctors because the education is expensive not because there aren't enought children"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In France tuition is not as expensive as in USA. There is a lack of population from 18-24, and there's even less of a population below 15. In Japan, the birthrate is low so keeping children is key as the population retires more. Children are the future work force, and help countries run economically and socially. By supporting this charity you would directly be supporting your future"
+        },
+        {
+          "role": "persuadee",
+          "text": "It sounds like nature is taking care of overpopulation.  I applaud that."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "A lot of the time it isn't necesarrily overpopulation. In the case of Syria, there's a widespread civil war. Within the first quarter of 2018, over 1000 children were murdered by both sides. Save the Children has a mission to get as many children out of there as possible, because their heads are being used as trophies. It's sick and financial donation is the best way to help besides going there yourself"
+        },
+        {
+          "role": "persuadee",
+          "text": "Maybe the war is taking care of overpopulation.  Perhaps I should rethink my opinion on war."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's understandable. So you're not interested in donation at all? To help keep children save from harm"
+        }
+      ]
+    }
+  ]
+}

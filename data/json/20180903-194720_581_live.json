@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-194720_581_live",
+  "persuadee": "user_534",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 4.2,
+        "conscientious": 3.4,
+        "neurotic": 3.2,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 6,
+        "loyalty": 2.333333333,
+        "authority": 3.4,
+        "purity": 2.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello. How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "im ok"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am glad you are doing okay. Have you ever donated to a charity before?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i have donated"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "May I ask what charity in the pass you have donated to?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i donated to St Judes childrens hospital"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is great! Thank you for your donation to St Judes children hospital. Have you ever heard of Save the Children foundation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no i have not"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "how old is this organization"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is fairly young but every new supporter and donation helps it grow each and everyday."
+        },
+        {
+          "role": "persuadee",
+          "text": "how much money have they raised so far"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team will collect all donations and send it to Save the Children. The Save the Children fund than distributes any donated money towards feeding, clothing, and educating those children.  URL will have more information about the collected money to aid those children. What do you think? "
+        },
+        {
+          "role": "persuadee",
+          "text": "i like the idea. are you going to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I most deferentially have! Even the smallest donation will indeed help a lot of children and their families. if you are interested you could choose to donate $0 or $2, followed by a short survey about your experience."
+        },
+        {
+          "role": "persuadee",
+          "text": "ok i would like to donate $1"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That sounds great! Soon you will be moved toward the donation screen. Sound okay?"
+        },
+        {
+          "role": "persuadee",
+          "text": "great thank you"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are welcome! Make sure to take some time and visit  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "i will to make sure they are legitimately using the money"
+        }
+      ]
+    }
+  ]
+}

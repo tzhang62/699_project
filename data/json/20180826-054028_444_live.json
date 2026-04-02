@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-054028_444_live",
+  "persuadee": "user_147",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.4,
+        "agreeable": 5,
+        "conscientious": 4.4,
+        "neurotic": 2.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.6,
+        "fairness": 6,
+        "loyalty": 2.666666667,
+        "authority": 3.4,
+        "purity": 2,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 51,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good Morning! How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am good.  It's really nice outside where I am so I am sitting outdoors. How are you"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh, that sounds nice. I am well. It looks nice here today as well. What are your plans today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have to go to work at 11:30-6.  But its ok, I work every Sunday.  So we are supposed to chat about a children's charity.  What are your feelings? "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I was just reading about the charity myself. I was going to make a plea and ask if you would be willing to donate to Save the Children. It helps kids in need. I would hate to think a child would die with no food when I could ask people to help. Can you donate part of today's pay? Even a bit?"
+        },
+        {
+          "role": "persuadee",
+          "text": "It's so sad to me that anyone should go without food in our modern world.  So I would definitely be willing to help.  "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I agree, it is sad. That is great that you can help! How much of today's pay can you give? Also, please include the $ sign with your pledge. Thank you!"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think the bonus of today is 2 dollars so maybe if we both give half of it?  That is at least something.  I only wish that our Government would help the poor more than they do.  What do you think? "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would love to help as well. Can you pledge with the $ sign in your next reply. Also, I agree, the gov't should do more. And thanks for asking me too."
+        },
+        {
+          "role": "persuadee",
+          "text": "So lets agree we both can give $1 of of bonus. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would say that is a wonderful idea. If you are willing to give then I will too!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Nice!!!  It's not a huge amount but unfortunately I have expenses and 2 kids of my own to support.  Do you have kids? "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I do. I could not imagine having to watch any child suffer, much less my own. Have you visited the Save the Children website?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not visited the site but I have heard of them before.  I am one of those people who cant watch the commercials of the suffering kids or pets.  It really upsets me "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I looked at the site. Have you heard about the recent storms/flooding in Hawaii?"
+        },
+        {
+          "role": "persuadee",
+          "text": "A little bit but not much.  I have been following politics and things are going crazy.  I am hoping that things will change soon. "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, it looks like the STC is already to help the children there. I am amazed by their swift response. Isn't it really great!"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is great that they are there helping.  Maybe they learned something from the mess in Puerto Rico.  The conditions there were really bad but the US gov really dropped the ball on helping. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I am sure that is it. I have to thank you again for your $1 donation. It will go to great use I am sure. Do you have any questions about the charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Not really.  I truly believe that most charities are so needed in these times when the governments and the corporations aren't being super charitable.  I do like to look and see what the overhead is of the charities to see that the CEO¡±s aren't being overpaid "
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "dialogue_id": "20180901-201717_518_live",
+  "persuadee": "user_139",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.4,
+        "agreeable": 4.8,
+        "conscientious": 3.6,
+        "neurotic": 2.4,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 4.5,
+        "loyalty": 2.666666667,
+        "authority": 4.2,
+        "purity": 3,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 5,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2.5,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 7,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi there!"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey I'm here to ask you if you are willing to donate lets say $10 from a program called save the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "What information can you give me about the program? What is it's goal?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "well it's a program for US children from the poorest families"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh fantastic so it helps children here in the US!  Is it for food?  Education?  Medical Needs?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "all of it, but if many people go for this, it doesn't even need to be $10, just whatever you like to give\\\\"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you know what exactly the money goes for in regards to the children?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "childrens rights, relief (hunger) and support"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, perfect.  Would love to donate.  Is it a non-profit?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes of course as it should be"
+        },
+        {
+          "role": "persuadee",
+          "text": "Agreed.  Is my donation tax-deductible?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "wow, I was afraid of that question, i'm not sure"
+        },
+        {
+          "role": "persuadee",
+          "text": "I appreciation the honesty.  I would like to donate $2."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yeah that's very kind of you, thank you. may I ask if you are male or female?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am female."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Females are often more gently when it comes to children, do you agree?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, the motherly instinct in us."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm male, but I of course love my children more than anything but I do understand this"
+        },
+        {
+          "role": "persuadee",
+          "text": "It is incredible how much they capture our hearts and how fast it goes.  I always try to help causes for children."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "okay, so you agree to donate $2 for this purpose?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I am happy to donate $2."
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you, and for your information, to learn more I will give you the website"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180808-073746_228_live",
+  "persuadee": "user_181",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 5,
+        "conscientious": 4.2,
+        "neurotic": 3.4,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 5.5,
+        "loyalty": 2,
+        "authority": 2.8,
+        "purity": 1.666666667,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 24,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We're talking so that I can ask you to donate a portion of your payment to Save The Children"
+        },
+        {
+          "role": "persuadee",
+          "text": "What does Save the Children do?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It helps children in Indonesia that are in homemade camps and earthquake stricken areas."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a good charity. How much of the charity donation goes directly to helping them?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "9 out of every 10 dollars... a good percentage for a charity organization"
+        },
+        {
+          "role": "persuadee",
+          "text": "What kind of services do they offer to the children? Do they have staff or volunteers that go over to help directly, or do they just send supplies?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They have their own aid workers for certain projects, and other projects are about supplies.  They have aid workers that help in disaster, but they also send food baskets to kids in war zones.  There are several different relief programs their money goes to."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would be willing to donate 1 dollar "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's excellent.  Your donation will be pulled directly from your task payment.  The research team is sending all the donations directly to Save The Children.  Do you have any other questions since we have to do 10 messages each for the task?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do not have any more questions"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Cool.  Thank you for donating a dollar.  I like supporting children's charities, and I like when other people do.  How much mturking have you done today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I've just started for the day so I've only done 1 other task so far. How about you?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This is 3rd task for the day.  I haven't been on long either.  I've only been doing this about a month.  You?"
+        },
+        {
+          "role": "persuadee",
+          "text": "A little over a month. I just hit 500 a couple of days ago."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Nice.  I had a 1c hit that you could do a lot of times, so I used it to boost my numbers.  I'm a little over 1000.  I'm doing $5-10 a day roughy."
+        },
+        {
+          "role": "persuadee",
+          "text": "Same here. I usually try to keep my tasks at 50c and above. I'm paranoid about doing a lot of small hits and getting hundreds of rejections lol"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I use HitForker (look it up).  I set my tasks for 50c or higher and pluck them from there to go into my Panda thing.  There's a ton of browser extensions and sites to help.  Facebook groups too.  Thank you for donating $1 to this.  When you send your 10th message, I'm sure it will give you the option to do that. :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "I use HITscraper. Nice talking to you."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-063835_981_live",
+  "persuadee": "user_608",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3.2,
+        "conscientious": 3.2,
+        "neurotic": 3.4,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.5,
+        "loyalty": 4.333333333,
+        "authority": 3.8,
+        "purity": 5,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 40,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello, do you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Donate? Donate to what? "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "donate to charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I usually do not donate to charities. Do you represent a charity?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes, why you dont  donate to charities? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Transparency. Or the lack thereof. I don't know how the charity will use the money."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "i understand you, i have to say that the charity i represent does have transparency."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. Please tell me about your charity and I'll decide if it's good enough for a donation."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "the charity is named save the children, they help children all around the world and in usa."
+        },
+        {
+          "role": "persuadee",
+          "text": "Save the Children? I've never heard of it. Is it well known? "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes they help millions of children every year."
+        },
+        {
+          "role": "persuadee",
+          "text": "How do they help these children? I need to know much more before I donate."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they see who needs more help and they buy them clothes, food , provide shelter and take them to school."
+        },
+        {
+          "role": "persuadee",
+          "text": "There are many organizations that do that kind of thing. Why is Save the Children worth my donation?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they do everything with open papers, they now are helping Hawaii with the hurricane, providing them with food,clothes, everything else."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. I understand that Save the Children is trying to help, but I still am not convinced that they are worth my money. I can give to other organizations."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "so you will not donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't really want to give money to an organization that I don't know much about. I don't think my money will be used well. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "ok, thank you for your answer"
+        },
+        {
+          "role": "persuadee",
+          "text": "Were you planning to donate to Save the Children? "
+        }
+      ]
+    }
+  ]
+}

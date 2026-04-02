@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180830-200148_992_live",
+  "persuadee": "user_247",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 5,
+        "conscientious": 4,
+        "neurotic": 4.2,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 5.75,
+        "loyalty": 2,
+        "authority": 4.2,
+        "purity": 5,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 4,
+        "power": 5,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 1.5
+      }
+    },
+    "demographics": {
+      "age": 20,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you want to help the less fortunate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Absolutely, I believe its important to give back whenever your able to do so."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. Save The Children help a lot of people around the world. Have you heard of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I have heard of it I think its actually called \"Feed the children\" its so sad to see how many children aren\\'t able to just get a clean cup of water."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The organization I am asking for a donation today is Save The Children. Do you want to know more?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes! I would love to learn more about the organization."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They help with health, education, safety, and more."
+        },
+        {
+          "role": "persuadee",
+          "text": "That Is wonderful! are these children from a third world country? I live in the US "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Someday we hope to help here to but for now they are from other countries, even as close as Guatemala."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is wonderful! I would love to help the children in Guatemala. Do the organization have a website or gofund me so for the future I could donate ?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How about donating today? It does not take very much."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes sure! Do I need to use my bank card? or paypal?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Paypal is preferred due to safety. But how much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can do 57cents from my paypal "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Is that the most you are willing to donate at this time? Even twenty-five cents more will help."
+        },
+        {
+          "role": "persuadee",
+          "text": "Im sorry that\"s all I have in my current bank account "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's ok. In the future you can donate more if you want. So 57 cents is what you want to donate at this time?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes I would like to donate the 57cents"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you for helping Save The Children."
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay no problem! I wish I could donate more. I truly do "
+        }
+      ]
+    }
+  ]
+}

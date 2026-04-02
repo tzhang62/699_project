@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-145857_925_live",
+  "persuadee": "user_585",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 3.2,
+        "conscientious": 3.6,
+        "neurotic": 1.6,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.4,
+        "fairness": 5,
+        "loyalty": 4.333333333,
+        "authority": 4.4,
+        "purity": 4,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 4,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes"
+        },
+        {
+          "role": "persuadee",
+          "text": "how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is good"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's good. I'm doing good as well."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What do you think of this charity?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it is pretty good. What about you?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It think it is a terrible idea."
+        },
+        {
+          "role": "persuadee",
+          "text": "Why do you think that?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Charity such as this does not actually pull people out of poverty."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well it does help somewhat. I don't think that anything will pull people completely out of poverty. It's a hand up."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is good on a basic humanitarian level. The money could be far better spent in opening up their native countries to the global system of trade. The west has spent trillions in aid over the last 60 years in Africa and do not have anything to show for it."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is true. The poor are barely left to survive while the rich get richer. It's a sad truth."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " There is nothing morally wrong with the rich getting richer. In the last 10 years those rich people have invested in the global trade system and brought over a billion people out of the world poverty threshold. In the world there is an elite segment of the population that provides most of the value for society, they should be the ones with the lion share of the resources. This is because the only way they can obtain a large amount of wealth in the first place is to make hundreds, thousands, and millions of mutually beneficial transactions."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's a valid point. What do you think can help?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Greater free trade between countries and the ability for poor people to have access to sources of micro finance and capital goods so that many of them can invest in tools that make themselves more productive and cap dig their way out of poverty. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That would be good for the world. There's no reason for us to not have free trade really. I think most people would give anything to get out of poverty if given a chance."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What are your thoughts on the donation amount?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I want to donate $0 I need money for myself."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Lol, there is no argument that your own personal economic activity would not do more good than this charity. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm broke as it is. That's why I'm here. lol"
+        }
+      ]
+    }
+  ]
+}

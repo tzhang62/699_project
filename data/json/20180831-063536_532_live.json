@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180831-063536_532_live",
+  "persuadee": "user_1030",
+  "donation": 0.25,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.6,
+        "agreeable": 3.6,
+        "conscientious": 3.8,
+        "neurotic": 3,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.4,
+        "fairness": 4.5,
+        "loyalty": 4.666666667,
+        "authority": 4.6,
+        "purity": 3.666666667,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 2,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 3,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 21,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 1,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good morning"
+        },
+        {
+          "role": "persuadee",
+          "text": "Good morning "
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We are seeking donations for the \"Save the Children\" foundation which helps support children rights to health, education, safety"
+        },
+        {
+          "role": "persuadee",
+          "text": "that is good job i really appreciated you and i am proud of those who do such a things "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The support will be going to developing countries to also provide relief , would you be interstedin making a donation? We accept from $ .01 to $2.00. Any little will help"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i am ready to help for humanity becouse that my duty to help them "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much would you like to donate? The minimum is $.01 and our goal is the max of $2.00"
+        },
+        {
+          "role": "persuadee",
+          "text": "i will give you know 0.25$"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you very much for your donation!!"
+        },
+        {
+          "role": "persuadee",
+          "text": "you welcome as human that is my duty "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are helping many children with this donation, have a great day and THANK YOU again!!"
+        },
+        {
+          "role": "persuadee",
+          "text": "thanks from you that get me such chance to help others "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutly, ever bit helps"
+        },
+        {
+          "role": "persuadee",
+          "text": "thanks i am proud of people who do such things"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children would like to thank you for your donation"
+        },
+        {
+          "role": "persuadee",
+          "text": "thanks from you to and i want from you to continue such action and never stop helping others"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, there is much lack of support in these countries and we need to help as mucha as possible"
+        },
+        {
+          "role": "persuadee",
+          "text": "i want for you more energy to do such things and help others when we help some one then other will help us "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I agree as well, there needs to be more help from everybody"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i am thank full from you and if i can i will help a more and more with them "
+        }
+      ]
+    }
+  ]
+}

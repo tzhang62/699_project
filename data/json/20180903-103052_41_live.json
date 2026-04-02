@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180903-103052_41_live",
+  "persuadee": "user_1586",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 5,
+        "conscientious": 4,
+        "neurotic": 2,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 5.5,
+        "loyalty": 2.666666667,
+        "authority": 2.6,
+        "purity": 2,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 6,
+        "power": 6,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 30,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm well, thank you! How are you doing?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good, do you have any holiday plans?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Only to relax! My significant other has to work today. What about you?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Going to a bbq later"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds fun! Do you have a favorite BBQ food? I live for pasta salad."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I like steak.  I really like everything :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have a really great recipe for ribs on the grill. Man, now I'm getting hungry! "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "speaking of my overindulgence, have you heard of a chrarity call Save the Children? They help children across the globe and locally too."
+        },
+        {
+          "role": "persuadee",
+          "text": "I have heard of them. Notably from the various people canvassing the streets to get donations. Do you work for this organization?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am just trying to get donations for them.  It is such a good cause."
+        },
+        {
+          "role": "persuadee",
+          "text": "What exactly does the charity do for the children?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Millions of Syrian children have grown up facing the daily threat of violence. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. This charity helps save them with food, education, and clothes"
+        },
+        {
+          "role": "persuadee",
+          "text": "What kind of clothes do they provide? Is it brand new, or do they use donations?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not realy sure here is their website for more info:  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "How long have you been helping them get donations?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Only a week or two.  Would you like to make a small donation?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I can help out with a small amount. "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Anything helps.  How much can I put you down for?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Is a dollar too small?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great.  Have a great day."
+        },
+        {
+          "role": "persuadee",
+          "text": "You too! Thanks!"
+        }
+      ]
+    }
+  ]
+}

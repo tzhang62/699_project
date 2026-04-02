@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-004112_585_live",
+  "persuadee": "user_2181",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.4,
+        "agreeable": 4.2,
+        "conscientious": 2.6,
+        "neurotic": 4,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 5.75,
+        "loyalty": 2,
+        "authority": 1.8,
+        "purity": 5,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 4,
+        "stimulation": 1,
+        "hedonism": 2,
+        "achievement": 1,
+        "power": 1,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4.5
+      }
+    },
+    "demographics": {
+      "age": 59,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Other",
+      "income": 2,
+      "religion": "Protestant",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, would you like to danate to \"save the children\"?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't know. What kind of organization is that?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Which countries does this organization work in?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they are currently working to help children in Rohingya, myanmar, and in the united states"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they help the refugees in Myanmar?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes they do, they recently went on a fact finding mission and discovered that:Widespread and systematic attacks on the civilian population in Rakhine, Kachin and Shan States, which amount to crimes against humanity and war crimes, and possibly genocide perpetrated against the Rohingya. In renewed violence in Rakhine State since August 2017, children were subjected to, and witnessed, serious human rights violations including killing, maiming and sexual violence."
+        },
+        {
+          "role": "persuadee",
+          "text": "Have they been able to do anything to put a stop to this terrible violence?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is calling on the UN Security Council to refer Myanmar to the International Criminal Court without delay"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's good. Overall, what are their results? Are they able to help many children? Do they make a meaningful difference?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, they've reached a total of 155 milion children across the globe. including  237,00 in the US alone"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's very encouraging! But I have heard of some allegations of terrible acts, including trafficking of children, made against some charities. Have any accusations been made against Save the Children?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Not tto my knowledge, if you have any questions or concerns, the CEO and Chairman have direct contacts availabe on their website"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's very good. What ages of children does Save the Children help?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "All ages from babies to teens"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they build schools, or otherwise help children to get an education?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "they work in 120 countries helping the most vulnerable, hardest-to-reach children. Through pioneering health, education and protection programs, they create lasting, life-changing results."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do they spend a lot of money on administrative costs, or does most of it go to help the children?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "theres a breakdown of their financials on their website under the \"annual report\" tab"
+        },
+        {
+          "role": "persuadee",
+          "text": "How long has Save the Children existed?"
+        }
+      ]
+    }
+  ]
+}

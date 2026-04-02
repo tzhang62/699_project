@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-143255_249_live",
+  "persuadee": "user_800",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 4.8,
+        "neurotic": 1.2,
+        "open": 4.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 6,
+        "fairness": 6,
+        "loyalty": 2.666666667,
+        "authority": 4.8,
+        "purity": 2.666666667,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 1
+      }
+    },
+    "demographics": {
+      "age": 28,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi have your head of the children saves?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I have not. Please tell me about it"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is an organization that promotes children rights, provides help and support in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "What countries are helped through this organization? "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Countries all over the world for example Africa. Children need our help to be healthy and taken care of and a dontation on your part would put is one step forward in completing this goal!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Approximately how many children per year receive help?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Millions. Millions. Just $1.00 could help tramendously. In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence. If we had more help by people like you. These things could be avoided."
+        },
+        {
+          "role": "persuadee",
+          "text": "Are there different tiers of donations? "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "All of the dontations go toward one cause. Some people donate 100$ and some only donate $1.00. I'm asking you, instead of buying that purse or clothing item, spend it on helping children in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "How do I donate?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team will collect all the donations, you just have to say how much you want to donate"
+        },
+        {
+          "role": "persuadee",
+          "text": "How am I charged for donations?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The amount of the donation will be taken out of your task payment"
+        },
+        {
+          "role": "persuadee",
+          "text": "I see  thank you for your information. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your welcome! Thank you"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate 10 cents."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you. Our team will collect that and you will be helping children in need."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you for your time "
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No problem thank you"
+        },
+        {
+          "role": "persuadee",
+          "text": "Have a good evening"
+        }
+      ]
+    }
+  ]
+}

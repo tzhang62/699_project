@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-182047_49_live",
+  "persuadee": "user_689",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 2.2,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5,
+        "loyalty": 5,
+        "authority": 5,
+        "purity": 3.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Great! I have been research the Make-A-Wish foundation. Are you familiar with it?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great! Yes, I am familiar with them. Are you familiar with Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have heard of it but don't know much about what they do. will you tell me?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I would love to. Save the Children helps to ensure children's rights to health, education, and safety. Is this something that you care about?"
+        },
+        {
+          "role": "persuadee",
+          "text": "that sounds meaningful. How involved are you in the organization? i am about to donate to make-a-wish and hope you will too."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am in charge of communications. I help spread the word about our organization and encourage people to donate. I would donate to make-a-wish. Would you donate to Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will. I will do $10 to both. I am somewhat of a tight budget, but I always make room for good causes."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you very much. The children will appreciate it. Do you donate to charities often?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do. I focus on kids and animals. Make a wish is really cool. Lots of celebrities get involved. John Cena has granted 400 wishes!"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow! John Cena is amazing. You can't see him - ha ha. Save the Children has celebrities too. Bill Nye the Science Guy helps educate the children."
+        },
+        {
+          "role": "persuadee",
+          "text": "I love it when celebrities bring attention to causes. Really gets the public's interest. "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, it is a great way to get people involved. Save the Children also gained attention by being sponsored by the UN. Our founder also won a Nobel Peace Prize a few years ago."
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, that's amazing. How much money a year does save the children raise?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Last year we raised 2.5 million dollars. This year we are on track to hit 3 million thanks to generous people like you!"
+        },
+        {
+          "role": "persuadee",
+          "text": "well i will absolutely donate and tell some friends. i hope you will also donate to make a wish."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely. I will donate $10 to Make a Wish. So you are donating $10 to Save the Children, right?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i am. i will do it as soon as the chat ends."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you very much. People like you make the world better. Have a wonderful night."
+        },
+        {
+          "role": "persuadee",
+          "text": "i hope the same for you also!"
+        }
+      ]
+    }
+  ]
+}

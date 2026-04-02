@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180831-183431_357_live",
+  "persuadee": "user_2130",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.6,
+        "agreeable": 4.2,
+        "conscientious": 4.6,
+        "neurotic": 3.2,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 4.75,
+        "loyalty": 3,
+        "authority": 4.2,
+        "purity": 2.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 2,
+        "hedonism": 3,
+        "achievement": 4,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 36,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 10,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "HELLO, HOW ARE YOU?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi, I'm good. Thanks for asking. How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "GREAT THANKS.  CAN I ASK IF YOU ARE A CHARITABLE PERSON?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sometimes, if it is something I feel personally connected to."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "HAVE YOU HEARD OF SAVETHECHILDREN?  In the U.S. and around the world, THEY give children a healthy start in life, the opportunity to learn and protection from harm. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I have heard of it."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "nearly 9 out of 10 dollars going directly to children in need, Save the Children uses your generous donations in the most cost-effective ways possible."
+        },
+        {
+          "role": "persuadee",
+          "text": "How do you know?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YOU CAN GET ALL THE INFO ATSAVETHECHILDREN.ORG"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't think I'm interested in sponsoring a child. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "nearly 9 out of 10 dollars going directly to children in need, Save the Children uses your generous donations in the most cost-effective ways possible."
+        },
+        {
+          "role": "persuadee",
+          "text": "You already said that. I'm not sure I believe that they do."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YOU CAN CHECK THE BBB WEBSITE AS WELL."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well, I'm not meaning to sound rude. I know there are lots of great charities out there that do great things for people. I personally do not feel connected to this organization though. I do not have kids or am interested in children."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YOU CAN GIVE 10 CENTS OF YOUR HIT PAY??"
+        },
+        {
+          "role": "persuadee",
+          "text": "Honestly I could use it myself. How much are you going to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I WILL PROPABLY "
+        },
+        {
+          "role": "persuadee",
+          "text": "How much do you think you will donate?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I WILL DO 25 CENTS"
+        },
+        {
+          "role": "persuadee",
+          "text": "Why not more? Do you not believe in the organization?"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "CAN YOU DO 10 CENTS?"
+        }
+      ]
+    }
+  ]
+}

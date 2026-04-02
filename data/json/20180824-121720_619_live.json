@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180824-121720_619_live",
+  "persuadee": "user_225",
+  "donation": 0.15,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 1,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.8,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 1,
+        "purity": 1,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 3,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 26,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi, have you finished reading the instructions?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I believe so."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, they are pretty long! :)"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't think I was given very long instructions? Mine seem rather short. We need to make a decision and a charity donation yes?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, that's it exactly!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay great. What are we supposed to say about the children's charity?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I don't know if you received the information regarding the Charity, but Save the Children supports children around the world from disease, violence and provides a means to a better education."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like an admirable and important charity. What do you think?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I like it. It's a real organization, by the way."
+        },
+        {
+          "role": "persuadee",
+          "text": "I see that (I googled it). It's been running for quite some time. Almost one hundred years at this point. "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, that's true. I want to ask you if you would be interested in donating a small portion of your HIT payment to the charity."
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you have any info on the way the charity allocates its money?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I want to say a high percentage goes directly to the children: 90%. The programs in the US are aimed at advocacy, education, emergency services and protection. Seems like a good cause..."
+        },
+        {
+          "role": "persuadee",
+          "text": "A quick search says 86% which is certainly a good amount in my opinion."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think so too. I guess we can donate up any amount of our task pay, from $0 to $.30. Any thoughts on what how much you might want to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay cool. I guess I'll go with .15"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome! Just for your info., I will match the same amount!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Great. I'm sure any amount helps."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think anything is better than nothing, besides, it's for a good cause!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, I agree. Sounds like a plan!"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It's been great chatting with you and thanks again for the donation! Have a great weekend! :)"
+        }
+      ]
+    }
+  ]
+}

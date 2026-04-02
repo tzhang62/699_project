@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180901-063841_657_live",
+  "persuadee": "user_1844",
+  "donation": 0.2,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 4.2,
+        "conscientious": 3.2,
+        "neurotic": 1.6,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 5,
+        "loyalty": 2.666666667,
+        "authority": 2.2,
+        "purity": 1.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 5,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 59,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 3,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi! How are you? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hi! Good morning"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, they help kids don't they?  Like in Syria?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yup. They promote children's rights and help support children in developing countries"
+        },
+        {
+          "role": "persuadee",
+          "text": "I always wonder if programs like that use too much of what they get for \"administrative\" costs."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, some organizations probably spend a lot on that. In 2017, 86% of Save the Children's expenditures went to program services"
+        },
+        {
+          "role": "persuadee",
+          "text": "OH! That's a great ratio, (or percentage). "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah! It's ranked really highly among other nonprofit organizations. Their independently audited financial statements consistently show that nearly 9 out of every 10 dollars they spend goes to programs and services for children and families in need. They keep administrative costs low so that more funding goes to children's programs."
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm delighted to learn that! "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes! They've helped 157 million children in 120 countries. Across the United States, more than 14 million children, or 1 in 5, grow up in poverty. When you focus on children in rural America, that number jumps to 1 in 4. Through Save the Children's education, protection and emergency programs, they reached 638,000 kids in 2016 alone."
+        },
+        {
+          "role": "persuadee",
+          "text": "You've hit on one of my concerns.  I worry about American children (since I live there). But it's not just rural kids who have needs.  Children in urban areas are sometimes at risk as well. Does Save the Children address that area?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's definitely true. Save the Children targets America's most isolated and underserved children. 20% of children in the US grows up in poverty; of the counties with the highest poverty rates, 90% are rural, which is why rural America is a focus for this organization. It doesn't mean that children in urban areas aren't important too, of course!"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's true. Every child matters and every child's parent(s) too! I love the wonder that kids have for almost everything! And they can't experience joy if their bellies are empty."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's so true. It's great to feel like we have the power to make a difference in kids' lives by donating to organizations like Save the Children! Would you like to donate to the charity now to help kids get the food, education, help, and support that they need to thrive? Your donation will be directly deducted from your task payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I'd like to donate, but I'd like to do it on my own. Is there a website I can do so?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Donating here is a really easy way to do it - you can choose any amount from $0 to all your payment ($2). The research team will collect all donations and send it to Save the Children. Of course, you can donate on your own too! Their website is  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hmm, okay, I would donate both places, I think."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome! I am going to do the same.  How much of your task payment would you like to donate to the charity now?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think 10% is fair. What do you think?"
+        }
+      ]
+    }
+  ]
+}

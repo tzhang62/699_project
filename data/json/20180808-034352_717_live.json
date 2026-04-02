@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180808-034352_717_live",
+  "persuadee": "user_547",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.8,
+        "agreeable": 4,
+        "conscientious": 4.2,
+        "neurotic": 1.8,
+        "open": 4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 6,
+        "loyalty": 3.666666667,
+        "authority": 3,
+        "purity": 2,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 3,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 12,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm great! How are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm good! Where are you from? "
+        },
+        {
+          "role": "persuadee",
+          "text": "New York, how about yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "PA! But actually, I'm headed up to Bay Ridge this Saturday!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Nice, I hope it's not too warm this weekend"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Me too! and that the rain holds out. So, what social issue hits closest to home for you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think it's the astronomical costs of healthcare. Americans pay more for poorer outcomes, compared to peer countries."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I couldn't agree more! Healthcare costs are crazy over here. A family pays $500 a month for insurance, but yet blood work is still $200 out of pocket. There are so many relevent issues going on in the world right now its hard to focus on just one. What are your thoughts on charities for children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I think they are important; and there are several focusing on distinct issues. It's sometimes hard to focus"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever heard of \"Save the Children?\" Its a global charity that works to protect children in terms of safety, protect their rights, prevent starvation,get them proper health care and to ensure a proper education for them as well. Over 1,000 children die every 2 months in Syria from starvation and violence. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I have"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be willing to donate any of your task payment to this charity today? Any amount over 0$ can be donated, even as little as a few cents and everything helps! The researchers from this study would do all of the work and ensure the donation gets to the charity. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure, I will donate 10 cents"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much! That is so kind of you :) Your donation will help make these children's lives better in some way. There are so many issues in this world it is hard to do something about or figure out how to help but this is a step in the right direction."
+        },
+        {
+          "role": "persuadee",
+          "text": "That;s great! Thank you for telling me about this charity"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No problem! There are so many shady charities out there that I think a lot of people are afraid to donate because they do not know where their money is going, but Save the Children is a great and trustworthy one. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I agree! Good choice"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I hope you have a great day! Thank you again!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You too! Have a great week"
+        }
+      ]
+    }
+  ]
+}

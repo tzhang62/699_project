@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180826-033211_245_live",
+  "persuadee": "user_390",
+  "donation": 0.05,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4.8,
+        "conscientious": 3.6,
+        "neurotic": 2,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.6,
+        "fairness": 4.25,
+        "loyalty": 3.333333333,
+        "authority": 3.2,
+        "purity": 3,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 3,
+        "benevolence": 2,
+        "universalism": 1,
+        "self_direction": 2,
+        "stimulation": 2,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 5,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 24,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi how are you this day ? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Hey, I'm doing great, how are you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am very good. Glad to be doing this survey because it is for a good cause (Save the children) Do you agree ? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh absolutely! I think it's very important to donate to charities."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah I stronlgly believe we should all pitch in and help. I am 100% sure I am going to donate 80%-100% of my earnings for this survey to (Save the children) It will make me feel good to help Little helpless children. What do you think you will be donating ?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I don't have the money right now to donate. I will defiantly be donating at the first of September though. I will try to donate at least five dollars."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We all need money, but this is a special cause and the money is not too much. These surveys are a good way for us to get involved and help those in need........Dont you agree ?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh yeah defiantly. Out of the earnings I earn from this survey I would probably donate at least half. It's only fair."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wow that is so good to hear it reallly shows that most people are willing to help those who are less fortunate than ourselves. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah it's very important to help someone that is less fortunate than yourself. Especially if they are children."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Did they tell you \"How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment.\""
+        },
+        {
+          "role": "persuadee",
+          "text": "At this time I can't donate any amount. However I will donate later."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I thought you said you would donate a part of your earnings ? How about I match you on what you decide you can afford to donate. If you donate 30% I will donate 50% if you donate higher I will increase mine accordingly. It is a one time thing. Those kids suffer quite a lot and dont really have anyone to help them. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure I will donate 30%."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome. I know I have never met you ,but I feel so good to be working with you to help someone even if it is such a small amount it makes me feel glad. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Same to you! Most people wouldn't give anything and it makes me really happy to meet someone that would help with whatever they can."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah I agree 100% with you. I have been to other countries that are very poor and it is Amazing how much a little donation will make a BIG differance in these childrens lives. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I guess in America you don't really understand what other countries go through. That's awesome you have been to other countries. I don't mind helping at all."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I live in Florida. What part of USA are you from ? "
+        },
+        {
+          "role": "persuadee",
+          "text": "North Carolina, I've been to Florida once, it's nice."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "North Carolina is nice I have been there once. Well nice talking to you so I am going to Donate 70% and you will do the 30% .Good Deal and hope this will help others. Take care have a great day. "
+        }
+      ]
+    }
+  ]
+}

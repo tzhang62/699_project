@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180830-173320_897_live",
+  "persuadee": "user_557",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.6,
+        "agreeable": 2.6,
+        "conscientious": 4.2,
+        "neurotic": 1.6,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.75,
+        "loyalty": 1.666666667,
+        "authority": 2.8,
+        "purity": 1,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 2,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 5,
+        "self_direction": 6,
+        "stimulation": 5,
+        "hedonism": 4,
+        "achievement": 1,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 5
+      }
+    },
+    "demographics": {
+      "age": 31,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 7,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So, have you heard of Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I have."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be interested in donating any amount, no matter how small to that organization?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I would be interested in donating to Save the Children."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Great! How much would you be willing to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Is $2 ok?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, that will work."
+        },
+        {
+          "role": "persuadee",
+          "text": "Can you tell me what the donation will be used for?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Sure!  Save the Children is a global charity that provides for children's education, emergency funds during disasters or conflicts, health initiatives in the US and other countries in greater need, and from abuse."
+        },
+        {
+          "role": "persuadee",
+          "text": "That's great! When was it founded?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Around 99 years ago in April 15, 1919 in London, England.  Initially designed to alleviate starvation of children in German and Austria-Hungary during the Allied blockade of Germany of World War 1."
+        },
+        {
+          "role": "persuadee",
+          "text": "Are all donations to Save the Children tax deductible?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, donations to Save the Children are 100% tax deductible."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. Can I donate to Save the Children with a money order?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, you can do it via money order.  They just need to be mailed to: Save the Children, 501 Kings Highway East - Suite 400, Fairfield, CT 06825"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, thank you. If I use a credit card instead, can I set up recurring donations?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, you can setup recurring donations of what amount you'd like via there website at this link: https://support. URL ite/Donation2?df_id=1620&1620.donation=form1&vanityurl=Donate"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. I think I will use a money order this time."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Alright.  Good luck to you, and nice talking with you."
+        }
+      ]
+    }
+  ]
+}

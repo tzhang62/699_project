@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180903-042430_763_live",
+  "persuadee": "user_1891",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3,
+        "conscientious": 3.8,
+        "neurotic": 3.2,
+        "open": 3
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 4.25,
+        "loyalty": 4.333333333,
+        "authority": 4.2,
+        "purity": 4,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 4,
+        "security": 3
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 33,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello. How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Doing pretty well, thanks."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Glad to hear it. Are you someone who has ever donated to a charity or offered your time for a charitable cause?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes. I have done both."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm glad to hear that. Charity is very important. Can I ask what kind of organizations you have donated to?"
+        },
+        {
+          "role": "persuadee",
+          "text": "A variety ... mostly health related causes."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Those are very good causes. Have you ever heard of the organization Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes but I don't know much about it. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children Promotes children's rights, provides relief, and helps support children in developing countries. They work in the US and internationally. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a very worthy cause."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is. More impressively, 86% of all expenditures go to program services so donations are used for the cause rather than allocated to profits. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is pretty impressive but I would rather see more than 90 percent of donations go directly to helping the children."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I can understand that. But given that it is an international organization, there is overhead that must be paid for such as travel. This organization is especially helpful in countries where there is a lack of support for children in war zones such as Syria. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I know international travel is expensive but having 14 percent of the donations going to overhead seems a bit high to me.  It should be no more than 10 percent max."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I understand. But many organization are too scared to go into countries like Syria where children are facing extreme violence. In the first 2 months alone, 1,000 children were killed or injured there. Save the Children does help in this country and others like it. "
+        },
+        {
+          "role": "persuadee",
+          "text": "I can understand that but I have seen too many examples of charities where the money is not spent wisely."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I can see your concern, but please know that this is a very worthy cause. How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment ($2)."
+        },
+        {
+          "role": "persuadee",
+          "text": "I would say 40 cents"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you so much for your generosity. It will be put to very good use. "
+        },
+        {
+          "role": "persuadee",
+          "text": "okay.  "
+        }
+      ]
+    }
+  ]
+}

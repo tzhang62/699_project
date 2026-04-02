@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180807-101812_237_live",
+  "persuadee": "user_1136",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.2,
+        "agreeable": 4.2,
+        "conscientious": 4,
+        "neurotic": 2.2,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.6,
+        "fairness": 3.75,
+        "loyalty": 3.666666667,
+        "authority": 3.6,
+        "purity": 3.333333333,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 2,
+        "universalism": 3,
+        "self_direction": 3,
+        "stimulation": 2,
+        "hedonism": 5,
+        "achievement": 3,
+        "power": 3,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 3.5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 44,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello How are you"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am fine thank you. How bout you."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am good. So we are supposed to be talking about a childrens Charity? "
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I was thinking of donating part of my earnings for this to Save the Children. I think you should too."
+        },
+        {
+          "role": "persuadee",
+          "text": "Okay, I might, I do not know anything at all about the charity. "
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The charity helps support children in developing countries. I will probably give $1 of the payment. What about you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "My main consern about donating to children in need is that the donation is going to go to those children."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well they have been around for a long time and on their site it says 9 out of every 10 dollars go to the children I think that they are pretty reputable and most of the money is going where it is needed."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is really great news then I am always concerned that it ever goes to a good place. I would be willing to give some of my money to that cause then."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yea it is a really good cause. Glad you would be willing to give them a donation too."
+        },
+        {
+          "role": "persuadee",
+          "text": "Is there a specific group of people this is going to help or is it just a general fund?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I know that you can sponsor a child but other than that it is a general fund that helps children all over the world. "
+        },
+        {
+          "role": "persuadee",
+          "text": "There seems to be almost constant suffering out there now. I have been watching what is happening to Venezuela and it is getting really horrible there "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Indeed that is why I think it is important to help out even if it is just giving a small amount of money."
+        },
+        {
+          "role": "persuadee",
+          "text": "I know that the charities can get like 10lbs of food from one dollar"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you think you will give right now since it can be directly deducted from the payment for this task."
+        },
+        {
+          "role": "persuadee",
+          "text": "I think I would be willing to give $1"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I think it will be really helpful."
+        },
+        {
+          "role": "persuadee",
+          "text": "Well anything that is caring for someone else who is really suffering is good."
+        }
+      ]
+    }
+  ]
+}

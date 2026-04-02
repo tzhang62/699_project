@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180824-122741_281_live",
+  "persuadee": "user_1882",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 4,
+        "conscientious": 3.8,
+        "neurotic": 2,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5,
+        "loyalty": 3.333333333,
+        "authority": 4.2,
+        "purity": 4.333333333,
+        "freedom": 5.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 25,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 6,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello! How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am well. How about yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am doing well thank you for asking. I wanted to talk to you about a charity that does great work called Save The Children. Have you ever heard of it?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not, but I am interested in hearing more about it. Can you tell me more?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries. They do amazing work in places where children do not have advocates for their well-being."
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds awesome. That's the sort of charity I would gladly donate to. They seem to be really making a difference in the world"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You rock! Save the Children ensures that children have a right to health, education, and safety. For example: Syria in the first two months of 2018 In the first two months of 2018 alone, 1,000+ children were killed or severely injured in violent situations. It is incredibly unfair to these children to experience such trauma at a young age, and thats where Save the Children steps in to help."
+        },
+        {
+          "role": "persuadee",
+          "text": "What are some things Save the Children have done for those children? "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "In 2017, the charity reached 155 million children in the U.S. and worldwide. Would you like to know more about how the charity has stopped infectious diseases, lowered newborn fatality, stopped childhood hunger, provided education or provided disaster relief?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes please "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "To start, In the past three years the charity has treated more than 538,000 cases of pneumonia alone"
+        },
+        {
+          "role": "persuadee",
+          "text": "oh that's great!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Next, Save the Children has provided food for more than 4.4 million children in the past year helping to reduce world hunger"
+        },
+        {
+          "role": "persuadee",
+          "text": "that's great too. very important"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Also, around the world, nearly 400 million school-age children can't read or write. With the program instituted by the charity the literacy rates have been shown to increase by 30% and the children are 50% more likely to reach the 6th grade."
+        },
+        {
+          "role": "persuadee",
+          "text": "wow. Save The Children is an excellent organization "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am a very big fan, and I support the work they do 100%. Would you like to donate to this amazing effort today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes how can i donate"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team will collect all donations and send it to Save the Children. How much do you like to donate to the charity?  You can choose any amount from $0.5 - $1.70"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate $0.5"
+        }
+      ]
+    }
+  ]
+}

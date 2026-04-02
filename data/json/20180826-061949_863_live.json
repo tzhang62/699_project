@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180826-061949_863_live",
+  "persuadee": "user_1189",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.8,
+        "agreeable": 4.2,
+        "conscientious": 4.2,
+        "neurotic": 3,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 4.5,
+        "loyalty": 3.666666667,
+        "authority": 4.6,
+        "purity": 3.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 2,
+        "universalism": 2,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 2,
+        "achievement": 2,
+        "power": 2,
+        "security": 1
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 23,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you know about Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not heard of this charity before! Have you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have.I actually a  monthly donor"
+        },
+        {
+          "role": "persuadee",
+          "text": "That's great! Would you mind explaining what the charity does?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The charity collects donation from people like you and me and help children in need"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sounds like quite the worthy cause. Are the children in need all across the world? Or just the United States?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "all over the world.I saw a children died from hunger and it tears my heart apart.I decide to be part of the solution since then"
+        },
+        {
+          "role": "persuadee",
+          "text": "Wow, that is extremely sad. It is extremely unfortunate that child hunger is so prevalent in this world. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children organization is a blessing to the world.They have been helping children,finding houses and food."
+        },
+        {
+          "role": "persuadee",
+          "text": "It really sounds like a blessing! What is their website? I'd like to learn more information."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": " URL Specially in countries at war children are helpless."
+        },
+        {
+          "role": "persuadee",
+          "text": "Great, thank you! Is there a monetary goal set for the year?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "NO.It is not.You can donate as much as you want"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is amazing. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much money do you spend on candies that can be helping children in need?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do not purchase candy too often; however, I could definitely sacrifice a Starbucks Coffee to help children in need."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Please do that.Children need your help"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, most definitely. Thanks for making me aware of this charity!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'll look into the website and likely donate $5."
+        }
+      ]
+    }
+  ]
+}

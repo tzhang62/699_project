@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180831-180851_529_live",
+  "persuadee": "user_608",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3,
+        "agreeable": 3.2,
+        "conscientious": 3.2,
+        "neurotic": 3.4,
+        "open": 3.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.5,
+        "loyalty": 4.333333333,
+        "authority": 3.8,
+        "purity": 5,
+        "freedom": 3.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 3,
+        "benevolence": 3,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 4,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 40,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 5,
+      "religion": "Protestant",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Would you be interested in donating some of your payment to the charity Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am not sure. What on Earth is Save the Children? Is it some sort of boy band?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights, provides relief and helps support children in developing countries."
+        },
+        {
+          "role": "persuadee",
+          "text": "Hm. Isn't this the sort of group that the government should help?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Everything helps, and honestly they could use it more than we could. Children die of hunger everyday and your donation could help prevent that."
+        },
+        {
+          "role": "persuadee",
+          "text": "At the moment, I'm pretty strapped for cash. In fact, I could probably use a donation!"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, you could donate anything from $0.01 to $2.00. Would you be willing to donate even $0.01?"
+        },
+        {
+          "role": "persuadee",
+          "text": "What would be the point of donating such a small amount? It would be better to try to find others that could donate more."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No amount is too little unless it is nothing. Save the Children is a well established charity, so they have a large reach and it all adds up. You can check them out at their website:  URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Where does StC do its work? I've never heard of StC. Is this a real org?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are a global charity, they also work in the US. You can check out their website, it is indeed a reputable organization. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Have you ever made a donation to them? Or has anyone that you know made a donation? "
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have not, but in this instance I wouldn't mind donating. It is just a bonus."
+        },
+        {
+          "role": "persuadee",
+          "text": "I understand that the organization needs money, like many other worthy charities trying to improve the world. But right now, it's a bit tough for me. I know that you understand."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, we will just sit here going back and forth and then neither of us get the bonus? I assure you that even a penny would help."
+        },
+        {
+          "role": "persuadee",
+          "text": "Would you be willing to donate yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, of course. For all we know this is theoretical money."
+        },
+        {
+          "role": "persuadee",
+          "text": "How much would you be willing to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I usually do half because I feel it is fair and these organizations could use it more than I could. Anything below a dollar I would consider donating. Do you ever donate to things in your personal life?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, I never donate. I don't know what organizations do with the money, how efficient they are."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah I understand that."
+        }
+      ]
+    }
+  ]
+}

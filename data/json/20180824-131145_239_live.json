@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180824-131145_239_live",
+  "persuadee": "user_2214",
+  "donation": 0.15,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 4.6,
+        "agreeable": 4,
+        "conscientious": 4,
+        "neurotic": 1.2,
+        "open": 3.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.2,
+        "fairness": 4.5,
+        "loyalty": 5,
+        "authority": 4.4,
+        "purity": 4.333333333,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 4,
+        "self_direction": 3,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 4,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 11,
+      "religion": "Catholic",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hello"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I\\'d like to take this opportunity to ask for some help with a non-profit organization that\\'s seek financial help.  it\\'s called \"Save the children\".  Can I have a moment of your time?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure, what would you like to tell me"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the children is seeking donations which helps ensure children's rights to health, education, safety, etc.  Any donation you may offer will make a tangible impact for the world."
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. How much of my donation actually reaches the children, and how much is used to pay for administrative purposes?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Since this is a nonprofit organzation all donations will go directly to a trustable fund.  There are no payments toward adminstrative purposes.  Once the funds reach a certain limit (from various donators) they will then be used to purchase supplies, food, etc all for the children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Is safe the children only children in America?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "No, this is a worldwide cause.  In the first 2 months of 2018 1,000 children were reportedly killed or injured in intesifying violence, largely in part to them being located in war zones in Syria."
+        },
+        {
+          "role": "persuadee",
+          "text": "I want to help American children as well, will they receive any aid?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes they will.  The mission of \"Save the children\" is to assist ALL children.  Here in America we have children (unfortunately) dying due to hunger.  Your donation will help to purchase them food and allow them to receive the proper education needed."
+        },
+        {
+          "role": "persuadee",
+          "text": "What type of payment will you accept?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Payments can be made via through our secured website  URL  You can donate using a credit/debit card"
+        },
+        {
+          "role": "persuadee",
+          "text": "So you wouldn't be able to accept a check?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "For checks you will have to call  1.800.728.3843  where they will give further details "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok, I'll donate. Can you send me the link again?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "sure..... URL   Thank you so much for expressing interest in our cause, your donation will be greatly appreciated"
+        },
+        {
+          "role": "persuadee",
+          "text": "What's the average donation size"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "There really isn't an average donation size, however think of those times when you are out shopping and happen to purchase unnecessary items.  By adding the costs of those things ie. bag of chips, candy, etc. are perfect examples of what a donation can be"
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds great, I'll visit the site"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Awesome, thanks again."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180829-161850_275_live",
+  "persuadee": "user_724",
+  "donation": 2.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 4.4,
+        "conscientious": 5,
+        "neurotic": 1,
+        "open": 4.2
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.8,
+        "fairness": 5,
+        "loyalty": 2.666666667,
+        "authority": 2,
+        "purity": 2.333333333,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 4,
+        "tradition": 4,
+        "benevolence": 5,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 4,
+        "achievement": 5,
+        "power": 3,
+        "security": 4
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 24,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hey how are you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm doing well, just finished my dinner.  How about yourself?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Pretty good. So the researcher would like us to make a donation to Save the Children. It seems like a good cause, would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Absolutely!  Do you know what Save the Children does as a charity?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, it promotes childrens rights and provides help and support for kids in developing countries. I always try to donate to charities for children"
+        },
+        {
+          "role": "persuadee",
+          "text": "Gotcha, that sounds like a worthy cause.  How do you feel about donating all of the money?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'd be all for that. It might as well go to kids who are in need. So you would like to donate the full $2?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah, let's go for it.  I'd rather kids in need get the money.  I'm trying to get into the habit of donating more these days, so this is a good way to start"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is awesome, we'll both have done our good deed for the day too"
+        },
+        {
+          "role": "persuadee",
+          "text": "Exactly!  Now I can sleep with a good conscience tonight haha"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "haha thats right. So I looked at a little more info about the charity and apparently they helped a lot with Syrian children that were targets of violence"
+        },
+        {
+          "role": "persuadee",
+          "text": "Oh man, now I wish I could donate more.  But I bet this 2 dollars will go a long way to helping those kids.  Every little bit counts!"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yeah, two dollars doesnt seem like much to us, but its probably a huge help for children in poverty"
+        },
+        {
+          "role": "persuadee",
+          "text": "It's horrifying to think about what those kids have been through.  I can't begin to imagine how they must feel right now.  It's not fair they are dealing with their situation at that age when all I was worrying about was who was the most popular kid in class."
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree. Its hard to even think about living in a place that's violent, impoverished and where every day is difficult. It does make our problems seem pretty trivial"
+        },
+        {
+          "role": "persuadee",
+          "text": "I stubbed my toe this morning and thought it was the worst thing ever.  Now, I don't feel that it was all that bad"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "haha yeah really! I hope other people doing this study decide to donate all of their money too. That would be a lot of help!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Seriously!  It'd be really neat to be able to see how many people donated to the cause"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Agreed. Some researchers do send that info out after their studies (maybe they'll see our convo and do it!).  So I think that's our 10 messages. We're agreeing to donate the full amount, right?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That'd be really cool.  Hey researchers, please send us the info!  And yes, let's donate the full amount."
+        }
+      ]
+    }
+  ]
+}

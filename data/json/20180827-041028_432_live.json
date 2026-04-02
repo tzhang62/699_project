@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180827-041028_432_live",
+  "persuadee": "user_189",
+  "donation": 0.1,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.2,
+        "agreeable": 4,
+        "conscientious": 3.4,
+        "neurotic": 3,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 3.5,
+        "loyalty": 2,
+        "authority": 3.8,
+        "purity": 2.666666667,
+        "freedom": 4
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 5,
+        "benevolence": 6,
+        "universalism": 3,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 24,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Good Morning! How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Great! How are you doing?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am well. What are your plans for the day?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i will be working all day."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I am getting ready for work as well. Have you heard of the charity called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I have not"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is a US based charity that helps kids by collecting money to help supply them with their basic needs like healthcare, food, and clothing. Today I am asking if you would consider even a small donation to STC, even $0.05 would help. Can the kids count on you?"
+        },
+        {
+          "role": "persuadee",
+          "text": "$0.05? that is not bad I could probably do that."
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you! Everything really helps out. Have you heard about the recent storms in Hawaii?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I kind of saw some stuff about them on the news."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, STC has already pledged to help the kids in Hawaii. They do not waste any time and they get right to the world's problems. I know I would feel horrible if any kids in my family/extended family were suffering. Do you have kids in your family/extended family?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes I have two a boy and a girl."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So you really understand kids! I like this charity because they make it so easy to give any amount. Were you interested in their website info?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes that would be great i will take a look at it and tell you if i have decided to donate at this time or not"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I already have you down for $0.05. Were you willing to pledge more?"
+        },
+        {
+          "role": "persuadee",
+          "text": "i will donate 0.10 today"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is fantastic! They are US based, the US office is located in CT. The site tells of all the areas getting help, including war torn areas as well. It also details how people can sponsor individual kids. It is a  great organization, don't you agree?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes sounds great."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree, it really is. It breaks my heart to know that while I have so much freedom there are kids that look at a simple meal as a lifesaving chance. So I have you down for $0.10, right?"
+        },
+        {
+          "role": "persuadee",
+          "text": "That is correct."
+        }
+      ]
+    }
+  ]
+}

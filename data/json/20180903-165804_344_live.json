@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180903-165804_344_live",
+  "persuadee": "user_342",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 5,
+        "agreeable": 5,
+        "conscientious": 5,
+        "neurotic": 2,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 2.2,
+        "fairness": 2.75,
+        "loyalty": 3,
+        "authority": 4.8,
+        "purity": 4.333333333,
+        "freedom": 3
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 6,
+        "tradition": 6,
+        "benevolence": 6,
+        "universalism": 4,
+        "self_direction": 6,
+        "stimulation": 4,
+        "hedonism": 4,
+        "achievement": 6,
+        "power": 4,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 43,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 12,
+      "religion": "Protestant",
+      "ideology": "Conservative"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello, how are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I AM doing well how are you"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Wonderful!  Thank you.  Have you heard of a charity called Save the Children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is an international non-governmental organization that promotes children's rights.  Would you like to know more?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No thank you. Most of those places have so much overhead not much actually goes to the cause"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your individual donation will help individual children and their families."
+        },
+        {
+          "role": "persuadee",
+          "text": "I appreciate you telling me about this but I am not interested"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "What if I were to tell you that 100% of your donation would go directly to helping one child?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No thank you as there is no guarantee to this. I'd rather donate locally"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I agree donating locally is also important.  However, there are so many children that could benefit from just pennies. "
+        },
+        {
+          "role": "persuadee",
+          "text": "Again, no thank you"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It will go to a trustable fund.  What if I match your donation?  "
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm sorry I am to interested in donating to this. "
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Your donation could be directly deducted from your task payment.  Anywhere from a penny to $2"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will donate 0"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Just 77 cents could help a refugee family and I will match the donation."
+        },
+        {
+          "role": "persuadee",
+          "text": "Again, I don't know how else I can say this. I will donate nothing to this. I prefer to do this locally"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Okay, then I have an option for you.  You have the ability to sponsor at child in the US!  We spend money on so many little things each day and we have the moral responsibility to help.  So if you would like to help locally.  Can you commit to doing that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No I am sorry again. I will only do this in my town"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "This can go to sponsor a child in your town.  Can you just commit to 10 cents?"
+        }
+      ]
+    }
+  ]
+}

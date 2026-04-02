@@ -1,0 +1,206 @@
+{
+  "dialogue_id": "20180723-042226_724_live",
+  "persuadee": "user_527",
+  "donation": 0.5,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.4,
+        "agreeable": 3,
+        "conscientious": 4.2,
+        "neurotic": 1.2,
+        "open": 3.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 4.5,
+        "loyalty": 3.333333333,
+        "authority": 2.2,
+        "purity": 2.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 2,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 2,
+        "power": 2,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 32,
+      "sex": "Male",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there. How are you today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, I am fine, how about you?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Very well thanks. Do you currently give any money to charity on a regular basis?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I try to help time to time"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Any charity in particular?"
+        },
+        {
+          "role": "persuadee",
+          "text": "No, anything that catches my eyes, or I find them on gofundme, what about you?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have a few payments set up monthly. I assume then you've heard of Save the Children and the great work they do with young people?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, I've heard of it. Can you please explain more about it?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Firstly, they provide funds and support services to help protect vulnerable children all over the world. Once the children have a safe environment the next priority is to improve their lives via education and other resources. They really make a difference to the lives of children in poverty or destitution."
+        },
+        {
+          "role": "persuadee",
+          "text": "I am interested in it. I already checked their website. Health and education both are important factors"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Absolutely. And the great thing for us is that even a very small donation goes a long way due to the number of people who can donate! We're asking people today to give a small part of the payment for this HIT to the charity. You'll get a box pop up at teh end of our chat which will give you the opportunity to donate something. Obviously the more the better, but I also appreciate that you aren't turking for free so you can judge it yourself."
+        },
+        {
+          "role": "persuadee",
+          "text": "Actually I like these kind of HITs. I did few HITs before that asked me to donate my bonus or half of the reward. I happily did. I am sure there are people who need it more than me"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You're absolutely right-  sometimes we don't realise it, but what seems like a little bit of moeny to us can make a big difference to them. I worked in Africa earlier this year and the difference a few dollars can make to people over there is unbelievable."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes, few dollars can save a child or can help a family to survive for a month. How long have you worked there?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I'm back in the UK now - I was in South Africa (Durban) for three months from January to end of March for work."
+        },
+        {
+          "role": "persuadee",
+          "text": "That is so nice of you. It is a big thing to do. Thinking about starving children makes me so sad. I wish I could do more"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "We can all do something - donate a little bit or volunteer to try to help. There are lots of opportunities"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes you are right, I help as much as I can. at least I try. \"save the children\" sounds like an amazing organization. They work in 120 countries already"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They certainly do and tehy are well established so you cna be certain they are going to use the money in a good way."
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes It looks like a trustworthy organization with no doubt. I already read few of their reports on their website. I wish they can help even more countries"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Me too. When we click done that donation box will appear - it should be pretty self-explanatory. I hope you enjoy the rest of your day. Thanks again."
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, I will do it for sure, have a nice day"
+        }
+      ]
+    }
+  ]
+}

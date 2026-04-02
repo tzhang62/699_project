@@ -1,0 +1,12 @@
+# Environment
+.env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+
+# Lock file
+uv.lock

@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180829-051511_813_live",
+  "persuadee": "user_1688",
+  "donation": 0.15,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.6,
+        "agreeable": 3.6,
+        "conscientious": 3.8,
+        "neurotic": 2.6,
+        "open": 3.8
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 4.2,
+        "fairness": 5.25,
+        "loyalty": 3,
+        "authority": 3.6,
+        "purity": 1.666666667,
+        "freedom": 5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 2,
+        "benevolence": 4,
+        "universalism": 5,
+        "self_direction": 4,
+        "stimulation": 3,
+        "hedonism": 3,
+        "achievement": 3,
+        "power": 3,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4.5,
+        "intuitive": 2.5
+      }
+    },
+    "demographics": {
+      "age": 25,
+      "sex": "Male",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 3,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you give to charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I do not."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "why not?  is it because you don't know much about them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I usually keep my money to myself. I have donated before to Red Cross, Salvation Army. I give things away other than money, because it is very dear to me. I guess I do kinda give to charities in a way."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That's great. One charity close to my heart is Save the Children - have you heard of them?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I have not."
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They are wonderful - I actually work directly with them so I know every penny is used for children oversees who don't have enough food or water.  It's so sad. "
+        },
+        {
+          "role": "persuadee",
+          "text": "That is saddening. Its painful to watch people in other countries struggle to get basic life support to sustain their way of living. "
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes - and just a little money goes a long way.  What they can live on is literally pennies a day!  Sad they don't even have that!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yeah. I feel you have a question for me."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment! you won't even miss it!"
+        },
+        {
+          "role": "persuadee",
+          "text": "You can take half of my task payment. I dislike donating to a charity that I don't know. It would sadden me even more if I found out that I donated to a charity that over pays their higher ups and spends less on the crusade they are trying to help. I hope if this is a real donation that it finds people well."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I feel the same way about distrusting charities but I assure you this one is legit.  I've actually flown to areas and had a child die in my arms because we got there too late!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Well then there we have it. What is our next step?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "when this task ends you will be asked about the donation"
+        },
+        {
+          "role": "persuadee",
+          "text": "Very well! Anything else you wanna chat about hah?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "just so you know the research team will collect all donations and send it directly!  This is wonderful!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes it is wonderful!"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "You are so great!  Thank you very much!  You will feel great about your donation!  Have a wonderful day!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you. is there a submit button or do I wait for the chat to end? I do hope the children are being helped."
+        }
+      ]
+    }
+  ]
+}

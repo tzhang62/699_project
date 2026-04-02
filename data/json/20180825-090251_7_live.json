@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180825-090251_7_live",
+  "persuadee": "user_660",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 2.8,
+        "conscientious": 2.8,
+        "neurotic": 2.4,
+        "open": 2.4
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 2,
+        "fairness": 2,
+        "loyalty": 2,
+        "authority": 2,
+        "purity": 2,
+        "freedom": 2
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 5,
+        "tradition": 5,
+        "benevolence": 5,
+        "universalism": 5,
+        "self_direction": 5,
+        "stimulation": 5,
+        "hedonism": 5,
+        "achievement": 5,
+        "power": 5,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 2,
+        "intuitive": 4
+      }
+    },
+    "demographics": {
+      "age": 23,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Other religion",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hi there! How are you doing today?"
+        },
+        {
+          "role": "persuadee",
+          "text": "great and you are you going to donate"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I am not sure what you are talking about. D you have any more info?"
+        },
+        {
+          "role": "persuadee",
+          "text": "about the children's charity"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I have heard about a great charity, and I was going to ask if you are interested. Would you like to donate some earnings to the Save the Children charity, and if so, how much? Also, please include the $ sign to avoid confusion."
+        },
+        {
+          "role": "persuadee",
+          "text": "$5.00 i would donate"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Oh, that is really wonderful. I am so glad. Have you heard about the flooding in Hawaii?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i have"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Well, then I am sure you would be glad to know that the charity is all ready to reach out and help the children there. Were you aware of that?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i am "
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I am as well. This really is a great place to donate to. I am impressed they are so responsive. I am not sure what I would do if I had a child in need. Are there any kids in your family at all?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i have a child"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, I do as well. I feel really good about helping. How do you feel about helping?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes i do"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Have you ever donated to any other types of charities?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no i havent"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I donate money to places, but I have not donated time. Have you ever donated time?"
+        },
+        {
+          "role": "persuadee",
+          "text": "no i havent"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "So, just to recap, I can count on you for a $5 donation today. Is that right?"
+        },
+        {
+          "role": "persuadee",
+          "text": "yes you can "
+        }
+      ]
+    }
+  ]
+}

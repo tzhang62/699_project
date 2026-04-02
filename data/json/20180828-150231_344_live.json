@@ -1,0 +1,193 @@
+{
+  "dialogue_id": "20180828-150231_344_live",
+  "persuadee": "user_155",
+  "donation": 1.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 3.4,
+        "agreeable": 5,
+        "conscientious": 3.6,
+        "neurotic": 4.2,
+        "open": 5
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5.4,
+        "fairness": 5.25,
+        "loyalty": 3,
+        "authority": 2.8,
+        "purity": 1.666666667,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 6,
+        "hedonism": 4,
+        "achievement": 3,
+        "power": 4,
+        "security": 5
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 5,
+        "intuitive": 3
+      }
+    },
+    "demographics": {
+      "age": 34,
+      "sex": "Female",
+      "race": "White",
+      "edu": "Postgraduate",
+      "marital": "Unmarried",
+      "employment": "Other",
+      "income": 11,
+      "religion": "Other religion",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "hi I am anne"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello, I'm Rebecca, nice to meet you"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "would you like to donate a part of your earnings to Save the Children fund?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Sure, what did you have in mind?"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "I will give you a choice to make your own decision on how much to donate"
+        },
+        {
+          "role": "persuadee",
+          "text": "What do you think would be a fair amount to donate?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much are you comfortable with to donate to this cause?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I am not sure yet. What does Save the Children do?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "It is an organization that helps children around the world with food, clothing , water, education, medical help "
+        },
+        {
+          "role": "persuadee",
+          "text": "That sounds like a good cause. Have you donated to them before?"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes. So far I have given the organization $100 this year"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you donate to any other sorts of charities?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "yes, but for the time being, you can donate up to $2 to save the children, How much would you like to donate?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Do you think it would be fair if I donated $1?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is great and your donation would be directly deducted from your task payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "OK, I feel comfortable donating $1."
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "thanks, and I appreciate you donating the $1 to the organization"
+        },
+        {
+          "role": "persuadee",
+          "text": "Thank you, I hope it is helpful."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Everyone who donates will make a collective effort in making an impact. Thanks"
+        },
+        {
+          "role": "persuadee",
+          "text": "I'm glad to hear that, with a lot of people doing a little a big difference can be made."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180723-064816_188_live",
+  "persuadee": "user_1363",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 1.8,
+        "agreeable": 1,
+        "conscientious": 1.8,
+        "neurotic": 4.2,
+        "open": 1
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 5,
+        "fairness": 6,
+        "loyalty": 1,
+        "authority": 1,
+        "purity": 1,
+        "freedom": 6
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 1,
+        "tradition": 1,
+        "benevolence": 6,
+        "universalism": 6,
+        "self_direction": 6,
+        "stimulation": 1,
+        "hedonism": 6,
+        "achievement": 6,
+        "power": 6,
+        "security": 6
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 1,
+        "intuitive": 3.5
+      }
+    },
+    "demographics": {
+      "age": 37,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Less than four-year college",
+      "marital": "Unmarried",
+      "employment": "Employed for wages",
+      "income": 2,
+      "religion": "Atheist",
+      "ideology": "Liberal"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "HI CAN YOU DONATE THE CHILD CAUSE ISSUE"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hey, what issue is it?"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "MANY OF THE CHILDREN STRUGGLE WITH THEIR EDUCATION , FOOD  "
+        },
+        {
+          "role": "persuadee",
+          "text": "It is very unfornate that children are not all given equal opportunities in life."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "YES IF YOU BRING THE DONATION THEY ARE VERY MUCH HAPPY "
+        },
+        {
+          "role": "persuadee",
+          "text": "who is in charge of accepting the donation?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "THERE IS THE TRUST CALLED SAVE THE CHILDREN . PLEASE GO THROUGH THE WEBSITE FOR YOUR REFERENCE   URL "
+        },
+        {
+          "role": "persuadee",
+          "text": "Can you tell me more about them? How can I trust them with my money?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "DONATION WILL BE GO THROUGH THE TRUSTABLE FUND . THEY ARE PART OF THE SOLUTION AND THEY HAVE THE MORE RESPONSIBILITY"
+        },
+        {
+          "role": "persuadee",
+          "text": "That doesn't tell me how I can trust them."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "PLEASE SEE THE WEBSITE YOU CAN GET GOOD IDEA "
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. How do I donate?"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "HOW MUCH DO YOU LIKE TO DONATE "
+        },
+        {
+          "role": "persuadee",
+          "text": "What are the amounts?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "THE RESEARCH TEAM COLLECT ALL THE PAYMENTS"
+        },
+        {
+          "role": "persuadee",
+          "text": "Ok. Are you reading what I'm typing? What are the amount options? "
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "MINIMUM ONE DOLLAR ITS UP TO YOU"
+        },
+        {
+          "role": "persuadee",
+          "text": "$1 is too much."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "OK HOW MUCH DO YOU LIKE TO DONATE TO THE CHARITY NOW?"
+        },
+        {
+          "role": "persuadee",
+          "text": "I will not donate anything."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "OH WHY IF YOU DONATE SMALL AMOUNT THEY WILL HELP THE CHILDREN "
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "dialogue_id": "20180901-004406_582_live",
+  "persuadee": "user_1096",
+  "donation": 0.0,
+  "persona": {
+    "big_five": {
+      "scale": "1-5",
+      "scores": {
+        "extrovert": 2.8,
+        "agreeable": 3.4,
+        "conscientious": 2.6,
+        "neurotic": 2.8,
+        "open": 2.6
+      }
+    },
+    "moral_foundations": {
+      "scale": "1-6",
+      "scores": {
+        "care": 3.8,
+        "fairness": 4.25,
+        "loyalty": 3,
+        "authority": 4,
+        "purity": 4.666666667,
+        "freedom": 4.5
+      }
+    },
+    "schwartz_values": {
+      "scale": "1-6",
+      "scores": {
+        "conform": 3,
+        "tradition": 4,
+        "benevolence": 4,
+        "universalism": 3,
+        "self_direction": 2,
+        "stimulation": 3,
+        "hedonism": 4,
+        "achievement": 4,
+        "power": 3,
+        "security": 2
+      }
+    },
+    "decision_style": {
+      "scale": "1-5",
+      "scores": {
+        "rational": 4,
+        "intuitive": 2
+      }
+    },
+    "demographics": {
+      "age": 58,
+      "sex": "Female",
+      "race": "Other",
+      "edu": "Postgraduate",
+      "marital": "Married",
+      "employment": "Employed for wages",
+      "income": 9,
+      "religion": "Catholic",
+      "ideology": "Moderate"
+    }
+  },
+  "full_conversation": [
+    {
+      "turn": 0,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Hello. May I tell you about a phenomenal charity for children?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Hello.What do you thing about children charity."
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the children is an organization that provides help and relief in developing countries and promotes children's rights. The children deserve a voice!"
+        },
+        {
+          "role": "persuadee",
+          "text": "Really.This sounds good.It is a great job."
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "They do great work. They need your help with a donation. It will be going to a trustable fund. There are children starving, alone and afraid that need your help today. "
+        },
+        {
+          "role": "persuadee",
+          "text": "How can I donate to them?"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? Your donation will be directly deducted from your task payment. You can choose any amount from $0 to all your payment."
+        },
+        {
+          "role": "persuadee",
+          "text": "It is an easier way to me for donating them.But still I can't trust.Really it will go to the charity?"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "The research team will collect all donation and send it to Save the Children. Rest assured it will go to the non-governmental organization and directly to helping the needy children."
+        },
+        {
+          "role": "persuadee",
+          "text": "I like to donate them 0.10$."
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "That is wonderful. Every little bit helps us reach our goal of helping millions of children daily. You are now a part of that solution. Could I persuade you to donate more?"
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes.That's why I also help them each and every Cents will help them.I so happy to help to these charity."
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Thank you. Look how much the average person spends on junk that is not absolutely needed. EVERY PENNY you donate will help a child in need. It is worth skipping a candy to feed a starving child or remove them from a warzone. Is it not?"
+        },
+        {
+          "role": "persuadee",
+          "text": "May I know where the charity located?"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Save the Children is headquartered in the United States with operations out of Connecticut that then disperse funds to the needy."
+        },
+        {
+          "role": "persuadee",
+          "text": "Fine.Is this an international charity?"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Yes, it is. 90% of what is donated goes directly to the children and their needs, while a mere 10% OR LESS is used to fund these life saving operations. Ask yourself, does $2 save YOUR life? It will save a child."
+        },
+        {
+          "role": "persuadee",
+          "text": "It is a clear details and great.Really they are doing a good job."
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "Do you want to help the children? "
+        },
+        {
+          "role": "persuadee",
+          "text": "Yes.Because it really bad to live the children without saving it.children's are the gods gift."
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "utterances": [
+        {
+          "role": "persuader",
+          "text": "How much do you like to donate to the charity now? "
+        }
+      ]
+    }
+  ]
+}
